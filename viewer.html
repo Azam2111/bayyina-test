@@ -159,9 +159,15 @@ body.has-dock{padding-bottom:96px}
 .res-msg.pass{background:rgba(39,174,96,.16); border:1.5px solid var(--green); color:#a8f0c6}
 .res-msg.fail{background:rgba(231,76,60,.16); border:1.5px solid var(--red); color:#ffb3a8}
 .res-btns{display:flex; flex-direction:column; gap:12px; width:100%; max-width:340px}
+.part-box{text-align:center; padding:8px 4px 4px}
+.part-ic{font-size:44px; margin-bottom:8px}
+.part-t{font-size:20px; font-weight:800; margin-bottom:10px}
+.part-s{font-size:15px; line-height:1.7; opacity:.92; margin-bottom:12px}
+.part-note{font-size:13.5px; line-height:1.6; padding:10px 12px; border-radius:12px; background:rgba(110,70,35,.08); margin-bottom:6px; text-align:left}
+.part-alt{display:block; width:100%; margin-top:10px; padding:14px; border-radius:14px; border:1.5px solid rgba(110,70,35,.3); background:transparent; color:inherit; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit}
 .btn-primary{padding:16px; border:none; border-radius:13px; background:var(--cream); color:var(--brown-deep); font-size:16px; font-weight:800; cursor:pointer; font-family:inherit}
 .btn-primary:active{transform:scale(.98)}
-.btn-secondary{padding:15px; border-radius:12px; border:1.5px solid rgba(255,255,255,.25); background:transparent; color:#fff; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit}
+.btn-secondary{padding:15px; border-radius:12px; border:1.5px solid rgba(110,70,35,.3); background:transparent; color:#fff; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit}
 
 /* ===== NATIJA: STATISTIKA + XATOLAR TAHLILI ===== */
 .res-stats{display:flex; gap:10px; justify-content:center; margin:2px 0 20px; flex-wrap:wrap}
@@ -418,7 +424,9 @@ body.has-dock{padding-bottom:96px}
       }
     }
     renderAudio();
-    if(SINGLE || (IS_QIROAT && READING_TEXT)){ renderAllSingle(); } else { renderQuestion(0); }
+    if(SINGLE || (IS_QIROAT && READING_TEXT)){ renderAllSingle(); return; }
+    if(partEligible()){ await partOffer(); return; }   // 30.11.2026: qismlab ishlash
+    renderQuestion(0);
   }
 
   function isAr(t){return /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/.test(t||'');}
@@ -564,7 +572,7 @@ body.has-dock{padding-bottom:96px}
   }
   function renderQuestion(i){
     cur=i; const item=QUESTIONS[i]; ensureOrder(item);
-    document.getElementById('qCounter').textContent='Savol '+(i+1)+' / '+QUESTIONS.length;
+    document.getElementById('qCounter').textContent=(PART_MODE?(PART_I+1)+'-qism / '+PART_N+' · ':'')+'Savol '+(i+1)+' / '+QUESTIONS.length;
     document.getElementById('gfill').style.width=(answeredCount/QUESTIONS.length*100)+'%';
 
     let promptHtml;
@@ -595,6 +603,7 @@ body.has-dock{padding-bottom:96px}
     const item=QUESTIONS[i];
     if(item._answered!=null) return;
     item._answered=oi; answeredCount++;
+    if(PART_MODE) partSave();   // qism o'rtasida yopilsa ham javoblar yo'qolmasin
     const correct=(oi===item._correct);
     if(correct) correctCount++;
     applyAnswered(i);
@@ -929,6 +938,132 @@ body.has-dock{padding-bottom:96px}
   }
   function closeApp(){ try{ if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.close){ Telegram.WebApp.close(); return; } }catch(e){} history.back(); }
 
+
+  // ====== QISMLAB ISHLASH (30.11.2026, Azam) ======
+  // «Daraja oshgan sari 100-150 ta savolni bittada yecha olmayapmiz». Uzun mufradot/qovaid
+  // dars testi (taxminiy vaqti > 25 daqiqa) boshida tanlov: hammasi birdan YOKI ~20 daqiqalik
+  // qismlar. Qismlar orasida holat (savollar tartibi + javoblar) Telegram CloudStorage +
+  // localStorage'da saqlanadi ('p_<dars>'), sahifani yopib keyin davom etish mumkin.
+  // Botga natija FAQAT barcha qismlar tugagach yuboriladi (jami ball, odatdagi o'tish chegarasi) --
+  // shungacha o'quvchi shu darsda qoladi, keyingi darsga o'tib ketmaydi.
+  // Yakuniy imtihonlar, mashq, takror, mini-test, qiroat, istima -- qismlarga bo'linmaydi.
+  const PART_MIN = 20;
+  let PART_MODE=false, PART_I=0, PART_N=1, PART_K=0, PART_MINS=0, FULLQ=null, FULL_MIN=0, WAIT_CHOICE=false;
+  function partKey(){ return 'p_'+darsId; }
+  function partEligible(){
+    return !!darsId && !PRACTICE && !TAKROR.length && !MINI.length && !SINGLE && !IS_QIROAT && !READING_TEXT
+      && /_(mufradot|qovaid)$/.test(darsId) && !/yakuniy/.test(darsId)
+      && QUESTIONS.length >= 30 && MINUTES > 25;
+  }
+  function partPlan(){
+    var n=QUESTIONS.length, perQ=MINUTES/n;
+    var k=Math.max(10, Math.floor(PART_MIN/perQ));
+    var parts=Math.ceil(n/k); k=Math.ceil(n/parts);
+    return {k:k, parts:parts, min:Math.max(5, Math.ceil(k*perQ))};
+  }
+  function partSave(){
+    var a=FULLQ.map(function(q){ return (q._answered==null || !q._order) ? '-' : String(q._order[q._answered]); }).join('');
+    stSet(partKey(), JSON.stringify({o:FULLQ.map(function(q){return q._i;}), a:a, i:PART_I, k:PART_K, t:Date.now()}));
+  }
+  function partClear(){ try{ stSet(partKey(), null); }catch(e){} }
+  function partRestore(st){
+    // savollar saqlangan tartibda, javoblar asl variant indeksi bo'yicha tiklanadi
+    var byI={}; QUESTIONS.forEach(function(q){ byI[q._i]=q; });
+    if(!st || !Array.isArray(st.o) || st.o.length!==QUESTIONS.length) return false;
+    var arr=[]; for(var x=0;x<st.o.length;x++){ var q=byI[st.o[x]]; if(!q) return false; arr.push(q); }
+    var a=String(st.a||'');
+    arr.forEach(function(q,x){ var c=a.charAt(x); ensureOrder(q);
+      q._answered = (c && c!=='-') ? q._order.indexOf(parseInt(c,10)) : null;
+      if(q._answered<0) q._answered=null; });
+    QUESTIONS=arr; return true;
+  }
+  function partBegin(){
+    // joriy qism savollari -> QUESTIONS; hisoblagichlar shu qism bo'yicha
+    var from=PART_I*PART_K, slice=FULLQ.slice(from, from+PART_K);
+    QUESTIONS=slice;
+    answeredCount=slice.filter(function(q){return q._answered!=null;}).length;
+    correctCount=slice.filter(function(q){ ensureOrder(q); return q._answered!=null && q._answered===q._correct; }).length;
+    MINUTES=PART_MINS||MINUTES; reviewStarted=null;
+    var first=slice.findIndex(function(q){return q._answered==null;});
+    if(first<0){ partDone(); return; }   // bu qism oldin to'liq yechilgan (yopilib qolgan)
+    document.getElementById('timer').style.display='';
+    renderQuestion(first);
+    WAIT_CHOICE=false; startTimer();
+  }
+  function partStart(mode, st){
+    FULL_MIN=MINUTES;
+    var plan=partPlan();
+    if(mode==='full'){
+      partClear(); PART_MODE=false; WAIT_CHOICE=false;
+      document.getElementById('timer').style.display='';
+      renderQuestion(0); startTimer(); return;
+    }
+    PART_MODE=true; PART_N=plan.parts; PART_K=plan.k; PART_I=0;
+    if(st && partRestore(st)){ PART_K=parseInt(st.k,10)||plan.k; PART_N=Math.ceil(QUESTIONS.length/PART_K); PART_I=Math.min(parseInt(st.i,10)||0, PART_N-1); }
+    FULLQ=QUESTIONS.slice();
+    PART_MINS=Math.max(5, Math.ceil(PART_K*FULL_MIN/FULLQ.length));
+    partSave();
+    partBegin();
+  }
+  function partScreen(html){
+    document.getElementById('timer').style.display='none';
+    document.getElementById('qCounter').textContent='';
+    document.getElementById('navArea').innerHTML='';
+    document.getElementById('qCard').innerHTML='<div class="part-box">'+html+'</div>';
+    window.scrollTo({top:0});
+  }
+  async function partOffer(){
+    WAIT_CHOICE=true;
+    var st=null;
+    try{ var v=(await stGetMany([partKey()]))[partKey()]; if(v) st=JSON.parse(v); }catch(e){ st=null; }
+    var plan=partPlan(), n=QUESTIONS.length;
+    if(st && Array.isArray(st.o) && st.o.length===n){
+      var done=String(st.a||'').replace(/-/g,'').length, pi=(parseInt(st.i,10)||0)+1, pn=Math.ceil(n/(parseInt(st.k,10)||plan.k));
+      window._partSt=st;
+      partScreen('<div class="part-ic">⏸</div><div class="part-t">Testni qismlab ishlayapsiz</div>'+
+        '<div class="part-s">'+n+' ta savoldan <b>'+done+'</b> tasiga javob berilgan. Navbat: <b>'+pi+'-qism</b> ('+pn+' tadan).</div>'+
+        '<button class="btn-next" onclick="partStart(\'part\', window._partSt)">▶ '+pi+'-qismdan davom etish</button>'+
+        '<button class="part-alt" onclick="partClear(); partOfferFresh()">↺ Boshidan boshlash</button>');
+      return;
+    }
+    partOfferFresh();
+  }
+  function partOfferFresh(){
+    WAIT_CHOICE=true;
+    var plan=partPlan(), n=QUESTIONS.length;
+    partScreen('<div class="part-ic">📝</div><div class="part-t">Bu test: '+n+' ta savol</div>'+
+      '<div class="part-s">Hammasini birdan ishlasangiz ~<b>'+MINUTES+' daqiqa</b> ketadi. '+
+      'Vaqtingiz kam bo‘lsa — <b>'+plan.parts+' qismga</b> bo‘lib ishlang: har qismi ~'+plan.k+' savol, ~'+plan.min+' daqiqa. '+
+      'Har qismdan keyin to‘xtab, keyinroq davom etishingiz mumkin.</div>'+
+      '<div class="part-note">ℹ️ Qismlab ishlasangiz ham bu <b>bitta dars testi</b>: natija va keyingi darsga o‘tish faqat <b>barcha qismlar tugagach</b> hisoblanadi.</div>'+
+      '<button class="btn-next" onclick="partStart(\'part\')">⏱ '+PART_MIN+' daqiqalik qismlar bilan ishlash</button>'+
+      '<button class="part-alt" onclick="partStart(\'full\')">Hammasini birdan ishlash (~'+MINUTES+' daq)</button>');
+  }
+  function partDone(){
+    if(timerInt) clearInterval(timerInt);
+    clearDock();
+    var pc=correctCount, pk=QUESTIONS.length;
+    PART_I++;
+    if(PART_I<PART_N){
+      partSave();
+      var tot=FULLQ.filter(function(q){return q._answered!=null;}).length;
+      partScreen('<div class="part-ic">✅</div><div class="part-t">'+PART_I+'-qism tugadi</div>'+
+        '<div class="part-s">Bu qismda: '+pk+' ta savoldan <b>'+pc+'</b> tasi to‘g‘ri.<br>Jami: '+FULLQ.length+' tadan '+tot+' tasiga javob berdingiz. Qoldi: <b>'+(PART_N-PART_I)+' qism</b>.</div>'+
+        '<div class="part-note">ℹ️ Siz hali <b>shu darsdasiz</b>. Keyingi darsga test to‘liq tugagach o‘tasiz. Natijangiz saqlandi — xohlagan paytda shu testni ochib davom ettirasiz.</div>'+
+        '<button class="btn-next" onclick="partBegin()">▶ '+(PART_I+1)+'-qismni boshlash</button>'+
+        '<button class="part-alt" onclick="closeApp()">⏸ Keyinroq davom etaman</button>');
+      return;
+    }
+    // oxirgi qism -- hammasini yig'ib, odatdagi natija (jami ball, odatdagi o'tish chegarasi)
+    PART_MODE=false;
+    QUESTIONS=FULLQ; MINUTES=FULL_MIN;
+    QUESTIONS.forEach(function(q){ ensureOrder(q); });
+    answeredCount=QUESTIONS.filter(function(q){return q._answered!=null;}).length;
+    correctCount=QUESTIONS.filter(function(q){return q._answered!=null && q._answered===q._correct;}).length;
+    partSave();   // natija yuborilguncha saqlanib turadi (sendResult o'chiradi)
+    finish();
+  }
+
   // ====== NATIJA ======
   // Xato/javob berilmagan savollar uchun tahlil kartalarini quradi
   function fmtRev(t){ return String(t==null?'':t).split(/\n+/).map(function(x){return wrapMixed(x);}).join('<br>'); }
@@ -973,7 +1108,9 @@ body.has-dock{padding-bottom:96px}
 
   function finish(){
     clearDock();
-    if(finished) return; finished=true;
+    if(finished) return;
+    if(PART_MODE){ partDone(); return; }
+    finished=true;
     if(timerInt) clearInterval(timerInt);
     const pct=Math.round(correctCount/QUESTIONS.length*100), passed=pct>=PASS;
     document.getElementById('resPct').textContent=pct+'%';
@@ -1025,6 +1162,7 @@ body.has-dock{padding-bottom:96px}
     document.getElementById('resultScreen').style.display='flex';
   }
   function sendResult(p,passed){
+    partClear();
     if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.sendData){
       Telegram.WebApp.sendData(JSON.stringify(withAl({type:'test',dars:darsId,score:p,passed:passed,urinish:ATTEMPT||1,xato:WRONG_N})));
     } else {
@@ -1172,7 +1310,7 @@ body.has-dock{padding-bottom:96px}
       return true;
     }catch(e){ return true; }                                 // tarmoq xatosi -- ochiq
   }
-  (async function(){ if(!(await accessGate())) return; await loadConfig(); if(!NO_TIMER) startTimer(); })();
+  (async function(){ if(!(await accessGate())) return; await loadConfig(); if(!NO_TIMER && !WAIT_CHOICE) startTimer(); })();
 </script>
 <div class="fscale" id="fscale" style="display:none">
   <button onclick="adjScale(-0.12)" aria-label="Kichraytirish" title="Kichraytirish">A−</button>
