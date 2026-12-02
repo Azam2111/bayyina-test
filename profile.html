@@ -396,7 +396,12 @@
   function init() {
     var tg = window.Telegram && window.Telegram.WebApp;
     if (!tg || !tg.initData) {
-      showError("Bu sahifa faqat Bayyina bot ichidan ochiladi.<br>Botga qayting va \"Profilim\" tugmasini bosing.");
+      // b.493: pastdagi (reply) "Profilim" tugmasidan ochilganda Telegram initData
+      // bermaydi. Bunday holatda sendData ishlaydi -> bot inline tugma bilan profilni yuboradi.
+      if (tg && tg.platform && tg.platform !== "unknown" && typeof tg.sendData === "function") {
+        try { tg.sendData("profil_och"); return; } catch (e) {}
+      }
+      showError("Profil ochilmadi.<br>Botga <b>/profil</b> deb yozing va chiqqan tugmani bosing.");
       return;
     }
     tg.ready();
