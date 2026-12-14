@@ -1,0 +1,442 @@
+{
+ "title": "Fonetika — 3-nazorat (11–15-darslar va harflar imtihoni)",
+ "otish": 80,
+ "vaqt": 28,
+ "questions": [
+  {
+   "q": "Nima uchun ba'zi harflar 2, ba'zilari 4 ko'rinishli?",
+   "opts": [
+    "2 ko'rinishlilar keyingisiga ulanmaydi",
+    "2 ko'rinishlilarning nuqtasi yo'q",
+    "2 ko'rinishlilar faqat yo'g'on o'qiladi",
+    "2 ko'rinishlilar faqat boshida keladi"
+   ],
+   "correct": 0,
+   "izoh": "Keyingi harfga ulanmaydigan harflar (ا د ذ ر ز و) ikki ko'rinishli bo'ladi.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Ustida ikkita nuqtasi bor harflar qaysilar?",
+   "opts": [
+    "ت ، ي",
+    "ف ، ق",
+    "ت ، ق",
+    "ث ، ش"
+   ],
+   "correct": 2,
+   "izoh": "Ta va Qof — ustida ikki nuqta. Ya ning nuqtalari ostida.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Ustida uchta nuqtasi bor harflar qaysilar?",
+   "opts": [
+    "ث ، ش",
+    "ش ، س",
+    "ث ، ت",
+    "ث ، ق"
+   ],
+   "correct": 0,
+   "izoh": "Sa (ث) va Shin (ش) — ustida uchta nuqta.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Qaysi harflar o'zidan keyingisiga ulanmaydi?",
+   "opts": [
+    "ا د ذ ر ز و",
+    "د ذ ر ز ط ظ",
+    "ا و ي ه ن ل",
+    "ا ب ت ث ج ح"
+   ],
+   "correct": 0,
+   "izoh": "Olti harf keyingisiga ulanmaydi: ا د ذ ر ز و.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Sukun bilan kelsa tebratib o'qiladigan harflar?",
+   "opts": [
+    "خ ص ض غ ط",
+    "ق ك ت ب د",
+    "ق ط ب ج د",
+    "ب م و ف ل"
+   ],
+   "correct": 2,
+   "izoh": "Qalqala harflari — «قُطْبُ جَدٍّ»: ق ط ب ج د.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Shin (ش) yozilganda satrdan pastga tushadimi?",
+   "opts": [
+    "Hech qachon tushmaydi",
+    "Alohida va oxirida tushadi",
+    "Hamma shaklida tushadi",
+    "Faqat so'z boshida tushadi"
+   ],
+   "correct": 1,
+   "izoh": "Alohida va oxiridagi shaklida dumi satr ostiga tushadi; boshida va o'rtasida satr ustida qoladi.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Qaysi qatordagi harflar fatha bilan «o» bo'lib o'qiladi?",
+   "opts": [
+    "ق ك ج ش ي خ غ",
+    "ص ض ط ظ س ز ث",
+    "خ ص ض ط ظ غ ق",
+    "ح ع ه ء خ غ ق"
+   ],
+   "correct": 2,
+   "izoh": "Iste'lo harflari — «خُصَّ ضَغْطٍ قِظْ» — fatha bilan yo'g'on, «o» ga yaqin o'qiladi.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Bu harf qayerdan chiqadi?\nع",
+   "opts": [
+    "Bo'g'izning tubidan",
+    "Bo'g'izning yuqorisidan",
+    "Tilning orqa qismidan",
+    "Bo'g'izning o'rtasidan"
+   ],
+   "correct": 3,
+   "izoh": "'Ayn va Ha (ح) — bo'g'iz o'rtasidan.",
+   "teg": "D12"
+  },
+  {
+   "q": "Bu harf qayerdan chiqadi?\nخ",
+   "opts": [
+    "Bo'g'izning o'rtasidan",
+    "Ikki lab orasidan",
+    "Bo'g'izning yuqorisidan",
+    "Bo'g'izning tubidan"
+   ],
+   "correct": 2,
+   "izoh": "Xo va G'oyn — bo'g'izning og'izga yaqin (yuqori) qismidan.",
+   "teg": "D11"
+  },
+  {
+   "q": "Bu harf qanday chiqadi?\nض",
+   "opts": [
+    "Til uchi ustki milkka tegib",
+    "Til yoni oziq tishlarga tegib",
+    "Til uchi tishlar orasidan",
+    "Ikki lab yopilib"
+   ],
+   "correct": 1,
+   "izoh": "Dod — til yoni (chetlari) yuqori oziq tishlarga tegib chiqadi.",
+   "teg": "D13"
+  },
+  {
+   "q": "Bu harf qanday chiqadi?\nذ",
+   "opts": [
+    "Til uchi ustki tishlar uchiga tegib",
+    "Til yoni oziq tishlarga tegib",
+    "Pastki lab ustki tishlarga tegib",
+    "Til orqasi tanglayga tegib"
+   ],
+   "correct": 0,
+   "izoh": "Zal (ث، ظ bilan birga) — til uchi ustki old tishlar uchiga tegib chiqadi.",
+   "teg": "D14"
+  },
+  {
+   "q": "Bu harfning maxrajdoshi qaysi?\nع",
+   "opts": [
+    "ه",
+    "خ",
+    "ح",
+    "غ"
+   ],
+   "correct": 2,
+   "izoh": "'Ayn va Ha (ح) — ikkalasi bo'g'iz o'rtasidan.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Bu harfning maxrajdoshi qaysi?\nخ",
+   "opts": [
+    "ح",
+    "ع",
+    "غ",
+    "ق"
+   ],
+   "correct": 2,
+   "izoh": "Xo va G'oyn — ikkalasi bo'g'iz yuqorisidan.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Bu harfning maxrajdoshi qaysi?\nذ",
+   "opts": [
+    "د",
+    "ز",
+    "ض",
+    "ظ"
+   ],
+   "correct": 3,
+   "izoh": "Zal, Zo va Sa (ث) — til uchi bilan ustki tishlar uchidan.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Bu harfning maxrajdoshi qaysi?\nص",
+   "opts": [
+    "ش",
+    "س",
+    "ط",
+    "ض"
+   ],
+   "correct": 1,
+   "izoh": "Sod, Sin va Zay — bitta maxrajdan (safir harflari).",
+   "teg": "IMT"
+  },
+  {
+   "q": "Qaysi qator alifbo tartibida?",
+   "opts": [
+    "ث أ ج ر",
+    "أ ث ج ر",
+    "أ ث ر ج",
+    "أ ج ث ر"
+   ],
+   "correct": 1,
+   "izoh": "Alif, Ba, Ta, Sa, Jim, ... Ro.",
+   "teg": "IMT"
+  },
+  {
+   "q": "Alifbo tartibi to'g'ri bo'lgan qator qaysi?",
+   "opts": [
+    "س ض ف ظ",
+    "س ض ظ ف",
+    "ض س ظ ف",
+    "س ظ ض ف"
+   ],
+   "correct": 1,
+   "izoh": "...Sin, Shin, Sod, Dod, To, Zo, 'Ayn, G'oyn, Fa...",
+   "teg": "IMT"
+  },
+  {
+   "q": "«Zo» qaysi harf?",
+   "opts": [
+    "ظ",
+    "ذ",
+    "ط",
+    "ض"
+   ],
+   "correct": 0,
+   "izoh": "ظ — Zo; ط — To; ض — Dod; ذ — Zal.",
+   "teg": "D14"
+  },
+  {
+   "q": "Hams sifatidagi harf aytilganda nima bo'ladi?",
+   "opts": [
+    "Til tanglayga yopishadi",
+    "Nafas oqib chiqadi",
+    "Nafas to'xtab qoladi",
+    "Ovoz burundan chiqadi"
+   ],
+   "correct": 1,
+   "izoh": "Hams — harf aytilganda nafas oqib chiqadi.",
+   "teg": "D15"
+  },
+  {
+   "q": "Qaysi harf hams sifatiga ega?",
+   "opts": [
+    "م",
+    "د",
+    "ز",
+    "س"
+   ],
+   "correct": 3,
+   "izoh": "Hams harflari — «فَحَثَّهُ شَخْصٌ سَكَتَ». Sin ulardan biri.",
+   "teg": "D15"
+  },
+  {
+   "q": "🎧 1-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "نَزَرَ",
+    "نَذَرَ",
+    "نَظَرَ",
+    "نَضَرَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: نَظَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t1.mp3"
+  },
+  {
+   "q": "🎧 2-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "خَرَمَ",
+    "عَرَمَ",
+    "هَرَمَ",
+    "حَرَمَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: حَرَمَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t2.mp3"
+  },
+  {
+   "q": "🎧 3-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أَلِمَ",
+    "هَلِمَ",
+    "عَلِمَ",
+    "غَلِمَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: عَلِمَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t3.mp3"
+  },
+  {
+   "q": "🎧 4-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "ذَرَبَ",
+    "ضَرَبَ",
+    "ظَرَبَ",
+    "دَرَبَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: ضَرَبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t4.mp3"
+  },
+  {
+   "q": "🎧 5-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "غَرَبَ",
+    "خَرَبَ",
+    "عَرَبَ",
+    "قَرَبَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: غَرَبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t5.mp3"
+  },
+  {
+   "q": "🎧 6-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "زَهَبَ",
+    "ظَهَبَ",
+    "ذَهَبَ",
+    "دَهَبَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: ذَهَبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t6.mp3"
+  },
+  {
+   "q": "🎧 7-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "خَسَنُ",
+    "حَسَنُ",
+    "هَسَنُ",
+    "حَسَمُ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: حَسَنُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t7.mp3"
+  },
+  {
+   "q": "🎧 8-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "هَيْرُ",
+    "خَيْرُ",
+    "غَيْرُ",
+    "حَيْرُ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: خَيْرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t8.mp3"
+  },
+  {
+   "q": "🎧 9-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "عَمَلُ",
+    "غَمَلُ",
+    "أَمَلُ",
+    "عَمْلُ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: عَمَلُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t9.mp3"
+  },
+  {
+   "q": "🎧 10-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "حَمِلَ",
+    "خَمَلَ",
+    "هَمَلَ",
+    "حَمَلَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: حَمَلَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t10.mp3"
+  },
+  {
+   "q": "🎧 11-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "ضَهَرَ",
+    "ذَهَرَ",
+    "ظَهَرَ",
+    "زَهَرَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: ظَهَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t11.mp3"
+  },
+  {
+   "q": "🎧 12-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "ضَخَلَ",
+    "دَحَلَ",
+    "دَغَلَ",
+    "دَخَلَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: دَخَلَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t12.mp3"
+  },
+  {
+   "q": "🎧 13-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "بَحَثَ",
+    "بَأَثَ",
+    "بَعَثَ",
+    "بَعَسَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: بَعَثَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t13.mp3"
+  },
+  {
+   "q": "🎧 14-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "غَضِبَ",
+    "غَدِبَ",
+    "خَضِبَ",
+    "غَظِبَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: غَضِبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t14.mp3"
+  },
+  {
+   "q": "🎧 15-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "نَفَذَ",
+    "نَفَزَ",
+    "نَفَظَ",
+    "نَفَدَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: نَفَدَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_3_t15.mp3"
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "title": "Fonetika — 1-nazorat (1–5-darslar)",
+ "otish": 80,
+ "vaqt": 21,
+ "questions": [
+  {
+   "q": "Harf ustidagi qiya chiziq — fatha (ـَ) qanday o'qiladi?",
+   "opts": [
+    "«a» tovushi bilan",
+    "Unlisiz o'qiladi",
+    "«i» tovushi bilan",
+    "«u» tovushi bilan"
+   ],
+   "correct": 0,
+   "izoh": "Fatha — «a», kasra — «i», damma — «u».",
+   "teg": "D1"
+  },
+  {
+   "q": "Bu bo'g'in qanday o'qiladi?\nزُ",
+   "opts": [
+    "z",
+    "zu",
+    "zi",
+    "za"
+   ],
+   "correct": 1,
+   "izoh": "Damma (ـُ) — «u»: زُ = zu.",
+   "teg": "D1"
+  },
+  {
+   "q": "Sukun (ـْ) nimani bildiradi?",
+   "opts": [
+    "Harf unlisiz o'qiladi",
+    "Harf «a» bilan o'qiladi",
+    "Harf cho'zib o'qiladi",
+    "Harf yo'g'on o'qiladi"
+   ],
+   "correct": 0,
+   "izoh": "Sukunli harf unlisiz, oldingi bo'g'inga qo'shilib o'qiladi.",
+   "teg": "D1"
+  },
+  {
+   "q": "Alif harfi nechta ko'rinishli?",
+   "opts": [
+    "To'rt ko'rinishli",
+    "Uch ko'rinishli",
+    "Ikki ko'rinishli",
+    "Bir ko'rinishli"
+   ],
+   "correct": 2,
+   "izoh": "Alif keyingi harfga ulanmaydi, shuning uchun ikki ko'rinishli.",
+   "teg": "D1"
+  },
+  {
+   "q": "Harf maxraji va sifatini o'rganish nima uchun kerak?",
+   "opts": [
+    "Grammatikani tushunish uchun",
+    "Harfni chiroyli yozish uchun",
+    "So'z ma'nosini bilish uchun",
+    "Harfni to'g'ri talaffuz qilish uchun"
+   ],
+   "correct": 3,
+   "izoh": "Maxraj — harf chiqadigan joy, sifat — chiqish holati. Ikkalasi to'g'ri talaffuz uchun.",
+   "teg": "D1"
+  },
+  {
+   "q": "Qaysi harf ikki ko'rinishli?",
+   "opts": [
+    "ت",
+    "ر",
+    "م",
+    "ن"
+   ],
+   "correct": 1,
+   "izoh": "Ro keyingi harfga ulanmaydi — ikki ko'rinishli. Mim, Nun, Ta to'rt ko'rinishli.",
+   "teg": "D2"
+  },
+  {
+   "q": "Qaysi harf talaffuzida ikki lab yopiladi?",
+   "opts": [
+    "ر",
+    "ل",
+    "م",
+    "ن"
+   ],
+   "correct": 2,
+   "izoh": "Mim ikki lab yopilib aytiladi.",
+   "teg": "D2"
+  },
+  {
+   "q": "Qaysi harf o'zidan keyingi harfga ulanmaydi?",
+   "opts": [
+    "ل",
+    "ز",
+    "ي",
+    "ك"
+   ],
+   "correct": 1,
+   "izoh": "Zay keyingi harfga ulanmaydi; Kaf, Ya, Lam ulanadi.",
+   "teg": "D2–D5"
+  },
+  {
+   "q": "Ustida ikkita nuqtasi bor harf qaysi?",
+   "opts": [
+    "ن",
+    "ب",
+    "ي",
+    "ت"
+   ],
+   "correct": 3,
+   "izoh": "Ta — ustida ikki nuqta. Ya — ostida ikki, Nun — ustida bitta, Ba — ostida bitta.",
+   "teg": "D3–D4"
+  },
+  {
+   "q": "Bu qaysi harfning so'z boshidagi shakli?\nيـ",
+   "opts": [
+    "Ta",
+    "Ba",
+    "Ya",
+    "Nun"
+   ],
+   "correct": 2,
+   "izoh": "Boshidagi shakllar bir xil, nuqtasi farq qiladi: ostida ikki nuqta — Ya.",
+   "teg": "D4"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nأَنْتُمْ",
+   "opts": [
+    "antum",
+    "antam",
+    "intum",
+    "anatum"
+   ],
+   "correct": 0,
+   "izoh": "أَ — a, نْ — n (sukun), تُ — tu, مْ — m: antum.",
+   "teg": "D3"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nزَيْنَبُ",
+   "opts": [
+    "zayinabu",
+    "zaynibu",
+    "ziynabu",
+    "zaynabu"
+   ],
+   "correct": 3,
+   "izoh": "زَ — za, يْ — y (sukun), نَ — na, بُ — bu: zaynabu.",
+   "teg": "D4"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nمَرْيَمُ",
+   "opts": [
+    "mariyamu",
+    "miryamu",
+    "maryumu",
+    "maryamu"
+   ],
+   "correct": 3,
+   "izoh": "مَ — ma, رْ — r, يَ — ya, مُ — mu: maryamu.",
+   "teg": "D4"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nكَتَبَ",
+   "opts": [
+    "kutiba",
+    "kataba",
+    "katabu",
+    "katiba"
+   ],
+   "correct": 1,
+   "izoh": "Uchala harf fathali: ka-ta-ba.",
+   "teg": "D5"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nأَكَلْتُمْ",
+   "opts": [
+    "akiltum",
+    "akaltum",
+    "akaltam",
+    "akalatum"
+   ],
+   "correct": 1,
+   "izoh": "أَ-كَ-لْ-تُ-مْ: a-ka-l-tu-m — akaltum.",
+   "teg": "D5"
+  },
+  {
+   "q": "Qaysi so'zda sukunli harf YO'Q?",
+   "opts": [
+    "زَيْنُ",
+    "بَيْتُ",
+    "أَنْتَ",
+    "كَتَبَ"
+   ],
+   "correct": 3,
+   "izoh": "كَتَبَ da hamma harf harakatli; qolganlarida sukun bor (نْ، يْ).",
+   "teg": "D2–D5"
+  },
+  {
+   "q": "Alifboda «Ba» dan keyin qaysi harf keladi?",
+   "opts": [
+    "ث",
+    "ت",
+    "ن",
+    "ي"
+   ],
+   "correct": 1,
+   "izoh": "Alif, Ba, Ta, Sa... — Ba dan keyin Ta (ت).",
+   "teg": "D1"
+  },
+  {
+   "q": "🎧 1-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "كُتِبَ",
+    "كَتَبُ",
+    "كَتِبَ",
+    "كَتَبَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: كَتَبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t1.mp3"
+  },
+  {
+   "q": "🎧 2-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "نَزَلَ",
+    "نَزِلَ",
+    "نَزَرَ",
+    "مَزَلَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: نَزَلَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t2.mp3"
+  },
+  {
+   "q": "🎧 3-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أَكَلْتَ",
+    "أَكَلْتُمْ",
+    "أَكَلْتُ",
+    "أَكَلَتْ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: أَكَلْتُمْ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t3.mp3"
+  },
+  {
+   "q": "🎧 4-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "بِنْتُ",
+    "بَيْنَ",
+    "بَيْتُ",
+    "مَيْتُ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: بَيْتُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t4.mp3"
+  },
+  {
+   "q": "🎧 5-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "زَمْزَمُ",
+    "رَمْرَمُ",
+    "مَرْزَمُ",
+    "مَرْمَرُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: مَرْمَرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t5.mp3"
+  },
+  {
+   "q": "🎧 6-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أُمِرَ",
+    "أَمَرَ",
+    "أَمِرَ",
+    "أَمْرُ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: أَمَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t6.mp3"
+  },
+  {
+   "q": "🎧 7-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "تُرِكَ",
+    "تَرَكَ",
+    "تَرْكُ",
+    "تَرِكَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: تَرَكَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t7.mp3"
+  },
+  {
+   "q": "🎧 8-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "لُزِمَ",
+    "لَزْمُ",
+    "لَزَمَ",
+    "لَزِمَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: لَزِمَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t8.mp3"
+  },
+  {
+   "q": "🎧 9-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "رَيْنَبُ",
+    "زَيْنَبُ",
+    "زَيْتَبُ",
+    "زَيْنَمُ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: زَيْنَبُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t9.mp3"
+  },
+  {
+   "q": "🎧 10-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أَنْتِمْ",
+    "أَنْتَمْ",
+    "أَنْتُمْ",
+    "إِنْتُمْ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: أَنْتُمْ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t10.mp3"
+  },
+  {
+   "q": "🎧 11-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "بُلْبُلُ",
+    "بَلْبَلُ",
+    "بِلْبِلُ",
+    "بُلْبِلُ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: بُلْبُلُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t11.mp3"
+  },
+  {
+   "q": "🎧 12-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "مُمْكُنُ",
+    "مَمْكِنُ",
+    "مُمْكِنُ",
+    "مُمْكَنُ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: مُمْكِنُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_1_t12.mp3"
+  }
+ ]
+}

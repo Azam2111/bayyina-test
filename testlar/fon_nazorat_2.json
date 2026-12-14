@@ -1,0 +1,381 @@
+{
+ "title": "Fonetika — 2-nazorat (6–10-darslar)",
+ "otish": 80,
+ "vaqt": 22,
+ "questions": [
+  {
+   "q": "Qaysi harf o'zidan keyingi harfga ulanmaydi?",
+   "opts": [
+    "ق",
+    "ف",
+    "و",
+    "ه"
+   ],
+   "correct": 2,
+   "izoh": "Vov keyingi harfga ulanmaydi — ikki ko'rinishli.",
+   "teg": "D6"
+  },
+  {
+   "q": "Bu qaysi harfning so'z boshidagi shakli?\nهـ",
+   "opts": [
+    "Ha",
+    "Fa",
+    "Qof",
+    "Mim"
+   ],
+   "correct": 0,
+   "izoh": "هـ — Ha harfining so'z boshidagi shakli.",
+   "teg": "D6"
+  },
+  {
+   "q": "Fa (ف) va Qof (ق) nuqtalari qanday farq qiladi?",
+   "opts": [
+    "Ikkalasida bitta nuqta",
+    "Fa — ikkita, Qof — bitta",
+    "Ikkalasida ikkita nuqta",
+    "Fa — bitta, Qof — ikkita"
+   ],
+   "correct": 3,
+   "izoh": "Fa ustida bitta nuqta, Qof ustida ikkita nuqta.",
+   "teg": "D7"
+  },
+  {
+   "q": "Qaysi harf talaffuzida pastki lab ustki tishlarga tegadi?",
+   "opts": [
+    "م",
+    "ف",
+    "و",
+    "ب"
+   ],
+   "correct": 1,
+   "izoh": "Fa — pastki lab ichi ustki old tishlar uchiga tegib aytiladi.",
+   "teg": "D7"
+  },
+  {
+   "q": "Qof (ق) qayerdan chiqadi?",
+   "opts": [
+    "Til orqasi va tanglaydan",
+    "Bo'g'izning o'rtasidan",
+    "Til uchi va tishlardan",
+    "Ikki labdan"
+   ],
+   "correct": 0,
+   "izoh": "Qof — tilning eng orqa qismi yuqori tanglayga tegib chiqadi.",
+   "teg": "D7"
+  },
+  {
+   "q": "Bu so'zdagi birinchi harf qaysi?\nشَهْرُ",
+   "opts": [
+    "Sin",
+    "Shin",
+    "Sa",
+    "Sod"
+   ],
+   "correct": 1,
+   "izoh": "Ustida uchta nuqta va uch tishli — Shin (ش).",
+   "teg": "D8"
+  },
+  {
+   "q": "Qaysi so'z «Sod» harfi bilan boshlanadi?",
+   "opts": [
+    "صَبَرَ",
+    "شَهِدَ",
+    "سَبَقُ",
+    "ثَمَرُ"
+   ],
+   "correct": 0,
+   "izoh": "صَبَرَ — Sod (ص) bilan boshlanadi.",
+   "teg": "D9"
+  },
+  {
+   "q": "Qaysi harf o'zbek tilida yo'q?",
+   "opts": [
+    "ف",
+    "ش",
+    "س",
+    "ث"
+   ],
+   "correct": 3,
+   "izoh": "Sa (ث) — til uchi tishlar orasidan chiqadi, o'zbek tilida bunday tovush yo'q.",
+   "teg": "D9"
+  },
+  {
+   "q": "«To» (ط) harfi qanday o'qiladi?",
+   "opts": [
+    "Ingichka «d» kabi",
+    "Yo'g'on «t» kabi",
+    "Yo'g'on «s» kabi",
+    "Ingichka «t» kabi"
+   ],
+   "correct": 1,
+   "izoh": "To — yo'g'on «t». Ingichka «t» — Ta (ت).",
+   "teg": "D10"
+  },
+  {
+   "q": "Alifboda «Sin» dan keyin qaysi harf keladi?",
+   "opts": [
+    "ص",
+    "ط",
+    "ث",
+    "ش"
+   ],
+   "correct": 3,
+   "izoh": "...Sin, Shin, Sod, Dod... — Sin dan keyin Shin.",
+   "teg": "D8"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nفَهِمَ",
+   "opts": [
+    "fuhima",
+    "fahima",
+    "fahma",
+    "fahama"
+   ],
+   "correct": 1,
+   "izoh": "فَ — fa, هِ — hi, مَ — ma: fahima.",
+   "teg": "D6"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nقَمَرُ",
+   "opts": [
+    "qomru",
+    "qomaru",
+    "qumaru",
+    "qomiru"
+   ],
+   "correct": 1,
+   "izoh": "قَ — qo (Qof yo'g'on), مَ — ma, رُ — ru: qomaru.",
+   "teg": "D7"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nشُكْرُ",
+   "opts": [
+    "shukru",
+    "shakru",
+    "shukuru",
+    "shikru"
+   ],
+   "correct": 0,
+   "izoh": "شُ — shu, كْ — k (sukun), رُ — ru: shukru.",
+   "teg": "D8"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nمُسْلِمُ",
+   "opts": [
+    "musalimu",
+    "muslamu",
+    "muslimu",
+    "maslimu"
+   ],
+   "correct": 2,
+   "izoh": "مُ — mu, سْ — s, لِ — li, مُ — mu: muslimu.",
+   "teg": "D8"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nجَبَلُ",
+   "opts": [
+    "jabalu",
+    "jibalu",
+    "jablu",
+    "jabila"
+   ],
+   "correct": 0,
+   "izoh": "جَ — ja, بَ — ba, لُ — lu: jabalu.",
+   "teg": "D10"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nسَفَرُ",
+   "opts": [
+    "safara",
+    "safru",
+    "sifaru",
+    "safaru"
+   ],
+   "correct": 3,
+   "izoh": "سَ — sa, فَ — fa, رُ — ru: safaru.",
+   "teg": "D6–D10"
+  },
+  {
+   "q": "🎧 1-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "ثَبَرَ",
+    "صَبَرَ",
+    "سَبَرَ",
+    "زَبَرَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: صَبَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t1.mp3"
+  },
+  {
+   "q": "🎧 2-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "طَلَمَ",
+    "طَلَبَ",
+    "تَلَبَ",
+    "تَلَمَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: طَلَبَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t2.mp3"
+  },
+  {
+   "q": "🎧 3-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "كُلْبُ",
+    "قَلْبُ",
+    "كَلْبُ",
+    "قُلْبُ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: قَلْبُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t3.mp3"
+  },
+  {
+   "q": "🎧 4-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "نَصَرَ",
+    "نَسَرَ",
+    "نَثَرَ",
+    "نَشَرَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: نَثَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t4.mp3"
+  },
+  {
+   "q": "🎧 5-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "فَهِمَ",
+    "فَهَمَ",
+    "وَهِمَ",
+    "وَهَمَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: وَهِمَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t5.mp3"
+  },
+  {
+   "q": "🎧 6-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "قُمَرُ",
+    "كَمَرُ",
+    "قَمْرُ",
+    "قَمَرُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: قَمَرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t6.mp3"
+  },
+  {
+   "q": "🎧 7-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "سَيْفُ",
+    "صَيْبُ",
+    "ثَيْفُ",
+    "صَيْفُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: صَيْفُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t7.mp3"
+  },
+  {
+   "q": "🎧 8-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "صَفَرُ",
+    "ثَفَرُ",
+    "سَفْرُ",
+    "سَفَرُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: سَفَرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t8.mp3"
+  },
+  {
+   "q": "🎧 9-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "طَرَفُ",
+    "تَرْفُ",
+    "طَرْفُ",
+    "تَرَفُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: تَرَفُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t9.mp3"
+  },
+  {
+   "q": "🎧 10-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "سَبْطُ",
+    "ثَبْتُ",
+    "صَبْطُ",
+    "سَبْتُ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: سَبْطُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t10.mp3"
+  },
+  {
+   "q": "🎧 11-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "شَهَرُ",
+    "سَهْرُ",
+    "شَهْرُ",
+    "جَهْرُ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: شَهْرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t11.mp3"
+  },
+  {
+   "q": "🎧 12-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "فَلَقَ",
+    "فَلْقُ",
+    "فَلَقُ",
+    "فَلَكُ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: فَلَقُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t12.mp3"
+  },
+  {
+   "q": "🎧 13-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "شَمَلُ",
+    "جَمْلُ",
+    "جَبَلُ",
+    "جَمَلُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: جَمَلُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t13.mp3"
+  },
+  {
+   "q": "🎧 14-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "مُسْتَطِرُ",
+    "مُسْتَطَرُ",
+    "مُسْتَتِرُ",
+    "مُصْتَطِرُ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: مُسْتَطِرُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_2_t14.mp3"
+  }
+ ]
+}

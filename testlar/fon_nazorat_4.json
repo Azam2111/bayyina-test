@@ -1,0 +1,437 @@
+{
+ "title": "Fonetika — yakuniy: harf sifatlari (15–18-darslar)",
+ "otish": 80,
+ "vaqt": 30,
+ "questions": [
+  {
+   "q": "Jahrning ziddi ...",
+   "opts": [
+    "Bayniya",
+    "Hams",
+    "Roxova",
+    "Istifola"
+   ],
+   "correct": 1,
+   "izoh": "Jahr ↔ hams.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Itboq va iste'lo sifati bor bo'lgan harf qaysi?",
+   "opts": [
+    "G'oyn غ",
+    "Xo خ",
+    "Qof ق",
+    "Sod ص"
+   ],
+   "correct": 3,
+   "izoh": "Xo, G'oyn, Qof — iste'lo, lekin infitoh. Sod — itboq ham, iste'lo ham.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Lin 'umar (لِنْ عُمَر) ga kiruvchi harflar qaysi sifatga ega?",
+   "opts": [
+    "Iste'lo",
+    "Roxova",
+    "Shidda",
+    "Bayniya"
+   ],
+   "correct": 3,
+   "izoh": "ل ن ع م ر — bayniya harflari.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Hams va shidda sifatiga ega harf qaysi?",
+   "opts": [
+    "Jim ج",
+    "Ba ب",
+    "Sa ث",
+    "Ta ت"
+   ],
+   "correct": 3,
+   "izoh": "Ta — hams va shidda. Ba, Jim — jahr; Sa — roxova.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Itboq harflari qaysilar?",
+   "opts": [
+    "لِنْ عُمَر",
+    "ص ض ط ظ",
+    "أَجِدْ قَطٍ بَكَتْ",
+    "خُصَّ ضَغْطٍ قِظْ"
+   ],
+   "correct": 1,
+   "izoh": "Itboq — ص ض ط ظ. خُصَّ ضَغْطٍ قِظْ — iste'lo, أَجِدْ قَطٍ بَكَتْ — shidda, لِنْ عُمَر — bayniya.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Quyidagilardan qaysi birining ziddi yo'q?",
+   "opts": [
+    "Iste'lo",
+    "Jahr",
+    "Roxova",
+    "Safir"
+   ],
+   "correct": 3,
+   "izoh": "Safir — ziddi yo'q sifat.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Quyidagilardan qaysi sifat Qof harfida yo'q?",
+   "opts": [
+    "Qalqala",
+    "Jahr",
+    "Iste'lo",
+    "Itboq"
+   ],
+   "correct": 3,
+   "izoh": "Qof — jahr, shidda, iste'lo, infitoh, qalqala. Itboq yo'q.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Inhirof sifati qaysi harflarda bor?",
+   "opts": [
+    "Ro ر va Lam ل",
+    "Lam ل va Dod ض",
+    "Lam ل va Mim م",
+    "Zay ز va Lam ل"
+   ],
+   "correct": 0,
+   "izoh": "Inhirof — Ro va Lam.",
+   "teg": "TEST"
+  },
+  {
+   "q": "(Shidda, jahr, qalqala, istifola, infitoh) qaysi harfda jamlangan?",
+   "opts": [
+    "Ba ب",
+    "Jim ج",
+    "Barchasi to'g'ri",
+    "Dal د"
+   ],
+   "correct": 2,
+   "izoh": "Ba, Jim, Dal — uchalasida ham shu beshta sifat bor.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Qof ق harfiga mos keluvchi sifatlar qaysilar?",
+   "opts": [
+    "Jahr, roxova, iste'lo, qalqala",
+    "Jahr, shidda, iste'lo, qalqala",
+    "Jahr, shidda, inhirof, qalqala",
+    "Jahr, shidda, itboq, qalqala"
+   ],
+   "correct": 1,
+   "izoh": "Qof — jahr, shidda, iste'lo, (infitoh), qalqala.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Harf sifatlari jami nechta?",
+   "opts": [
+    "12 ta",
+    "14 ta",
+    "17 ta",
+    "19 ta"
+   ],
+   "correct": 2,
+   "izoh": "Ziddi bor 9 ta (jahr, hams, shidda, roxova, bayniya, iste'lo, istifola, itboq, infitoh) + ziddi yo'q 8 ta = 17.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Ro (ر) harfida nechta sifat bor?",
+   "opts": [
+    "4 ta",
+    "6 ta",
+    "5 ta",
+    "7 ta"
+   ],
+   "correct": 1,
+   "izoh": "Ro — jahr, bayniya, istifola, infitoh, inhirof, takrir: 6 ta.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Talaffuzning yo'g'onligini bildiruvchi sifat?",
+   "opts": [
+    "Istifola",
+    "Hams",
+    "Iste'lo",
+    "Infitoh"
+   ],
+   "correct": 2,
+   "izoh": "Iste'lo — til orqasi ko'tarilib, harf yo'g'on chiqadi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Maxrajga suyanishiga ko'ra harflar qanday bo'linadi?",
+   "opts": [
+    "Itboq va infitoh",
+    "Jahr va hams",
+    "Shidda, roxova, bayniya",
+    "Iste'lo va istifola"
+   ],
+   "correct": 2,
+   "izoh": "Ovozning maxrajda to'xtashi/oqishi: shidda, roxova, bayniya.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Tovush paychalari tebranishiga ko'ra qanday bo'linadi?",
+   "opts": [
+    "Jahr va hams",
+    "Shidda va roxova",
+    "Itboq va infitoh",
+    "Iste'lo va istifola"
+   ],
+   "correct": 0,
+   "izoh": "Jahr — nafas to'xtaydi (ovoz kuchli), hams — nafas oqadi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Sukunli holatda qaysi harflarni cho'zib turish mumkin?",
+   "opts": [
+    "Shidda harflarini",
+    "Roxova harflarini",
+    "Shidda-hams harflarini",
+    "Qalqala harflarini"
+   ],
+   "correct": 1,
+   "izoh": "Roxovada ovoz to'xtamay oqadi — sukunda cho'zib turish mumkin.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Itboq va iste'lo bog'liqligi qanday?",
+   "opts": [
+    "Ikkalasi bir xil harflar",
+    "Har itboq harfi iste'lo ham",
+    "Ular umuman kesishmaydi",
+    "Har iste'lo harfi itboq ham"
+   ],
+   "correct": 1,
+   "izoh": "ص ض ط ظ — itboq ham, iste'lo ham. خ غ ق — faqat iste'lo.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Fatha bilan «o» bo'ladigan harflar qaysi sifatga ega?",
+   "opts": [
+    "Shidda",
+    "Iste'lo",
+    "Jahr",
+    "Istifola"
+   ],
+   "correct": 1,
+   "izoh": "خ ص ض ط ظ غ ق — iste'lo harflari.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Istifola sifatidagi harflar qanday o'qiladi?",
+   "opts": [
+    "Yo'g'on",
+    "Ingichka",
+    "Tebratib",
+    "Burundan"
+   ],
+   "correct": 1,
+   "izoh": "Istifola — til pastda qoladi, harf ingichka chiqadi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Shidda sifatining ta'rifi?",
+   "opts": [
+    "Ovoz burundan chiqadi",
+    "Nafas oqib chiqadi",
+    "Ovoz to'xtovsiz oqadi",
+    "Ovoz to'xtaydi, oqmaydi"
+   ],
+   "correct": 3,
+   "izoh": "Shidda — maxrajga kuchli suyangani uchun ovoz to'xtab qoladi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Safir sifati qaysi harflarda bor?",
+   "opts": [
+    "ش ض ر",
+    "ص ز س",
+    "ق ط ب",
+    "م ن و"
+   ],
+   "correct": 1,
+   "izoh": "Safir — hushtakka o'xshash ovoz: Sod, Zay, Sin.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Tafashshi sifati qaysi harfda bor?",
+   "opts": [
+    "ر",
+    "ض",
+    "ش",
+    "ل"
+   ],
+   "correct": 2,
+   "izoh": "Tafashshi — havo og'izda yoyiladi: Shin.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Istitola sifati qaysi harfda bor?",
+   "opts": [
+    "ص",
+    "ظ",
+    "ش",
+    "ض"
+   ],
+   "correct": 3,
+   "izoh": "Istitola — ovoz maxraj bo'ylab cho'ziladi: Dod.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "G'unna sifati qaysi harflarda bor?",
+   "opts": [
+    "ر ، ل",
+    "م ، ن",
+    "و ، ي",
+    "ل ، ن"
+   ],
+   "correct": 1,
+   "izoh": "G'unna — burundan chiqadigan ovoz: Mim va Nun.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Lin sifati qaysi harflarda bor?",
+   "opts": [
+    "م ، ن",
+    "ر ، ل",
+    "ا ، و",
+    "و ، ي"
+   ],
+   "correct": 3,
+   "izoh": "Lin — sukunli Vov va Ya (oldingi harf fathali).",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "🎧 1-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "زَلَمَ",
+    "ذَلَمَ",
+    "ضَلَمَ",
+    "ظَلَمَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: ظَلَمَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t1.mp3"
+  },
+  {
+   "q": "🎧 2-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "سَطَرَ",
+    "صَطَرَ",
+    "سَتَرَ",
+    "صَتَرَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: سَطَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t2.mp3"
+  },
+  {
+   "q": "🎧 3-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أَخْسَنَ",
+    "أَعْسَنَ",
+    "أَحْسَنَ",
+    "أَهْسَنَ"
+   ],
+   "correct": 2,
+   "izoh": "O'qilgan so'z: أَحْسَنَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t3.mp3"
+  },
+  {
+   "q": "🎧 4-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "قَدَرَ",
+    "غَدَرَ",
+    "قَذَرَ",
+    "كَدَرَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: قَدَرَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t4.mp3"
+  },
+  {
+   "q": "🎧 5-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "صَدَقَ",
+    "صَذَقَ",
+    "صَدَكَ",
+    "سَدَقَ"
+   ],
+   "correct": 0,
+   "izoh": "O'qilgan so'z: صَدَقَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t5.mp3"
+  },
+  {
+   "q": "🎧 6-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "تَبَعَ",
+    "طَبَأَ",
+    "ضَبَعَ",
+    "طَبَعَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: طَبَعَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t6.mp3"
+  },
+  {
+   "q": "🎧 7-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "حَصَدَ",
+    "هَسَدَ",
+    "خَسَدَ",
+    "حَسَدَ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: حَسَدَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t7.mp3"
+  },
+  {
+   "q": "🎧 8-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "أَكْبَلَ",
+    "أَقْبَلَ",
+    "أَغْبَلَ",
+    "أَقْبَرَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: أَقْبَلَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t8.mp3"
+  },
+  {
+   "q": "🎧 9-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "نَظِجَ",
+    "نَضِجَ",
+    "نَدِجَ",
+    "نَذِجَ"
+   ],
+   "correct": 1,
+   "izoh": "O'qilgan so'z: نَضِجَ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t9.mp3"
+  },
+  {
+   "q": "🎧 10-audio: qaysi so'z o'qildi?",
+   "opts": [
+    "ثَلْخُ",
+    "سَلْجُ",
+    "ذَلْجُ",
+    "ثَلْجُ"
+   ],
+   "correct": 3,
+   "izoh": "O'qilgan so'z: ثَلْجُ",
+   "teg": "ISTIMA",
+   "audio": "audio/fon/fon_nazorat_4_t10.mp3"
+  }
+ ]
+}
