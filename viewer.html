@@ -862,7 +862,8 @@ body.has-dock{padding-bottom:96px}
   function pqSet(a){ try{ localStorage.setItem('bx_pq', JSON.stringify(a.slice(-8))); }catch(e){} }
   function cut(t,n){ t=String(t==null?'':t).replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim(); return t.length>n?t.slice(0,n):t; }
   function buildAttempt(){
-    var mode = TAKROR.length?'takror':(MINI.length?'mini':'test');
+    // b.592 (14.12.2026): ixtiyoriy mashq (?mashq=1) ham botga boradi -- faqat faollik kuni uchun.
+    var mode = PRACTICE?'mashq':(TAKROR.length?'takror':(MINI.length?'mini':'test'));
     var t={}, w=[], r=[];
     QUESTIONS.forEach(function(q){
       var d = mode==='takror' ? (q._rec&&q._rec.dars) : (mode==='mini' ? q._src : darsId);
@@ -872,6 +873,7 @@ body.has-dock{padding-bottom:96px}
       t[d]=t[d]||[0,0]; t[d][0]++; if(ok) t[d][1]++;
       // b.572: 5-element -- o'quvchi tanlagan variant (bot qaysi xatoni qilganini ko'radi)
       var ch = (q._answered!=null && q._order) ? (q.opts||[])[q._order[q._answered]] : '';
+      if(mode==='mashq') return;   // mashq xatolari tahlilga yuborilmaydi
       if(!ok && w.length<60) w.push([d,h,cut(q.q||'',400),cut((q.opts||[])[q.correct],200),cut(ch,120)]);
       else if(ok && mode!=='test' && r.length<40) r.push([d,h]);
     });
@@ -1156,7 +1158,7 @@ body.has-dock{padding-bottom:96px}
     document.getElementById('resTitle').textContent=passed?"Ajoyib! O'tdingiz":"Yana bir bor urinib ko'ring";
     document.getElementById('resSub').textContent=correctCount+' / '+QUESTIONS.length+" ta savolga to'g'ri javob berdingiz.";
     buildReview();
-    if(!PRACTICE) recordAnswers();
+    recordAnswers();   // b.592: mashq ham (m:'mashq') -- bot faol kun deb sanaydi
     if(PRACTICE){
       document.getElementById("resTitle").textContent="Mashq yakunlandi";
       const msg=document.getElementById("resMsg"); msg.className="res-msg pass";
