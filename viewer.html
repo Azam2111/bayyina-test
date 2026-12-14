@@ -105,6 +105,10 @@ body{font-family:'Inter',system-ui,sans-serif; color:var(--ink); -webkit-font-sm
 /* 2026-11-12: uzun sof arabcha savol (C1 qovaid — buyruq + gap) yirik «so'z» shriftida 4-5 qator bo'lib, variantlarni ekrandan chiqarardi */
 .q-prompt.ar.ar-m{font-size:clamp(27px,7.6vw,38px); line-height:1.9}
 .q-prompt.ar.ar-s{font-size:clamp(21px,5.9vw,28px); line-height:1.9}
+.q-audio{display:flex; justify-content:center; margin:4px 0 2px}
+.q-play{border:0; border-radius:999px; padding:13px 26px; font:inherit; font-size:17px; font-weight:800; background:var(--brown); color:#fff; box-shadow:0 4px 14px rgba(60,40,20,.18); cursor:pointer}
+.q-play:disabled{opacity:.45; cursor:default}
+.q-play-left{font-size:12px; color:var(--brown-mid); text-align:center; margin-top:6px}
 .q-prompt.uz{font-size:clamp(16px,4.4vw,21px); text-align:center; line-height:1.6; color:var(--ink); font-weight:700; padding:8px 4px}
 .ar-in{font-family:'Noto Naskh Arabic','Scheherazade New',serif; font-weight:700; font-size:1.55em; line-height:1.4}
 .lat-in{font-family:'Inter',system-ui,sans-serif; font-weight:600}
@@ -366,6 +370,9 @@ body.has-dock{padding-bottom:96px}
   let MATN_N = 0;   // qiroat: alohida matnlar soni (savollar matn chegarasida aralashadi)
   let audioUrl = "";
   let audioPlaysLeft = 2;
+  // b.600b (15.12.2026): savolning O'Z audiosi (item.audio) — «qaysi so'z o'qildi?» kabi tinglash savollari.
+  let QTINGLASH = 3;   // har savol audiosini necha marta tinglash mumkin (JSON: "qtinglash"; 0 = cheksiz)
+  let QAUDIO = null;
 
   const SAMPLE = [
     {q:"«شُكْرًا» so'zining ma'nosi nima?",opts:["Rahmat","Salom","Xayr","Kechirasiz"],correct:0,izoh:"«شُكْرًا» — rahmat."},
@@ -421,6 +428,7 @@ body.has-dock{padding-bottom:96px}
           if(j.otish) PASS      = parseInt(j.otish,10);
           if(j.vaqt)  MINUTES   = parseInt(j.vaqt,10);
           if(j.audio) audioUrl  = /^https?:/i.test(j.audio) ? j.audio : AUDIO_BASE + encodeURIComponent(j.audio);
+          if(j.qtinglash!=null){ const n=parseInt(j.qtinglash,10); QTINGLASH = (isNaN(n)||n<=0) ? Infinity : n; }
           if(j.tinglash!=null){ const n=parseInt(j.tinglash,10); audioPlaysLeft = (isNaN(n)||n<=0) ? Infinity : n; }
           if(j.title) document.getElementById('hdrSub').textContent = j.title;
         }
@@ -599,6 +607,33 @@ body.has-dock{padding-bottom:96px}
       : "🎧 Tinglash limiti tugadi";
   }
 
+  // ====== SAVOL AUDIOSI (b.600b) ======
+  function qPlaysLeft(item){ if(item._plays==null) item._plays=(item.tinglash!=null ? (parseInt(item.tinglash,10)||Infinity) : QTINGLASH); return item._plays; }
+  function qLeftTxt(item){ const n=qPlaysLeft(item); return n===Infinity ? '' : (n>0 ? 'Yana '+n+' marta tinglash mumkin' : 'Tinglash limiti tugadi'); }
+  function qAudioHtml(item,i){
+    if(!item || !item.audio) return '';
+    const n=qPlaysLeft(item);
+    return '<div class="q-audio"><button type="button" class="q-play" id="qplay'+i+'" onclick="playQ('+i+')"'+(n<=0?' disabled':'')+'>🔊 Tinglash</button></div>'+
+           '<div class="q-play-left" id="qleft'+i+'">'+qLeftTxt(item)+'</div>';
+  }
+  function playQ(i){
+    const item=QUESTIONS[i]; if(!item || !item.audio) return;
+    if(qPlaysLeft(item)<=0) return;
+    try{ if(QAUDIO){ QAUDIO.pause(); } }catch(e){}
+    const url=/^https?:/i.test(item.audio) ? item.audio : new URL(item.audio, location.href).href;
+    const a=new Audio(url); QAUDIO=a;
+    const b=document.getElementById('qplay'+i), l=document.getElementById('qleft'+i);
+    if(b) b.disabled=true;
+    a.onended=a.onerror=function(){ if(b) b.disabled = qPlaysLeft(item)<=0; };
+    a.play().then(function(){
+      if(item._plays!==Infinity) item._plays--;
+      if(l) l.textContent=qLeftTxt(item);
+    }).catch(function(){
+      if(b) b.disabled=false;
+      if(l) l.textContent="Audio ochilmadi — internetni tekshirib, qayta bosing";
+    });
+  }
+
   // ====== SAVOL RENDER ======
   function ensureOrder(item){
     if(item._order) return;
@@ -628,7 +663,7 @@ body.has-dock{padding-bottom:96px}
     }).join('');
 
     document.getElementById('qCard').innerHTML =
-      '<div class="q-label">SAVOL '+(i+1)+'</div>'+betHint+matnHtml+promptHtml+
+      '<div class="q-label">SAVOL '+(i+1)+'</div>'+betHint+matnHtml+promptHtml+qAudioHtml(item,i)+
       '<div class="opts" id="opts">'+optsHtml+'</div><div id="fb"></div>';
     document.getElementById('navArea').innerHTML='';
     if(item._answered!=null) applyAnswered(i);
@@ -698,7 +733,7 @@ body.has-dock{padding-bottom:96px}
         return '<button class="opt'+arc+'" data-o="'+oi+'" onclick="pickSingle('+i+','+oi+')"><span class="ltr">'+letter+'</span><span class="opt-text"'+odir+'>'+otext+'</span></button>';
       }).join('');
       html += '<div class="q-card sgl" id="card'+i+'">'+
-                '<div class="q-label">SAVOL '+(i+1)+'</div>'+betHint+matnHtml+buildPromptHtml(item)+
+                '<div class="q-label">SAVOL '+(i+1)+'</div>'+betHint+matnHtml+buildPromptHtml(item)+qAudioHtml(item,i)+
                 '<div class="opts" id="opts'+i+'">'+optsHtml+'</div><div id="fb'+i+'"></div></div>';
     });
     html += '<button class="btn-next" id="finishBtn" style="display:none" onclick="finish()">Natijani ko\'rish ▶</button>';
