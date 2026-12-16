@@ -1351,6 +1351,7 @@ body.has-dock{padding-bottom:96px}
   const ACCESS_TEXT = {
     no_token: "<b>Test tugmasi yangilandi.</b><br><br>Botga qayting va <b>/lesson</b> ni bosing — yangi tugma keladi, testni o'sha yerdan oching.",
     bad_token: "Havola noto'g'ri.<br><br>Botga o'ting va <b>/lesson</b> ni bosing.",
+    frozen: "<b>Kursingiz hozir tanaffusda.</b><br><br>Testlar tanaffus tugagach qayta ochiladi. Natijalaringiz saqlanib turadi.<br><br>Ertaroq qaytmoqchi bo'lsangiz, <b>@bayyina_onlayn</b> ga yozing.",
     def: "<b>Tanvir kursidagi o'qishingiz to'xtatilgan.</b><br><br>Testlar hozir yopiq. Progressingiz saqlanib turadi.<br><br>Davom etmoqchi bo'lsangiz, <b>@bayyina_onlayn</b> ga yozing."
   };
   function showLock(key){
@@ -1381,7 +1382,7 @@ body.has-dock{padding-bottom:96px}
       clearTimeout(tm);
       if(!r.ok) return true;                                  // server xatosi -- ochiq
       var j=await r.json();
-      if(j && j.ok===false){ showLock(j.reason==='bad_token'?'bad_token':'def'); return false; }
+      if(j && j.ok===false){ showLock((j.reason==='bad_token'||j.reason==='frozen')?j.reason:'def'); return false; }
       return true;
     }catch(e){ return true; }                                 // tarmoq xatosi -- ochiq
   }
