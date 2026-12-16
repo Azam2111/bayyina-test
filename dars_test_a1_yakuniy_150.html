@@ -497,6 +497,8 @@ function finish(){
     .then(function(r){ clearTimeout(tm); return r.ok?r.json():null; })
     .then(function(j){ if(j && j.ok===false){ lock(j.reason==='bad_token'
         ? "Havola noto'g'ri.<br><br>Botga o'ting va <b>/lesson</b> ni bosing."
+        : j.reason==='frozen'
+        ? "<b>Kursingiz hozir tanaffusda.</b><br><br>Imtihon tanaffus tugagach qayta ochiladi. Natijalaringiz saqlanib turadi."
         : "<b>Tanvir kursidagi o'qishingiz to'xtatilgan.</b><br><br>Imtihon hozir yopiq. Progressingiz saqlanib turadi.<br><br>Davom etmoqchi bo'lsangiz, <b>@bayyina_onlayn</b> ga yozing."); } })
     .catch(function(){});
 })();
