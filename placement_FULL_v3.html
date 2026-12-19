@@ -2261,6 +2261,20 @@ function odSay(html, err){
   w.style.display = 'block'; w.className = 'webhook-status' + (err ? ' err' : ''); w.innerHTML = html;
 }
 const OD_CLOSE = '<button class="wh-close" onclick="if(window.Telegram&&Telegram.WebApp)Telegram.WebApp.close();else window.close();">Botga qaytish \u2713</button>';
+// b.640c (20.12, Azam): chala qoldirgan odamga qayta kirganda halollik oynasi va kirish sahifasi ko'rsatilmaydi --
+// bitta savol: «davom etasizmi?» (tugma bosilishi shart: audio va taymer foydalanuvchi harakatidan keyin ishga tushadi)
+let _odResumeShown = 0;
+function odResumePrompt(){
+  if(_odResumeShown++ || document.getElementById('testWrap').style.display === 'block') return;
+  const ag = document.getElementById('agreeOverlay'); if(ag) ag.style.display = 'none';
+  const lv = (OD.lvl && DATA[OD.lvl]) ? OD.lvl : '';
+  const n = parseInt(OD.idx, 10) || 0;
+  const where = lv ? '<b>' + lv + '</b> bosqichi' + (n ? ', ' + (n + 1) + '-savol' : '') : '';
+  const ov = odModal('Testni chala qoldirgansiz',
+    '<div class="ag-p">Qolgan joyingizdan' + (where ? ' (' + where + ')' : '') + ' davom etasiz. Javoblaringiz va vaqtingiz saqlangan.</div>' +
+    '<button type="button" class="ag-btn" id="odGo">Davom etish ' + ico('i-arrow') + '</button>');
+  ov.querySelector('#odGo').onclick = function(){ haptic('light'); odCloseModal(); startAdaptiveTest(); };
+}
 let _odDoneShown = 0;
 function odShowDone(){
   if(_odDoneShown++) return;
@@ -2308,7 +2322,10 @@ if(PL_OD) (function(){
   } catch(e) {}
   const applyUi = function(){
     if(OD.st === 'done') { odShowDone(); return; }
-    if(OD.st === 'run') { const c = document.querySelector('#landing .cta'); if(c) c.innerHTML = 'Testni davom ettirish ' + ico('i-arrow'); }
+    if(OD.st === 'run') {
+      const c = document.querySelector('#landing .cta'); if(c) c.innerHTML = 'Testni davom ettirish ' + ico('i-arrow');
+      odResumePrompt();
+    }
   };
   applyUi();
   odCloudLoad(function(v){
