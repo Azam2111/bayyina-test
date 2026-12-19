@@ -69,6 +69,10 @@ def answer(pg, correct=True):
         pg.locator('#questionBody .opt:not([data-correct="true"])').first.click()
         pg.wait_for_selector(".next-btn.dock"); pg.click(".next-btn.dock"); pg.wait_for_timeout(400)
 
+def reenter(pg, url):
+    pg.goto(url); pg.wait_for_timeout(900)
+    return pg.locator("#odGo").count() == 1 and not pg.locator("#agreeOverlay").is_visible()
+
 def types(st): return [p.get("type") for p in st["posts"]]
 
 with sync_playwright() as pw:
@@ -95,14 +99,16 @@ with sync_playwright() as pw:
     check("S1 oraliq nuqta", len(ck) == 1 and ck[0]["level"] == "A0+" and ck[0]["next"] == "A1" and ck[0]["pct"] == 100 and "A0" in ck[0]["lv"], ck)
     pg.screenshot(path="shot_trans.png")
     # chiqib ketdi -> qayta kirdi
-    enter(pg, U)
-    check("S1 qayta: davom tugmasi", "davom ettirish" in pg.inner_text("#landing .cta").lower())
-    pg.click("#landing .cta"); pg.wait_for_timeout(500)
+    check("S1 qayta: faqat davom oynasi", reenter(pg, U))
+    check("S1 qayta: oyna matni", "A1" in pg.inner_text("#odOv") and "chala qoldirgansiz" in pg.inner_text("#odOv"), pg.inner_text("#odOv"))
+    pg.screenshot(path="shot_resume.png")
+    pg.click("#odGo"); pg.wait_for_timeout(500)
     check("S1 qayta: savol so'ralmadi", pg.locator("#odOv").count() == 0)
     check("S1 qayta: A1 dan", pg.inner_text("#lvlPill") == "A1" and pg.inner_text("#gbarTxt").startswith("0/"), pg.inner_text("#gbarTxt"))
     for c in (True, False, True, False, True): answer(pg, c)
     tl1 = pg.evaluate("timeLeft")
-    enter(pg, U); pg.click("#landing .cta"); pg.wait_for_timeout(500)
+    check("S1 qayta2: faqat davom oynasi", reenter(pg, U) and "6-savol" in pg.inner_text("#odOv"), pg.inner_text("#odOv") if pg.locator("#odOv").count() else "")
+    pg.click("#odGo"); pg.wait_for_timeout(500)
     check("S1 savoldan davom", pg.inner_text("#gbarTxt").startswith("5/") and pg.inner_text("#lvlPill") == "A1", pg.inner_text("#gbarTxt"))
     check("S1 ball tiklandi", pg.evaluate("levelScore.M+levelScore.Q+levelScore.R+levelScore.I") == 3)
     check("S1 vaqt tiklandi", abs(pg.evaluate("timeLeft") - tl1) <= 3, (tl1, pg.evaluate("timeLeft")))
@@ -196,9 +202,8 @@ with sync_playwright() as pw:
     tl1 = pg.evaluate("timeLeft")
     b.close()
     b, ctx, pg, st = mk(pw, 555, cloud=cloud)                    # YANGI kontekst: localStorage bo'sh
-    enter(pg, U); pg.wait_for_timeout(800)
-    check("S5 localStorage bo'sh edi, lekin davom tugmasi", "davom ettirish" in pg.inner_text("#landing .cta").lower(), pg.inner_text("#landing .cta"))
-    pg.click("#landing .cta"); pg.wait_for_timeout(600)
+    check("S5 localStorage bo'sh, cloud'dan: faqat davom oynasi", reenter(pg, U))
+    pg.click("#odGo"); pg.wait_for_timeout(600)
     check("S5 savol qayta so'ralmadi", pg.locator("#odOv").count() == 0)
     check("S5 6-savoldan davom", pg.inner_text("#gbarTxt").startswith("5/") and pg.inner_text("#lvlPill") == "A0", pg.inner_text("#gbarTxt"))
     check("S5 ball tiklandi", pg.evaluate("levelScore.M+levelScore.Q+levelScore.R+levelScore.I") == 4)
@@ -210,7 +215,7 @@ with sync_playwright() as pw:
     pg.wait_for_timeout(500)
     b.close()
     b, ctx, pg, st = mk(pw, 555, cloud=cloud)
-    enter(pg, U); pg.wait_for_timeout(800); pg.click("#landing .cta"); pg.wait_for_timeout(600)
+    reenter(pg, U); pg.click("#odGo"); pg.wait_for_timeout(600)
     check("S5 darhol yopilgan javob ham saqlandi (6/)", pg.inner_text("#gbarTxt").startswith("6/"), pg.inner_text("#gbarTxt"))
     pg.click("#odFin"); pg.click("#odYes"); pg.wait_for_timeout(1500)
     fin = [p for p in st["posts"] if p.get("type") == "placement"]
