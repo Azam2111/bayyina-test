@@ -809,6 +809,8 @@ const tg = window.Telegram?.WebApp;
 // bo'lim 133: ?mode=diag -- /daraja_test (faqat daraja aniqlash, natija ustozga hisobot bo'lib boradi)
 const PL_MODE = (function(){ try { return (new URLSearchParams(location.search).get('mode') || '').toLowerCase(); } catch(e) { return ''; } })();
 const PL_DIAG = PL_MODE === 'diag';
+// b.640: ?od=1 -- ochiq dars «bilim testi»: o'zini baholash, oraliq nuqtalar, uzilgan joydan davom, qat'iy yetkazish
+const PL_OD = (function(){ try { return new URLSearchParams(location.search).get('od') === '1'; } catch(e) { return false; } })();
 // Har javob logi: ustozga zaif nuqtalar hisoboti uchun (bosqichlar, javoblar, grammatika xatolari)
 let PL_LOG = {lv:{}, a:[], w:[]};
 let PL_T0 = 0;
@@ -1341,17 +1343,20 @@ function shuffleArray(array) {
 }
 
 function startAdaptiveTest() {
+  if(PL_OD && !odGate()) return;          // b.640: avval o'zini baholash / topshirilgan natija
   haptic('medium');
   document.getElementById('landing').style.display = 'none';
   document.getElementById('testWrap').style.display = 'block';
   darkMode(false);
   timedOut = false;
-  timeLeft = TIMER_DURATION;
-  PL_LOG = {lv:{}, a:[], w:[]};
-  PL_T0 = Date.now();
+  const _rs = PL_OD ? odResume() : null;  // b.640: uzilgan joydan davom
+  timeLeft = _rs ? _rs.tl : TIMER_DURATION;
+  PL_LOG = _rs ? _rs.log : {lv:{}, a:[], w:[]};
+  PL_T0 = _rs ? (Date.now() - _rs.el * 1000) : Date.now();
   updTimerRing();
   startTimer();
-  startLevel('A0');
+  if(PL_OD) odOnStart(!!_rs);
+  startLevel(_rs ? _rs.lvl : 'A0');
 }
 
 function startLevel(lvl) {
@@ -1386,6 +1391,7 @@ function startLevel(lvl) {
 
   allQuestions = qs;
   currentQIndex = 0;
+  if(PL_OD) odLevelInit(lvl);             // b.640: saqlangan savol tartibi va ballni tiklaydi / yangisini yozadi
   _lastSec = -1;
   renderQuestion();
 }
@@ -1584,6 +1590,7 @@ function selectOption(el, isCorrect, type, qIdx) {
     const correctEl = optsDiv.querySelector('.opt[data-correct="true"]');
     if(correctEl) correctEl.classList.add('ok');
   }
+  if(PL_OD) odTick(qIdx);                 // b.640
 
   // Show feedback if available
   if(feedbackText) {
@@ -1640,7 +1647,7 @@ function checkLevelResult() {
   // Faqat YUQORI darajaga o'tishda transition ko'rsatamiz.
   // Past ball (next quyi/teng daraja) yoki vaqt tugaganda — yakuniy natija.
   const goingUp = LEVEL_ORDER.indexOf(nxt) > LEVEL_ORDER.indexOf(currentLevel);
-  if(goingUp && DATA[nxt] && !timedOut) {
+  if(goingUp && DATA[nxt] && !timedOut && !window._odStop) {
     showLevelTransition(currentLevel, nxt, pct, tot, d);
   } else {
     showFinalResult(outcome, pct, tot, d.totalQ);
@@ -1686,6 +1693,7 @@ function showLevelTransition(fromLvl, toLvl, pct, tot, d) {
   document.getElementById('ltNextInfo').innerText = toLvl + ' daraja savollari';
   document.getElementById('ltNextCount').innerText = nextD.totalQ + ' ta savol · 4 bo‘lim';
 
+  if(PL_OD) odCkpt(fromLvl, toLvl, pct);  // b.640: oraliq nuqta serverga + matnlar
   window.scrollTo({top: 0, behavior: 'auto'});
   setTimeout(() => burst('ltCanvas'), 250);
 }
@@ -1749,11 +1757,12 @@ function showFinalResult(outcome, pct, tot, maxQs) {
     <div class="bot-action">
       <div class="ba-l">${ico('i-arrow')} Keyingi qadam</div>
       <div class="ba-v">Daraja: ${outcome.lvl}</div>
-      ${PL_DIAG ? "Natijangiz ustozga yuboriladi. Ustoz uni ko‘rib chiqib, sizga shaxsan yozadi." : (stripLead(outcome.action) || 'Natijalar bot orqali yuboriladi.')}
+      ${PL_OD ? "Natijangiz saqlanadi va botda ham yuboriladi. Kursda o‘qimoqchi bo‘lsangiz — aynan shu darajadan boshlaysiz. Ochiq darsda har bir daraja uchun yo‘lni ko‘rsatamiz." : PL_DIAG ? "Natijangiz ustozga yuboriladi. Ustoz uni ko‘rib chiqib, sizga shaxsan yozadi." : (stripLead(outcome.action) || 'Natijalar bot orqali yuboriladi.')}
     </div>
     <div id="whStatus" class="webhook-status">Natijalar yuborilmoqda...</div>
   `;
   document.getElementById('resCard').innerHTML = html;
+  if(PL_OD) odHideFinish();
   window.scrollTo({top: 0, behavior: 'auto'});
   document.querySelectorAll('#resCard .sbar i, #resCard .rp-bar i').forEach(el => { const w = parseFloat(el.getAttribute('data-w')) || 0; setTimeout(() => { el.style.width = (w * 100) + '%'; }, 80); });
   setTimeout(() => burst('resCanvas'), 350);
@@ -1869,6 +1878,7 @@ function sendToWebhook(lvl, pct, tot, max) {
     a: PL_LOG.a.join(','),
     w: PL_LOG.w
   };
+  if(PL_OD) odDecorate(payload);          // b.640: od, raund, o'ylagan daraja + natija telefonda saqlanadi
   const PLACEMENT_API = 'https://web-production-06809.up.railway.app/api/placement';
   const init = (tg && tg.initData) || '';
   const whs = document.getElementById('whStatus');
@@ -1957,6 +1967,7 @@ function sendToWebhook(lvl, pct, tot, max) {
       clearTimeout(timer);
       if(r.ok) {
         done = true;
+        if(PL_OD) { odSent(); say('\u2705 <b>Natijangiz saqlandi!</b> Botga qayting \u2014 darajangiz va keyingi qadam o\'sha yerda.' + closeBtn); return; }
         say(PL_DIAG
             ? '\u2705 Natijangiz ustozga yetib bordi! Ustoz natijangizni ko\'rib chiqib, sizga shaxsan yozadi.' + closeBtn
             : '\u2705 Natijangiz botga yetib bordi! Botga qayting \u2014 keyingi qadam o\'sha yerda.' + closeBtn);
@@ -1968,6 +1979,15 @@ function sendToWebhook(lvl, pct, tot, max) {
       clearTimeout(timer);
       if(done) return;
       const retryable = !(e && e.status && e.status < 500);   // 4xx (imzo xato va h.k.) -- qayta urinish befoyda
+      if(PL_OD) {
+        // b.640: natija telefonda saqlangan -- 6 marta (jami ~1 daqiqa) urinadi, keyin imzoli zaxira hisobot +
+        // oyna ochiq turgan paytda har 20 soniyada qayta; oyna yopilsa -- keyingi ochilishda o'zi yuboriladi.
+        if(n < 6 && retryable) { setTimeout(function(){ attempt(n + 1); }, [0,2000,4000,8000,15000,30000][n]); return; }
+        reportFail('od_api_xato');
+        say('\u23f3 <b>Natijangiz telefoningizda saqlandi</b>, lekin internet sababli hali yuborilmadi. Shu oynani yopmang \u2014 o\'zi qayta yuboriladi. Yopilib qolsa, testni botdan qayta oching: natija o\'zi ketadi, test qayta ishlanmaydi.<div class="wh-code">' + _code + '</div>', true);
+        odKeepTrying(apiBody, function(){ done = true; odSent(); say('\u2705 <b>Natijangiz saqlandi!</b> Botga qayting \u2014 darajangiz va keyingi qadam o\'sha yerda.' + closeBtn); });
+        return;
+      }
       if(n < 2 && retryable) { setTimeout(function(){ attempt(n + 1); }, 2000); return; }
       if(viaSendData()) watchSendData('api_xato_senddata_jim');
       else { reportFail('api_xato'); say(manual, true); }
@@ -1975,6 +1995,246 @@ function sendToWebhook(lvl, pct, tot, max) {
   }
   attempt(1);
 }
+
+// ======================= b.640 (19.12.2026): ochiq dars «bilim testi» (?od=1) =======================
+// Faqat od=1 bilan ochilganda ishlaydi; boshqa rejimlar (kurs placement, /daraja_test, qabul) o'zgarmagan.
+//  1) test oldidan BITTA savol: «darajam nima deb o'ylayman» (keyin natija bilan solishtiriladi);
+//  2) boshlash va har bosqichdan o'tish serverga darhol yoziladi (chiqib ketgan ham «kamida shu daraja»);
+//  3) har javob telefonda saqlanadi -- chiqib ketsa, qayta kirganda O'SHA SAVOLDAN davom etadi;
+//  4) «Testni yakunlash» tugmasi -- bilimi yetgan joyda jim chiqib ketmay, natijani saqlab tugatadi;
+//  5) yakuniy natija telefonda saqlanadi va server «oldim» demaguncha qayta-qayta yuboriladi.
+const OD_API = 'https://web-production-06809.up.railway.app/api/placement';
+const OD_R = (function(){ try { return (new URLSearchParams(location.search).get('r') || '0').replace(/\D/g, '').slice(0, 12) || '0'; } catch(e) { return '0'; } })();
+const OD_UID = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.id) || 'x';
+const OD_KEY = 'byn_od_' + OD_R + '_' + OD_UID;
+let OD = {st:'new', self:''};
+function odLoad(){ try { const v = JSON.parse(localStorage.getItem(OD_KEY) || 'null'); if(v && typeof v === 'object' && v.st) OD = v; } catch(e) {} }
+function odSave(){ try { localStorage.setItem(OD_KEY, JSON.stringify(OD)); } catch(e) {} }
+function odInit(){ return (tg && tg.initData) || ''; }
+function odPost(obj, tries){
+  // imzo body'da, text/plain (preflight'siz), keepalive (oyna yopilsa ham yetadi); 5xx/tarmoq xatosida qayta urinadi
+  const body = JSON.stringify(Object.assign({mode:'diag', od:1, r:OD_R, self:OD.self || '', init:odInit()}, obj));
+  return new Promise(function(resolve){
+    (function go(n){
+      fetch(OD_API, {method:'POST', headers:{'Content-Type':'text/plain'}, body:body, keepalive:true})
+        .then(function(r){ if(r.ok) return r.json().then(resolve, function(){ resolve({}); });
+                           if(r.status >= 500 && n < tries) setTimeout(function(){ go(n + 1); }, 3000 * n); else resolve(null); })
+        .catch(function(){ if(n < tries) setTimeout(function(){ go(n + 1); }, 3000 * n); else resolve(null); });
+    })(1);
+  });
+}
+function odModal(title, bodyHtml){
+  odCloseModal();
+  const ov = document.createElement('div');
+  ov.id = 'odOv';
+  ov.innerHTML = '<div class="ag-card"><div class="ag-t" style="font-size:26px">' + title + '</div>' + bodyHtml + '</div>';
+  document.body.appendChild(ov);
+  return ov;
+}
+function odCloseModal(){ const o = document.getElementById('odOv'); if(o) o.remove(); }
+
+// ---- 1) o'zini baholash ----
+const OD_SELF = [
+  ['N',  'Umuman o‘qimaganman', 'noldan boshlayman'],
+  ['A0', 'A0 — harflarni bilaman', 'o‘qiy olaman, grammatikani bilmayman'],
+  ['A1', 'A1 — ozgina o‘qiganman', 'sodda gaplarni tushunaman'],
+  ['A2', 'A2 — o‘rtacha bilaman', 'oddiy matnlarni o‘qib tushunaman'],
+  ['B1', 'B1 va undan yuqori', 'erkin o‘qiyman va gaplashaman'],
+  ['X',  'Bilmayman', 'aniq ayta olmayman']
+];
+function odAskSelf(){
+  const ov = odModal('Test oldidan bitta savol',
+    '<div class="ag-p" style="margin-bottom:6px">O‘zingizcha, hozir arab tilidan darajangiz qanday? <b>Bittasini tanlang</b> — test tugagach haqiqiy natija bilan solishtiramiz.</div>' +
+    OD_SELF.map(function(o){ return '<button type="button" class="od-opt" data-v="' + o[0] + '">' + o[1] + '<small>' + o[2] + '</small></button>'; }).join(''));
+  ov.querySelectorAll('.od-opt').forEach(function(b){
+    b.onclick = function(){
+      if(OD.self) return;
+      OD.self = b.getAttribute('data-v'); odSave(); haptic('light');
+      odCloseModal(); startAdaptiveTest();
+    };
+  });
+}
+function odGate(){
+  if(OD.st === 'done') { odShowDone(); return false; }
+  if(!OD.self) { odAskSelf(); return false; }
+  return true;
+}
+
+// ---- 3) uzilgan joydan davom ----
+function odResume(){
+  if(OD.st === 'run' && OD.lvl && DATA[OD.lvl]) {
+    const lg = (OD.log && typeof OD.log === 'object') ? OD.log : {};
+    return {lvl:OD.lvl, tl:Math.max(parseInt(OD.tl, 10) || TIMER_DURATION, 60), el:parseInt(OD.el, 10) || 0,
+            log:{lv:lg.lv || {}, a:Array.isArray(lg.a) ? lg.a : [], w:Array.isArray(lg.w) ? lg.w : []}};
+  }
+  return null;
+}
+function odOnStart(resumed){
+  if(!resumed) { OD.lvl = 'A0'; OD.ord = null; OD.idx = 0; OD.sc = null; OD.tl = TIMER_DURATION; OD.el = 0; OD.log = PL_LOG; }
+  OD.st = 'run'; odSave();
+  try { if(tg && tg.enableClosingConfirmation) tg.enableClosingConfirmation(); } catch(e) {}
+  odShowFinish();
+  if(!resumed) odPost({type:'placement_start'}, 4).then(function(j){ if(j && j.status === 'done') odServerDone(); });
+}
+function odLevelInit(lvl){
+  if(OD.lvl === lvl && Array.isArray(OD.ord) && OD.ord.length === allQuestions.length) {
+    const m = {}; allQuestions.forEach(function(q){ m[q.id] = q; });
+    const re = OD.ord.map(function(id){ return m[id]; });
+    if(re.every(Boolean)) {
+      allQuestions = re;
+      currentQIndex = Math.max(0, Math.min(parseInt(OD.idx, 10) || 0, re.length));
+      const sc = OD.sc || {};
+      levelScore = {M:sc.M | 0, Q:sc.Q | 0, R:sc.R | 0, I:sc.I | 0};
+      return;
+    }
+  }
+  OD.lvl = lvl; OD.ord = allQuestions.map(function(q){ return q.id; }); OD.idx = 0; OD.sc = {M:0, Q:0, R:0, I:0};
+  OD.tl = timeLeft; OD.log = PL_LOG; odSave();
+}
+function odTick(qIdx){
+  OD.idx = qIdx + 1;
+  OD.sc = {M:levelScore.M, Q:levelScore.Q, R:levelScore.R, I:levelScore.I};
+  OD.tl = timeLeft; OD.el = PL_T0 ? Math.round((Date.now() - PL_T0) / 1000) : 0; OD.log = PL_LOG;
+  odSave();
+}
+
+// ---- 2) oraliq nuqta ----
+function odCkpt(fromLvl, toLvl, pct){
+  OD.lvl = toLvl; OD.ord = null; OD.idx = 0; OD.sc = null; OD.tl = timeLeft; OD.log = PL_LOG;
+  OD.el = PL_T0 ? Math.round((Date.now() - PL_T0) / 1000) : 0;
+  odSave();
+  // shu yerda to'xtasa: keyingi bosqichda 0% bilan chiqadigan daraja (mavjud baholash qoidasi bo'yicha, masalan A0 -> «A0+»)
+  let keep = toLvl;
+  try { keep = DATA[toLvl].levels[0].lvl || toLvl; } catch(e) {}
+  odPost({type:'placement_ckpt', level:keep, passed:fromLvl, next:toLvl, pct:pct, lv:PL_LOG.lv, sec:OD.el}, 5);
+  try {
+    document.getElementById('ltBadge').innerHTML = ico('i-check') + ' ' + fromLvl + ' bosqichi tugadi · test davom etadi';
+    document.getElementById('ltTitle').innerText = 'Barakalloh! Endi ' + toLvl + ' bosqichi';
+    document.getElementById('ltSub').innerText = 'Test hali tugamadi. Shu yerda to‘xtasangiz, darajangiz «' + keep + '» deb qayd etiladi. Davom etsangiz — haqiqiy darajangiz aniqlanadi.';
+    const b = document.querySelector('.lt-next-btn');
+    if(b) b.innerHTML = 'Davom etish — ' + toLvl + ' savollari <span id="ltNextArrow">' + ico('i-arrow') + '</span>';
+  } catch(e) {}
+}
+
+// ---- 4) «Testni yakunlash» ----
+function odShowFinish(){
+  if(document.getElementById('odFin')) return;
+  const b = document.createElement('button');
+  b.type = 'button'; b.id = 'odFin'; b.className = 'od-fin';
+  b.textContent = 'Bilganim shu — testni yakunlash';
+  b.onclick = odAskFinish;
+  const c = document.querySelector('#testWrap .q-container');
+  if(c) c.appendChild(b);
+}
+function odHideFinish(){ const b = document.getElementById('odFin'); if(b) b.remove(); odCloseModal(); }
+function odAskFinish(){
+  const ov = odModal('Testni yakunlaysizmi?',
+    '<div class="ag-p">Hozirgi natijangiz saqlanadi va darajangiz shu bo‘yicha belgilanadi. Javob berilmagan savollar xato hisoblanadi. <b>Testga qayta kirib bo‘lmaydi.</b></div>' +
+    '<div class="od-row"><button type="button" class="od-ghost" id="odNo">Davom etaman</button><button type="button" class="ag-btn" id="odYes">Ha, yakunlash</button></div>');
+  ov.querySelector('#odNo').onclick = odCloseModal;
+  ov.querySelector('#odYes').onclick = function(){
+    odCloseModal();
+    window._odStop = true;
+    document.body.classList.remove('success-bg', 'error-bg', 'has-dock');
+    document.querySelectorAll('.next-btn.dock').forEach(function(n){ n.remove(); });
+    checkLevelResult();
+  };
+}
+
+// ---- 5) yakuniy natija: saqlash va qat'iy yetkazish ----
+function odDecorate(payload){
+  payload.od = 1; payload.r = OD_R; payload.self = OD.self || ''; payload.early = window._odStop ? 1 : 0;
+  OD.st = 'done'; OD.fin = {p:payload, sent:0};
+  OD.ord = null; OD.log = null;
+  odSave();
+}
+function odSent(){
+  if(OD.fin) OD.fin.sent = 1;
+  odSave();
+  try { if(tg && tg.disableClosingConfirmation) tg.disableClosingConfirmation(); } catch(e) {}
+}
+let _odKeep = null;
+function odKeepTrying(body, onOk){
+  if(_odKeep) return;
+  let busy = false;
+  function once(){
+    if(busy) return; busy = true;
+    fetch(OD_API, {method:'POST', headers:{'Content-Type':'text/plain'}, body:body})
+      .then(function(r){ busy = false; if(r.ok) { clearInterval(_odKeep); _odKeep = null; window.removeEventListener('online', once); onOk(); } })
+      .catch(function(){ busy = false; });
+  }
+  _odKeep = setInterval(once, 20000);
+  window.addEventListener('online', once);
+}
+function odResultCard(lvl, pct, note){
+  document.getElementById('landing').style.display = 'none';
+  document.getElementById('testWrap').style.display = 'none';
+  document.getElementById('levelTransition').style.display = 'none';
+  const ag = document.getElementById('agreeOverlay'); if(ag) ag.style.display = 'none';
+  try { clearInterval(timerInt); } catch(e) {}
+  odHideFinish();
+  document.getElementById('resultScreen').style.display = 'block';
+  darkMode(true);
+  document.getElementById('resCard').innerHTML =
+    '<div><span class="res-tag">' + ico('i-flag') + ' Test topshirilgan</span></div>' +
+    (lvl ? '<div class="res-cert"><div class="lbl">Sizning darajangiz</div><div class="res-lvl">' + lvl + '</div><div class="res-name">' + pct + '%</div></div>' : '') +
+    '<div class="res-desc">' + note + '</div><div id="whStatus" class="webhook-status" style="display:none"></div>';
+  window.scrollTo({top:0, behavior:'auto'});
+}
+function odSay(html, err){
+  const w = document.getElementById('whStatus'); if(!w) return;
+  w.style.display = 'block'; w.className = 'webhook-status' + (err ? ' err' : ''); w.innerHTML = html;
+}
+const OD_CLOSE = '<button class="wh-close" onclick="if(window.Telegram&&Telegram.WebApp)Telegram.WebApp.close();else window.close();">Botga qaytish \u2713</button>';
+function odShowDone(){
+  const f = OD.fin || {}, p = f.p || {};
+  odResultCard(p.recommended_level || '', p.total_score_pct || 0,
+    'Siz bu testni topshirgansiz — u <b>bir marta</b> ishlanadi. Kursda o‘qimoqchi bo‘lsangiz, shu darajadan boshlaysiz.');
+  if(f.sent) { odSay('\u2705 Natijangiz saqlangan. Batafsili — botda.' + OD_CLOSE); return; }
+  const init = odInit();
+  if(!init || !f.p) { odSay('Natijani yuborish uchun testni <b>bot ichidagi tugma</b> orqali oching.', true); return; }
+  const body = JSON.stringify(Object.assign({}, f.p, {init:init}));
+  const ok = function(){ odSent(); odSay('\u2705 <b>Natijangiz saqlandi!</b> Botga qayting — darajangiz o‘sha yerda.' + OD_CLOSE); };
+  odSay('Natijangiz yuborilmoqda…');
+  fetch(OD_API, {method:'POST', headers:{'Content-Type':'text/plain'}, body:body})
+    .then(function(r){ if(r.ok) ok(); else throw new Error('s' + r.status); })
+    .catch(function(){ odSay('\u23f3 Internet sababli hali yuborilmadi. Shu oynani yopmang — o‘zi qayta yuboriladi.', true); odKeepTrying(body, ok); });
+}
+function odServerDone(){
+  // boshqa qurilmada topshirgan: server «natija bor» dedi -- test qayta boshlanmaydi
+  OD.st = 'done'; OD.fin = {p:{}, sent:1}; odSave();
+  try { if(tg && tg.disableClosingConfirmation) tg.disableClosingConfirmation(); } catch(e) {}
+  odResultCard('', 0, 'Siz bu testni allaqachon topshirgansiz — u <b>bir marta</b> ishlanadi. Natijangiz botda yuborilgan.');
+  odSay(OD_CLOSE);
+}
+
+// ---- yuklanish: uslub, kirish ekrani matni, saqlangan holat ----
+if(PL_OD) (function(){
+  odLoad();
+  const st = document.createElement('style');
+  st.textContent =
+    '#odOv{position:fixed;inset:0;z-index:999998;display:flex;align-items:flex-end;justify-content:center;padding:16px 16px calc(16px + var(--safe-b));background:rgba(20,12,8,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}' +
+    '#odOv .ag-card{animation:none;max-height:calc(100vh - 32px);overflow-y:auto;padding:24px 20px 18px}' +
+    '.od-opt{display:block;width:100%;text-align:left;padding:13px 16px;margin-top:9px;border-radius:14px;border:1.5px solid rgba(42,24,15,.16);background:#fff;color:#2A180F;font-size:15.5px;font-weight:700;line-height:1.3}' +
+    '.od-opt small{display:block;font-weight:500;color:#7a6453;font-size:13px;margin-top:2px}' +
+    '.od-opt:active{transform:scale(.985);border-color:#C9A24A}' +
+    '.od-fin{display:block;margin:28px auto 10px;padding:11px 18px;border-radius:12px;border:1px dashed rgba(42,24,15,.32);background:transparent;color:#6d5848;font-size:13.5px;font-weight:600}' +
+    '.od-row{display:flex;gap:10px}.od-row button{flex:1;width:auto}' +
+    '.od-ghost{padding:15px 10px;border-radius:16px;border:1.5px solid rgba(42,24,15,.22);background:transparent;color:#2A180F;font-weight:800;font-size:15px}';
+  document.head.appendChild(st);
+  try {
+    const lede = document.querySelector('#landing .lede');
+    if(lede) lede.innerHTML = 'Test <b>A0</b> dan boshlanadi va bilimingiz yetgan joyda to‘xtaydi. <b>Grammatika o‘qimagan bo‘lsangiz ham ishlang</b> — bizga hozirgi darajangiz kerak. Natija darhol chiqadi.';
+    const rules = document.querySelector('#landing .rules');
+    if(rules) rules.insertAdjacentHTML('beforeend',
+      '<li>' + ico('i-flag') + '<span>Bilmagan joyingizga yetsangiz, pastdagi <b>«Testni yakunlash»</b> ni bosing — natijangiz saqlanadi.</span></li>' +
+      '<li>' + ico('i-shield') + '<span>Chiqib ketsangiz, qayta kirganda <b>o‘sha savoldan</b> davom etasiz.</span></li>');
+    if(OD.st === 'run') { const c = document.querySelector('#landing .cta'); if(c) c.innerHTML = 'Testni davom ettirish ' + ico('i-arrow'); }
+  } catch(e) {}
+  if(OD.st === 'done') odShowDone();
+})();
+// ======================= /b.640 =======================
+
 </script>
 </body>
 </html>
