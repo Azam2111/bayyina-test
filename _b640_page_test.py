@@ -11,14 +11,29 @@ TG = """window.Telegram={WebApp:{initData:'user=x&hash=abc',initDataUnsafe:{user
  HapticFeedback:{impactOccurred(){},notificationOccurred(){},selectionChanged(){}},
  enableClosingConfirmation(){window.__cc=1},disableClosingConfirmation(){window.__cc=0},sendData(d){window.__sd=d}}};"""
 FAILS = []
+CS = """(function(){ const W = window.Telegram.WebApp; W.isVersionAtLeast = function(){ return true; };
+ const P = function(o){ return fetch('https://cs.test/x', {method:'POST', body: JSON.stringify(o)}).then(function(r){ return r.json(); }); };
+ W.CloudStorage = {
+  setItem: function(k, v, cb){ P({op:'set', k:k, v:v}).then(function(){ cb && cb(null, true); }, function(e){ cb && cb(e); }); },
+  getItem: function(k, cb){ P({op:'get', keys:[k]}).then(function(r){ cb(null, r[k] || ''); }, function(e){ cb(e); }); },
+  getItems: function(ks, cb){ P({op:'get', keys:ks}).then(function(r){ cb(null, r); }, function(e){ cb(e); }); } };
+})();"""
 def check(name, cond, extra=""):
     print(("OK  " if cond else "FAIL") + " " + name + (" :: " + str(extra)[:200] if extra and not cond else ""))
     if not cond: FAILS.append(name)
 
-def mk(pw, uid, mode="ok", start_status="ok"):
+def mk(pw, uid, mode="ok", start_status="ok", cloud=None, start_extra=None):
     b = pw.chromium.launch()
     ctx = b.new_context(viewport={"width": 390, "height": 844})
     ctx.add_init_script(TG % uid)
+    if cloud is not None:
+        ctx.add_init_script(CS)
+        def cs(route):
+            d = json.loads(route.request.post_data or "{}")
+            if d["op"] == "set": cloud[d["k"]] = d["v"]; body = {}
+            else: body = {k: cloud.get(k, "") for k in d["keys"]}
+            route.fulfill(status=200, content_type="application/json", body=json.dumps(body), headers={"Access-Control-Allow-Origin": "*"})
+        ctx.route("https://cs.test/**", cs)
     st = {"mode": mode, "posts": [], "start_status": start_status, "errs": []}
     def api(route):
         d = json.loads(route.request.post_data or "{}")
@@ -26,7 +41,9 @@ def mk(pw, uid, mode="ok", start_status="ok"):
         if st["mode"] == "fail" and d.get("type") in ("placement", "placement_fail"):
             return route.abort()
         s = st["start_status"] if d.get("type") == "placement_start" else "ok"
-        route.fulfill(status=200, content_type="application/json", body=json.dumps({"ok": True, "status": s}),
+        body = {"ok": True, "status": s}
+        if d.get("type") == "placement_start" and start_extra: body.update(start_extra)
+        route.fulfill(status=200, content_type="application/json", body=json.dumps(body),
                       headers={"Access-Control-Allow-Origin": "*"})
     ctx.route("**/api/placement", api)
     ctx.route("**/telegram-web-app.js*", lambda r: r.fulfill(status=200, content_type="text/javascript", body=""))
@@ -67,7 +84,7 @@ with sync_playwright() as pw:
     pg.click('#odOv .od-opt[data-v="A2"]'); pg.wait_for_timeout(500)
     check("S1 test boshlandi", pg.locator("#testWrap").is_visible())
     check("S1 start beacon", types(st) == ["placement_start"] and st["posts"][0].get("self") == "A2" and st["posts"][0].get("od") == 1 and st["posts"][0].get("r") == "1766150000" and bool(st["posts"][0].get("init")), st["posts"])
-    check("S1 yopishdan ogohlantirish", pg.evaluate("window.__cc") == 1)
+    check("S1 Telegram yopish oynasi yoqilmaydi", pg.evaluate("window.__cc") is None)
     check("S1 yakunlash tugmasi", pg.locator("#odFin").count() == 1)
     pg.screenshot(path="shot_test.png", full_page=True)
     for i in range(46): answer(pg, True)
@@ -102,7 +119,7 @@ with sync_playwright() as pw:
     check("S1 yakuniy natija", len(fin) == 1 and fin[0]["od"] == 1 and fin[0]["self"] == "A2" and fin[0]["early"] == 1 and fin[0]["reached_level"] == "A1" and fin[0]["correct"] == 3 and bool(fin[0]["init"]) and "A1" in fin[0]["lv"], {k: fin[0].get(k) for k in ("od","self","early","reached_level","recommended_level","correct","total")} if fin else None)
     print("   daraja:", fin[0]["recommended_level"], fin[0]["total_score_pct"])
     check("S1 saqlandi xabari", "saqlandi" in pg.inner_text("#whStatus"), pg.inner_text("#whStatus"))
-    check("S1 yopish ogohlantirishi o'chdi", pg.evaluate("window.__cc") == 0)
+    check("S1 yopish oynasi yo'q", pg.evaluate("window.__cc") is None)
     pg.screenshot(path="shot_res.png", full_page=True)
     n = len(st["posts"])
     enter(pg, U); pg.wait_for_timeout(500)
@@ -167,5 +184,64 @@ with sync_playwright() as pw:
     check("S4 eski yakun", len(fin) == 1 and "od" not in fin[0] and fin[0]["mode"] == "diag" and "ustozga yetib bordi" in pg.inner_text("#whStatus"), pg.inner_text("#whStatus"))
     check("S4 localStorage toza", pg.evaluate("Object.keys(localStorage).filter(k=>k.startsWith('byn_od')).length") == 0)
     check("S4 JS xato yo'q", not st["errs"], st["errs"])
+    b.close()
+
+    # ---------- S5: iPhone holati -- telefon xotirasi o'chadi, Telegram CloudStorage'dan davom ----------
+    cloud = {}
+    b, ctx, pg, st = mk(pw, 555, cloud=cloud)
+    enter(pg, U); pg.click("#landing .cta"); pg.click('#odOv .od-opt[data-v="A1"]'); pg.wait_for_timeout(600)
+    for c in (True, True, False, True, True): answer(pg, c)
+    pg.wait_for_timeout(2600)                                   # cloud yozuvi (2 s kechikish)
+    check("S5 cloud'ga yozildi", "od1766150000_n" in cloud and int(cloud["od1766150000_n"]) >= 1, list(cloud)[:4])
+    tl1 = pg.evaluate("timeLeft")
+    b.close()
+    b, ctx, pg, st = mk(pw, 555, cloud=cloud)                    # YANGI kontekst: localStorage bo'sh
+    enter(pg, U); pg.wait_for_timeout(800)
+    check("S5 localStorage bo'sh edi, lekin davom tugmasi", "davom ettirish" in pg.inner_text("#landing .cta").lower(), pg.inner_text("#landing .cta"))
+    pg.click("#landing .cta"); pg.wait_for_timeout(600)
+    check("S5 savol qayta so'ralmadi", pg.locator("#odOv").count() == 0)
+    check("S5 6-savoldan davom", pg.inner_text("#gbarTxt").startswith("5/") and pg.inner_text("#lvlPill") == "A0", pg.inner_text("#gbarTxt"))
+    check("S5 ball tiklandi", pg.evaluate("levelScore.M+levelScore.Q+levelScore.R+levelScore.I") == 4)
+    check("S5 vaqt tiklandi", abs(pg.evaluate("timeLeft") - tl1) <= 5, (tl1, pg.evaluate("timeLeft")))
+    check("S5 start serverga qayta ketmadi", types(st).count("placement_start") == 0, types(st))
+    # oxirgi javobdan keyin DARHOL yopish (2 s kutmasdan) -- visibilitychange/pagehide flush
+    answer(pg, True)
+    pg.evaluate("Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true}); document.dispatchEvent(new Event('visibilitychange'))")
+    pg.wait_for_timeout(500)
+    b.close()
+    b, ctx, pg, st = mk(pw, 555, cloud=cloud)
+    enter(pg, U); pg.wait_for_timeout(800); pg.click("#landing .cta"); pg.wait_for_timeout(600)
+    check("S5 darhol yopilgan javob ham saqlandi (6/)", pg.inner_text("#gbarTxt").startswith("6/"), pg.inner_text("#gbarTxt"))
+    pg.click("#odFin"); pg.click("#odYes"); pg.wait_for_timeout(1500)
+    fin = [p for p in st["posts"] if p.get("type") == "placement"]
+    check("S5 yakun", len(fin) == 1 and fin[0]["self"] == "A1" and fin[0]["correct"] == 5, fin and fin[0].get("correct"))
+    pg.wait_for_timeout(500)
+    check("S5 JS xato yo'q", not st["errs"], st["errs"])
+    b.close()
+    b, ctx, pg, st = mk(pw, 555, cloud=cloud)
+    enter(pg, U); pg.wait_for_timeout(1000)
+    check("S5 boshqa safar: topshirilgan, test ochilmaydi", pg.locator("#resultScreen").is_visible() and "topshirgansiz" in pg.inner_text("#resCard") and not st["posts"], st["posts"])
+    b.close()
+
+    # ---------- S6: hech qanday xotira yo'q -- server oxirgi o'tilgan bosqichni beradi ----------
+    b, ctx, pg, st = mk(pw, 666, start_extra={"status": "resume", "next": "A1", "sec": 600, "lv": {"A0": {"M": [20, 20], "p": 95}}})
+    enter(pg, U); pg.click("#landing .cta"); pg.click('#odOv .od-opt[data-v="A2"]'); pg.wait_for_timeout(900)
+    check("S6 A1 dan boshlandi", pg.locator("#testWrap").is_visible() and pg.inner_text("#lvlPill") == "A1" and pg.inner_text("#gbarTxt").startswith("0/52"), (pg.inner_text("#lvlPill"), pg.inner_text("#gbarTxt")))
+    check("S6 vaqt ~50 daqiqa", 2980 <= pg.evaluate("timeLeft") <= 3000, pg.evaluate("timeLeft"))
+    check("S6 A0 natijasi saqlangan", pg.evaluate("PL_LOG.lv.A0 && PL_LOG.lv.A0.p") == 95)
+    check("S6 start 1 marta", types(st).count("placement_start") == 1, types(st))
+    check("S6 JS xato yo'q", not st["errs"], st["errs"])
+    b.close()
+
+    # ---------- S7: natija yuborilmay qolgan + telefon xotirasi o'chgan -> cloud'dan topib, o'zi yuboradi ----------
+    cloud = {}
+    b, ctx, pg, st = mk(pw, 777, mode="fail", cloud=cloud)
+    enter(pg, U); pg.click("#landing .cta"); pg.click('#odOv .od-opt[data-v="N"]'); pg.wait_for_timeout(600)
+    answer(pg, True); pg.click("#odFin"); pg.click("#odYes"); pg.wait_for_timeout(2000)
+    b.close()
+    b, ctx, pg, st = mk(pw, 777, cloud=cloud)
+    enter(pg, U); pg.wait_for_timeout(2000)
+    fin = [p for p in st["posts"] if p.get("type") == "placement"]
+    check("S7 cloud'dagi natija o'zi yuborildi", len(fin) == 1 and fin[0]["self"] == "N" and "saqlandi" in pg.inner_text("#whStatus"), (len(fin), pg.inner_text("#whStatus") if pg.locator("#whStatus").count() else ""))
     b.close()
 print("XATOLAR: %d" % len(FAILS) if FAILS else "HAMMASI O'TDI")

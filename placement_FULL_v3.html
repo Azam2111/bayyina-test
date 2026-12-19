@@ -2008,8 +2008,61 @@ const OD_R = (function(){ try { return (new URLSearchParams(location.search).get
 const OD_UID = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.id) || 'x';
 const OD_KEY = 'byn_od_' + OD_R + '_' + OD_UID;
 let OD = {st:'new', self:''};
+let OD_READY = false;
 function odLoad(){ try { const v = JSON.parse(localStorage.getItem(OD_KEY) || 'null'); if(v && typeof v === 'object' && v.st) OD = v; } catch(e) {} }
-function odSave(){ try { localStorage.setItem(OD_KEY, JSON.stringify(OD)); } catch(e) {} }
+function odSave(now){ try { localStorage.setItem(OD_KEY, JSON.stringify(OD)); } catch(e) {} odCloudSave(!!now); }
+
+// b.640b (20.12, Azam iPhone'da): iOS Telegram mini ilova yopilganda localStorage o'chadi / oxirgi yozuv yo'qoladi ->
+// progress Telegram CloudStorage'ga ham yoziladi (Telegram ilovasining o'zi saqlaydi, qurilma almashsa ham qoladi).
+// Qiymat 4096 belgigacha -> bo'laklarga bo'linadi; bo'laklar yozilgach, oxirida soni (_n) yoziladi.
+const OD_CS = (function(){ try { return (tg && tg.CloudStorage && (!tg.isVersionAtLeast || tg.isVersionAtLeast('6.9'))) ? tg.CloudStorage : null; } catch(e) { return null; } })();
+const OD_CK = 'od' + OD_R;
+let _csT = null, _csBusy = false, _csDirty = false;
+function odRank(o){
+  if(!o || typeof o !== 'object' || !o.st) return 0;
+  if(o.st === 'done') return 2e9 + ((o.fin && o.fin.sent) ? 1 : 0);
+  if(o.st === 'run') { const lg = o.log || {}; return 1e6 + (Array.isArray(lg.a) ? lg.a.length : 0) * 10 + (parseInt(o.idx, 10) || 0) % 10; }
+  return o.self ? 1 : 0;
+}
+function odCloudSave(now){
+  if(!OD_CS) return;
+  _csDirty = true;
+  if(now) { if(_csT) { clearTimeout(_csT); _csT = null; } odCloudFlush(); return; }
+  if(!_csT) _csT = setTimeout(function(){ _csT = null; odCloudFlush(); }, 2000);
+}
+function odCloudFlush(){
+  if(!OD_CS || _csBusy || !_csDirty) return;
+  _csDirty = false; _csBusy = true;
+  let o, s;
+  try {
+    o = JSON.parse(JSON.stringify(OD)); s = JSON.stringify(o);
+    if(s.length > 36000 && o.log) { o.log.w = []; s = JSON.stringify(o); }
+    if(s.length > 36000 && o.fin && o.fin.p) { delete o.fin.p.w; s = JSON.stringify(o); }
+    if(s.length > 36000 && o.fin && o.fin.p) { delete o.fin.p.a; s = JSON.stringify(o); }
+    if(s.length > 36000 && o.log && Array.isArray(o.log.a)) { o.log.a = o.log.a.slice(-250); s = JSON.stringify(o); }
+  } catch(e) { _csBusy = false; return; }
+  const parts = []; for(let i = 0; i < s.length; i += 4000) parts.push(s.slice(i, i + 4000));
+  let left = parts.length;
+  const end = function(){ _csBusy = false; if(_csDirty) setTimeout(odCloudFlush, 300); };
+  const one = function(){ if(--left === 0) { try { OD_CS.setItem(OD_CK + '_n', String(parts.length), end); } catch(e) { end(); } } };
+  parts.forEach(function(p, i){ try { OD_CS.setItem(OD_CK + '_' + i, p, one); } catch(e) { one(); } });
+}
+function odCloudLoad(cb){
+  if(!OD_CS) return cb(null);
+  let fired = false; const fin = function(v){ if(!fired) { fired = true; cb(v); } };
+  setTimeout(function(){ fin(null); }, 4000);
+  try {
+    OD_CS.getItem(OD_CK + '_n', function(err, n){
+      n = parseInt(n, 10) || 0;
+      if(err || !n || n > 20) return fin(null);
+      const keys = []; for(let i = 0; i < n; i++) keys.push(OD_CK + '_' + i);
+      OD_CS.getItems(keys, function(e2, vals){
+        if(e2 || !vals) return fin(null);
+        try { fin(JSON.parse(keys.map(function(k){ return vals[k] || ''; }).join(''))); } catch(x) { fin(null); }
+      });
+    });
+  } catch(e) { fin(null); }
+}
 function odInit(){ return (tg && tg.initData) || ''; }
 function odPost(obj, tries){
   // imzo body'da, text/plain (preflight'siz), keepalive (oyna yopilsa ham yetadi); 5xx/tarmoq xatosida qayta urinadi
@@ -2054,9 +2107,33 @@ function odAskSelf(){
     };
   });
 }
+let _odGateBusy = false;
 function odGate(){
+  if(!OD_READY) { setTimeout(startAdaptiveTest, 300); return false; }
   if(OD.st === 'done') { odShowDone(); return false; }
   if(!OD.self) { odAskSelf(); return false; }
+  if(OD.st !== 'run' && !OD.srv) {
+    // b.640b: yangi boshlash -- avval serverdan so'raymiz: allaqachon topshirganmi / qaysi bosqichgacha yetgan
+    // (telefon va Telegram xotirasi ham yo'qolgan bo'lsa, oxirgi o'tgan bosqichdan davom etadi)
+    if(_odGateBusy) return false; _odGateBusy = true;
+    odModal('Tayyorlanmoqda…', '<div class="ag-p" style="margin-bottom:4px">Bir soniya…</div>');
+    let fired = false;
+    const go = function(j){
+      if(fired) return; fired = true; _odGateBusy = false; odCloseModal();
+      OD.srv = 1; OD.srvOk = j ? 1 : 0;
+      if(j && j.status === 'done') { odServerDone(); return; }
+      if(j && j.status === 'resume' && DATA[j.next]) {
+        const sec = Math.max(0, parseInt(j.sec, 10) || 0);
+        OD.st = 'run'; OD.lvl = j.next; OD.ord = null; OD.idx = 0; OD.sc = null;
+        OD.el = sec; OD.tl = Math.max(TIMER_DURATION - sec, 300);
+        OD.log = {lv: (j.lv && typeof j.lv === 'object') ? j.lv : {}, a: [], w: []};
+      }
+      odSave(true); startAdaptiveTest();
+    };
+    setTimeout(function(){ go(null); }, 6000);
+    odPost({type:'placement_start'}, 2).then(go);
+    return false;
+  }
   return true;
 }
 
@@ -2071,10 +2148,9 @@ function odResume(){
 }
 function odOnStart(resumed){
   if(!resumed) { OD.lvl = 'A0'; OD.ord = null; OD.idx = 0; OD.sc = null; OD.tl = TIMER_DURATION; OD.el = 0; OD.log = PL_LOG; }
-  OD.st = 'run'; odSave();
-  try { if(tg && tg.enableClosingConfirmation) tg.enableClosingConfirmation(); } catch(e) {}
+  OD.st = 'run'; odSave(true);
   odShowFinish();
-  if(!resumed) odPost({type:'placement_start'}, 4).then(function(j){ if(j && j.status === 'done') odServerDone(); });
+  if(!resumed && !OD.srvOk) odPost({type:'placement_start'}, 4).then(function(j){ if(j && j.status === 'done') odServerDone(); });
 }
 function odLevelInit(lvl){
   if(OD.lvl === lvl && Array.isArray(OD.ord) && OD.ord.length === allQuestions.length) {
@@ -2102,7 +2178,7 @@ function odTick(qIdx){
 function odCkpt(fromLvl, toLvl, pct){
   OD.lvl = toLvl; OD.ord = null; OD.idx = 0; OD.sc = null; OD.tl = timeLeft; OD.log = PL_LOG;
   OD.el = PL_T0 ? Math.round((Date.now() - PL_T0) / 1000) : 0;
-  odSave();
+  odSave(true);
   // shu yerda to'xtasa: keyingi bosqichda 0% bilan chiqadigan daraja (mavjud baholash qoidasi bo'yicha, masalan A0 -> «A0+»)
   let keep = toLvl;
   try { keep = DATA[toLvl].levels[0].lvl || toLvl; } catch(e) {}
@@ -2146,12 +2222,11 @@ function odDecorate(payload){
   payload.od = 1; payload.r = OD_R; payload.self = OD.self || ''; payload.early = window._odStop ? 1 : 0;
   OD.st = 'done'; OD.fin = {p:payload, sent:0};
   OD.ord = null; OD.log = null;
-  odSave();
+  odSave(true);
 }
 function odSent(){
   if(OD.fin) OD.fin.sent = 1;
-  odSave();
-  try { if(tg && tg.disableClosingConfirmation) tg.disableClosingConfirmation(); } catch(e) {}
+  odSave(true);
 }
 let _odKeep = null;
 function odKeepTrying(body, onOk){
@@ -2186,7 +2261,9 @@ function odSay(html, err){
   w.style.display = 'block'; w.className = 'webhook-status' + (err ? ' err' : ''); w.innerHTML = html;
 }
 const OD_CLOSE = '<button class="wh-close" onclick="if(window.Telegram&&Telegram.WebApp)Telegram.WebApp.close();else window.close();">Botga qaytish \u2713</button>';
+let _odDoneShown = 0;
 function odShowDone(){
+  if(_odDoneShown++) return;
   const f = OD.fin || {}, p = f.p || {};
   odResultCard(p.recommended_level || '', p.total_score_pct || 0,
     'Siz bu testni topshirgansiz — u <b>bir marta</b> ishlanadi. Kursda o‘qimoqchi bo‘lsangiz, shu darajadan boshlaysiz.');
@@ -2202,8 +2279,7 @@ function odShowDone(){
 }
 function odServerDone(){
   // boshqa qurilmada topshirgan: server «natija bor» dedi -- test qayta boshlanmaydi
-  OD.st = 'done'; OD.fin = {p:{}, sent:1}; odSave();
-  try { if(tg && tg.disableClosingConfirmation) tg.disableClosingConfirmation(); } catch(e) {}
+  OD.st = 'done'; OD.fin = {p:{}, sent:1}; odSave(true);
   odResultCard('', 0, 'Siz bu testni allaqachon topshirgansiz — u <b>bir marta</b> ishlanadi. Natijangiz botda yuborilgan.');
   odSay(OD_CLOSE);
 }
@@ -2229,9 +2305,19 @@ if(PL_OD) (function(){
     if(rules) rules.insertAdjacentHTML('beforeend',
       '<li>' + ico('i-flag') + '<span>Bilmagan joyingizga yetsangiz, pastdagi <b>«Testni yakunlash»</b> ni bosing — natijangiz saqlanadi.</span></li>' +
       '<li>' + ico('i-shield') + '<span>Chiqib ketsangiz, qayta kirganda <b>o‘sha savoldan</b> davom etasiz.</span></li>');
-    if(OD.st === 'run') { const c = document.querySelector('#landing .cta'); if(c) c.innerHTML = 'Testni davom ettirish ' + ico('i-arrow'); }
   } catch(e) {}
-  if(OD.st === 'done') odShowDone();
+  const applyUi = function(){
+    if(OD.st === 'done') { odShowDone(); return; }
+    if(OD.st === 'run') { const c = document.querySelector('#landing .cta'); if(c) c.innerHTML = 'Testni davom ettirish ' + ico('i-arrow'); }
+  };
+  applyUi();
+  odCloudLoad(function(v){
+    if(v && typeof v === 'object' && odRank(v) > odRank(OD)) { OD = v; try { localStorage.setItem(OD_KEY, JSON.stringify(OD)); } catch(e) {} }
+    OD_READY = true; applyUi();
+  });
+  const flush = function(){ if(document.visibilityState === 'hidden') odCloudSave(true); };
+  document.addEventListener('visibilitychange', flush);
+  window.addEventListener('pagehide', function(){ odCloudSave(true); });
 })();
 // ======================= /b.640 =======================
 
