@@ -1,0 +1,247 @@
+{
+ "title": "Fonetika — 8-nazorat (34–38-darslar)",
+ "otish": 80,
+ "vaqt": 16,
+ "questions": [
+  {
+   "q": "Muqottaot harflar qanday o'qiladi?",
+   "opts": [
+    "Har harf o'z nomi bilan",
+    "Hammasi bitta so'z bo'lib",
+    "Har harf fatha bilan",
+    "Faqat birinchi harfi"
+   ],
+   "correct": 0,
+   "izoh": "Masalan الم — alif, laam, miim.",
+   "teg": "D34"
+  },
+  {
+   "q": "Muqottaot harflardan qaysi biri umuman cho'zilmaydi?",
+   "opts": [
+    "Mim",
+    "Alif",
+    "Lom",
+    "Qof"
+   ],
+   "correct": 1,
+   "izoh": "«Alif» nomining o'rtasida mad harfi yo'q, shuning uchun cho'zilmaydi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Muqottaotda qaysi qator 2 harakat cho'ziladi?",
+   "opts": [
+    "س ق م ل ك",
+    "ح ي ط ه ر",
+    "ن ق ص س ل",
+    "ك م ل ن ص"
+   ],
+   "correct": 1,
+   "izoh": "Ha, Ya, To, Ha, Ro — ikki harakat.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Muqottaotda qaysi harf 6 harakat cho'ziladi?",
+   "opts": [
+    "ه",
+    "ي",
+    "م",
+    "ر"
+   ],
+   "correct": 2,
+   "izoh": "Mim (miim) — 6 harakat. Ha, Ro, Ya — 2 harakat.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "«Alloh» lafzidagi Lom qachon yo'g'on o'qiladi?",
+   "opts": [
+    "Oldida faqat kasra bo'lsa",
+    "Oldida fatha yoki damma bo'lsa",
+    "Shu so'zda to'xtalgan bo'lsa",
+    "So'z gap boshida kelgan bo'lsa"
+   ],
+   "correct": 1,
+   "izoh": "Oldida fatha yoki damma — yo'g'on, kasra — ingichka.",
+   "teg": "D35"
+  },
+  {
+   "q": "Qaysi birida «Alloh» lafzidagi Lom ingichka o'qiladi?",
+   "opts": [
+    "وَاللَّهِ",
+    "هُوَ اللَّهُ",
+    "بِاللَّهِ",
+    "قَالَ اللَّهُ"
+   ],
+   "correct": 2,
+   "izoh": "Oldida kasra (بِ) — ingichka. Qolganlarida fatha — yo'g'on.",
+   "teg": "D35"
+  },
+  {
+   "q": "Harakatli Ro (ر) qachon ingichka o'qiladi?",
+   "opts": [
+    "Kasrali bo'lsa",
+    "Fathali bo'lsa",
+    "Fatha tanvinli bo'lsa",
+    "Dammali bo'lsa"
+   ],
+   "correct": 0,
+   "izoh": "Ro kasra bilan ingichka, fatha va damma bilan yo'g'on.",
+   "teg": "D35"
+  },
+  {
+   "q": "Qaysi so'zda Ro ingichka o'qiladi?",
+   "opts": [
+    "رُمَّانٌ",
+    "رَجُلٌ",
+    "رِجَالٌ",
+    "رَمَضَانُ"
+   ],
+   "correct": 2,
+   "izoh": "رِ — kasrali, ingichka.",
+   "teg": "D35"
+  },
+  {
+   "q": "Qaysi so'zda Ro yo'g'on o'qiladi?",
+   "opts": [
+    "رِزْقٌ",
+    "أَرْضٌ",
+    "كَرِيمٌ",
+    "فِرْعَوْنُ"
+   ],
+   "correct": 1,
+   "izoh": "Sukunli Ro oldida fatha — yo'g'on. فِرْعَوْنُ da oldida kasra — ingichka.",
+   "teg": "D35"
+  },
+  {
+   "q": "Tabiiy mad necha harakat cho'ziladi?",
+   "opts": [
+    "4 harakat",
+    "5 harakat",
+    "6 harakat",
+    "2 harakat"
+   ],
+   "correct": 3,
+   "izoh": "Mad harfidan keyin hamza ham, sukun ham bo'lmasa — 2 harakat.",
+   "teg": "D36"
+  },
+  {
+   "q": "Mad harfidan keyin o'sha so'zning o'zida hamza kelsa, qaysi mad?",
+   "opts": [
+    "Muttasil mad",
+    "Tabiiy mad",
+    "Lozim mad",
+    "Munfasil mad"
+   ],
+   "correct": 0,
+   "izoh": "Muttasil — tutash: mad harfi va hamza bitta so'zda.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Mad harfidan keyin hamza keyingi so'zda kelsa, qaysi mad?",
+   "opts": [
+    "Muttasil mad",
+    "Munfasil mad",
+    "Lozim mad",
+    "Oriz mad"
+   ],
+   "correct": 1,
+   "izoh": "Munfasil — ajralgan: hamza keyingi so'z boshida.",
+   "teg": "D37"
+  },
+  {
+   "q": "Qachon lozim mad hosil bo'ladi?",
+   "opts": [
+    "O'sha so'zda hamza kelsa",
+    "Mad harfidan keyin tashdid kelsa",
+    "Keyingi so'zda hamza kelsa",
+    "Vaqfda oxirgi harf sukun olsa"
+   ],
+   "correct": 1,
+   "izoh": "Mad harfidan keyin doimiy sukun yoki tashdid kelsa — lozim mad.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Lozim mad necha harakat cho'ziladi?",
+   "opts": [
+    "3 harakat",
+    "6 harakat",
+    "4 harakat",
+    "2 harakat"
+   ],
+   "correct": 1,
+   "izoh": "Lozim mad doim 6 harakat.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Mad harfidan keyingi harf vaqf sababli sukunli bo'lsa, qaysi mad?",
+   "opts": [
+    "Oriz mad",
+    "Muttasil mad",
+    "Munfasil mad",
+    "Lozim mad"
+   ],
+   "correct": 0,
+   "izoh": "Oriz — vaqtincha: sukun faqat to'xtaganda paydo bo'ladi.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Qaysi so'zda muttasil mad bor?",
+   "opts": [
+    "كِتَابٌ",
+    "سَمَاءٌ",
+    "نُورٌ",
+    "دَابَّةٌ"
+   ],
+   "correct": 1,
+   "izoh": "Alifdan keyin hamza bitta so'zda.",
+   "teg": "D36"
+  },
+  {
+   "q": "Qaysi birikmada munfasil mad bor?",
+   "opts": [
+    "مَاءٌ بَارِدٌ",
+    "فِي بَيْتٍ",
+    "يَا أَخِي",
+    "يَا وَلَدُ"
+   ],
+   "correct": 2,
+   "izoh": "يَا oxirida mad, أَخِي boshida hamza. مَاءٌ da esa muttasil.",
+   "teg": "D37"
+  },
+  {
+   "q": "Qaysi so'zda lozim mad bor?",
+   "opts": [
+    "دَابَّةٌ",
+    "رِجَالٌ",
+    "سَمَاءٌ",
+    "كَبِيرٌ"
+   ],
+   "correct": 0,
+   "izoh": "Alifdan keyin tashdidli Ba — lozim mad.",
+   "teg": "D38"
+  },
+  {
+   "q": "Shu so'zda to'xtalsa, oxirida qaysi mad paydo bo'ladi?\nمُسْلِمُونَ",
+   "opts": [
+    "Munfasil mad",
+    "Oriz mad",
+    "Lozim mad",
+    "Muttasil mad"
+   ],
+   "correct": 1,
+   "izoh": "To'xtaganda Nun vaqtincha sukun oladi: muslimuun.",
+   "teg": "D38"
+  },
+  {
+   "q": "Qaysi so'zda faqat tabiiy mad bor? (ulab o'qilganda)",
+   "opts": [
+    "مَاءٌ",
+    "نُورٌ",
+    "دَابَّةٌ",
+    "سُوءٌ"
+   ],
+   "correct": 1,
+   "izoh": "نُورٌ da mad harfidan keyin hamza ham, tashdid ham yo'q.",
+   "teg": "D36–D38"
+  }
+ ]
+}

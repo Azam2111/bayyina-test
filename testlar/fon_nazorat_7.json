@@ -1,0 +1,247 @@
+{
+ "title": "Fonetika — 7-nazorat (29–33-darslar)",
+ "otish": 80,
+ "vaqt": 16,
+ "questions": [
+  {
+   "q": "Tanvinli so'z vasliy hamzali so'zga qaysi harakat bilan ulanadi?",
+   "opts": [
+    "3-harf harakatiga qaraladi",
+    "Fatha bilan",
+    "Damma bilan",
+    "Kasra bilan"
+   ],
+   "correct": 3,
+   "izoh": "Tanvin «n» si kasra oladi: -uni, -ani, -ini.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Bu birikma ulab qanday o'qiladi?\nرَجُلٌ اسْمُهُ",
+   "opts": [
+    "rojulun ismuhu",
+    "rojulunas-muhu",
+    "rojulunus-muhu",
+    "rojulunis-muhu"
+   ],
+   "correct": 3,
+   "izoh": "Vasliy hamza tushadi, tanvin «n» si kasra oladi: rojulunis-muhu.",
+   "teg": "D29"
+  },
+  {
+   "q": "Vaqf nima?",
+   "opts": [
+    "So'zni keyingisiga ulash",
+    "So'z oxirini cho'zish",
+    "So'z boshidan boshlash",
+    "So'z oxirida to'xtash"
+   ],
+   "correct": 3,
+   "izoh": "Vaqf — so'z oxirida nafas olib to'xtash.",
+   "teg": "D30"
+  },
+  {
+   "q": "Shu so'zda to'xtalsa, qanday o'qiladi? (aa — cho'ziq)\nكِتَابٌ",
+   "opts": [
+    "kitaabun",
+    "kitaab",
+    "kitaabaa",
+    "kitaabu"
+   ],
+   "correct": 1,
+   "izoh": "Damma tanvin vaqfda sukunga aylanadi.",
+   "teg": "D30"
+  },
+  {
+   "q": "Shu so'zda to'xtalsa, qanday o'qiladi? (aa — cho'ziq)\nكِتَابًا",
+   "opts": [
+    "kitaab",
+    "kitaaban",
+    "kitaabah",
+    "kitaabaa"
+   ],
+   "correct": 3,
+   "izoh": "Fatha tanvin vaqfda cho'ziq «aa» ga aylanadi.",
+   "teg": "D30"
+  },
+  {
+   "q": "Shu so'zda to'xtalsa, qanday o'qiladi?\nمَدْرَسَةٌ",
+   "opts": [
+    "madrosatu",
+    "madrosah",
+    "madrosatun",
+    "madrosat"
+   ],
+   "correct": 1,
+   "izoh": "Tamarbuta vaqfda «h» bo'lib o'qiladi.",
+   "teg": "D30"
+  },
+  {
+   "q": "So'z nima bilan tugasa, vaqfda ham bir xil o'qiladi?",
+   "opts": [
+    "Tamarbuta bilan",
+    "Fatha tanvin bilan",
+    "Kasra tanvin bilan",
+    "Mad harfi bilan"
+   ],
+   "correct": 3,
+   "izoh": "Mad harfi vaqfda ham, vaslda ham o'zgarmaydi: مُوسَى.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Iqlob qoidasida sukunli Nun qanday o'qiladi?",
+   "opts": [
+    "Mimga aylantirib o'qiladi",
+    "Keyingi harf maxrajiga yashirib",
+    "Aniq, g'unnasiz o'qiladi",
+    "Keyingi harfga qo'shib o'qiladi"
+   ],
+   "correct": 0,
+   "izoh": "Iqlob — aylantirish: Nun Mim bo'lib o'qiladi.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Qaysi qoidada Nun g'unnasiz, aniq o'qiladi?",
+   "opts": [
+    "Idg'om",
+    "Ixfo",
+    "Izhor",
+    "Iqlob"
+   ],
+   "correct": 2,
+   "izoh": "Izhor — aniq qilish.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Izhor harflari qaysilar?",
+   "opts": [
+    "ي ر م ل و ن",
+    "ص ض ط ظ ق غ",
+    "ت ث ج د ذ ز",
+    "ء ه ع ح غ خ"
+   ],
+   "correct": 3,
+   "izoh": "Izhor harflari — bo'g'iz harflari, oltita.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Iqlob harfi qaysi?",
+   "opts": [
+    "و",
+    "ب",
+    "م",
+    "ف"
+   ],
+   "correct": 1,
+   "izoh": "Iqlob harfi bitta — Ba.",
+   "teg": "D31"
+  },
+  {
+   "q": "Bu birikma qanday o'qiladi?\nمِنْ بَعْدِ",
+   "opts": [
+    "mim ba'di",
+    "mi ba'di",
+    "mib ba'di",
+    "min ba'di"
+   ],
+   "correct": 0,
+   "izoh": "Sukunli Nundan keyin Ba — iqlob, Nun «m» bo'ladi.",
+   "teg": "D31"
+  },
+  {
+   "q": "Idg'om harflari qaysilar?",
+   "opts": [
+    "ء ه ع ح غ خ",
+    "ا و ي ه ن ل",
+    "ي ر م ل و ن",
+    "ق ط ب ج د"
+   ],
+   "correct": 2,
+   "izoh": "Idg'om harflari — «يَرْمَلُونَ» so'zida jamlangan.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "G'unnasiz idg'om harflari nechta?",
+   "opts": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "correct": 3,
+   "izoh": "Lom va Ro — g'unnasiz idg'om. ي ن م و — g'unnali.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Sukunli Nundan keyin Lom (ل) kelsa, qaysi qoida ishlaydi?",
+   "opts": [
+    "Izhor",
+    "Iqlob",
+    "Idg'om",
+    "Ixfo"
+   ],
+   "correct": 2,
+   "izoh": "Lom — idg'om harfi, g'unnasiz: مِنْ لَبَنٍ — mil-labanin.",
+   "teg": "TEST"
+  },
+  {
+   "q": "Bu birikma qanday o'qiladi?\nمَنْ يَقُولُ",
+   "opts": [
+    "ma yaquulu",
+    "may-yaquulu",
+    "mam yaquulu",
+    "man yaquulu"
+   ],
+   "correct": 1,
+   "izoh": "Ya — g'unnali idg'om harfi: Nun Ya ga qo'shiladi.",
+   "teg": "D32"
+  },
+  {
+   "q": "Ixfoda sukunli Nun qanday o'qiladi?",
+   "opts": [
+    "Keyingi harfga qo'shib",
+    "Mimga aylantirib",
+    "Aniq, g'unnasiz",
+    "Yashirib, g'unna bilan"
+   ],
+   "correct": 3,
+   "izoh": "Ixfo — yashirish: til Nun maxrajiga tegmaydi, g'unna saqlanadi.",
+   "teg": "D33"
+  },
+  {
+   "q": "Ixfo harflari nechta?",
+   "opts": [
+    "1 ta",
+    "10 ta",
+    "6 ta",
+    "15 ta"
+   ],
+   "correct": 3,
+   "izoh": "28 harfdan 6 tasi izhor, 6 tasi idg'om, 1 tasi iqlob; qolgan 15 tasi ixfo.",
+   "teg": "D33"
+  },
+  {
+   "q": "Qaysi so'zda ixfo bor?",
+   "opts": [
+    "أَنْعَمَ",
+    "مِنْهُمْ",
+    "عَنْهُ",
+    "كُنْتُ"
+   ],
+   "correct": 3,
+   "izoh": "Nundan keyin Ta — ixfo. Ha va 'Ayn — izhor harflari.",
+   "teg": "D33"
+  },
+  {
+   "q": "Qaysi birikmada izhor bor?",
+   "opts": [
+    "وَلَدٌ مُسْلِمٌ",
+    "وَلَدٌ حَسَنٌ",
+    "بَيْتٌ بَعِيدٌ",
+    "وَلَدٌ كَبِيرٌ"
+   ],
+   "correct": 1,
+   "izoh": "Tanvindan keyin Ha (ح) — izhor. Kaf — ixfo, Mim — idg'om, Ba — iqlob.",
+   "teg": "D31–D33"
+  }
+ ]
+}
