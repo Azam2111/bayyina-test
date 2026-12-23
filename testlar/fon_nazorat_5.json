@@ -1,0 +1,247 @@
+{
+ "title": "Fonetika — 5-nazorat (19–23-darslar)",
+ "otish": 80,
+ "vaqt": 15,
+ "questions": [
+  {
+   "q": "Mad (cho'zish) harflari qaysilar?",
+   "opts": [
+    "ا ه ء",
+    "ا و ي",
+    "ا ل م",
+    "و ي ن"
+   ],
+   "correct": 1,
+   "izoh": "Mad harflari uchta: Alif, Vov, Ya.",
+   "teg": "D19"
+  },
+  {
+   "q": "Vov qachon mad harfi bo'ladi?",
+   "opts": [
+    "Sukunli, oldida damma bo'lsa",
+    "Sukunli, oldida fatha bo'lsa",
+    "Dammali, oldida fatha bo'lsa",
+    "Fathali, oldida damma bo'lsa"
+   ],
+   "correct": 0,
+   "izoh": "Sukunli vov, oldidagi harf dammali: نُورٌ. Oldida fatha bo'lsa, mad emas (صَوْمٌ).",
+   "teg": "D19"
+  },
+  {
+   "q": "Qaysi so'zda mad harfi bor?",
+   "opts": [
+    "وَلَدٌ",
+    "كِتَابٌ",
+    "قَلَمٌ",
+    "بِنْتٌ"
+   ],
+   "correct": 1,
+   "izoh": "كِتَابٌ da Alif «a» ni cho'zadi. Qolganlarida mad harfi yo'q.",
+   "teg": "D19"
+  },
+  {
+   "q": "Qaysi so'zdagi Ya mad harfi?",
+   "opts": [
+    "زَيْنَبُ",
+    "كَبِيرٌ",
+    "يَدٌ",
+    "بَيْتٌ"
+   ],
+   "correct": 1,
+   "izoh": "Mad uchun Ya sukunli, oldingi harf kasrali bo'ladi: كَبِيرٌ.",
+   "teg": "D19"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi? (uu — cho'ziq)\nنُورٌ",
+   "opts": [
+    "nurun",
+    "nawrun",
+    "nuuran",
+    "nuurun"
+   ],
+   "correct": 3,
+   "izoh": "نُو — cho'ziq «nuu», رٌ — «run»: nuurun.",
+   "teg": "D19"
+  },
+  {
+   "q": "Tashdid (ـّ) nimani bildiradi?",
+   "opts": [
+    "Harf tushib qoladi",
+    "Harf ikkilantirib o'qiladi",
+    "Harf cho'zib o'qiladi",
+    "Harf unlisiz o'qiladi"
+   ],
+   "correct": 1,
+   "izoh": "Tashdidli harf ikkilantirib o'qiladi: avval sukunli, keyin harakatli.",
+   "teg": "D20"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi? (aa — cho'ziq)\nعَلَّمَ",
+   "opts": [
+    "'allima",
+    "'allama",
+    "'aalama",
+    "'alama"
+   ],
+   "correct": 1,
+   "izoh": "Lomda tashdid bor, u ikkilantirib o'qiladi: 'al-la-ma.",
+   "teg": "D20"
+  },
+  {
+   "q": "Qaysi so'zda ikkilantirib o'qiladigan harf bor?",
+   "opts": [
+    "وَلَدٌ",
+    "جَدَّةٌ",
+    "خَالَةٌ",
+    "كِتَابٌ"
+   ],
+   "correct": 1,
+   "izoh": "جَدَّةٌ da Dal harfida tashdid bor, ikkilantirib o'qiladi: jaddatun.",
+   "teg": "D20"
+  },
+  {
+   "q": "Tanvin nimani bildiradi?",
+   "opts": [
+    "So'z oxirida «n» qo'shiladi",
+    "So'z oxirida «m» qo'shiladi",
+    "So'z oxiri cho'ziladi",
+    "So'z oxiri ikkilantiriladi"
+   ],
+   "correct": 0,
+   "izoh": "Tanvin — so'z oxiridagi harakatga «n» tovushi qo'shilishi: -un, -an, -in.",
+   "teg": "D21"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nبَيْتٍ",
+   "opts": [
+    "baytan",
+    "baytin",
+    "baytun",
+    "bayti"
+   ],
+   "correct": 1,
+   "izoh": "Kasra tanvin — «in»: baytin.",
+   "teg": "D21"
+  },
+  {
+   "q": "Qaysi tanvindan keyin Alif yoziladi?",
+   "opts": [
+    "Damma tanvindan keyin",
+    "Fatha tanvindan keyin",
+    "Hamma tanvindan keyin",
+    "Kasra tanvindan keyin"
+   ],
+   "correct": 1,
+   "izoh": "Fatha tanvin odatda Alif bilan yoziladi: كِتَابًا.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Qaysi so'z fatha tanvin bilan to'g'ri yozilgan?",
+   "opts": [
+    "قَلَمًا",
+    "قَلَمًي",
+    "قَلَمٌا",
+    "قَلَمٍا"
+   ],
+   "correct": 0,
+   "izoh": "Fatha tanvin + Alif: قَلَمًا (qolaman).",
+   "teg": "D21"
+  },
+  {
+   "q": "Qat'iy va vasliy hamzaning farqi nimada?",
+   "opts": [
+    "Ulaganda faqat vasliy tushadi",
+    "Ulaganda ikkalasi ham o'qiladi",
+    "Ulaganda ikkalasi ham tushadi",
+    "Ulaganda faqat qat'iy tushadi"
+   ],
+   "correct": 0,
+   "izoh": "Qat'iy hamza doim o'qiladi. Vasliy hamza oldingi so'zga ulaganda o'qilmaydi.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Qaysi belgi hamzaning yozilishi EMAS?",
+   "opts": [
+    "أ",
+    "ؤ",
+    "ئ",
+    "ى"
+   ],
+   "correct": 3,
+   "izoh": "ى — alif maqsura yoki nuqtasiz Ya. Hamza ء, أ, ؤ, ئ ko'rinishlarida yoziladi.",
+   "teg": "D22"
+  },
+  {
+   "q": "Qaysi so'z vasliy hamza bilan boshlanadi?",
+   "opts": [
+    "اِسْمٌ",
+    "أَبٌ",
+    "أُمٌّ",
+    "إِخْوَةٌ"
+   ],
+   "correct": 0,
+   "izoh": "اِسْمٌ — vasliy, Alif ustida-ostida ء belgisi yo'q. Qolganlari qat'iy hamza.",
+   "teg": "D23"
+  },
+  {
+   "q": "Vasliy hamza qachon o'qiladi?",
+   "opts": [
+    "O'qish shu so'zdan boshlansa",
+    "Oldingi so'zga ulab o'qilsa",
+    "Keyingi so'zga ulab o'qilsa",
+    "So'z oxirida to'xtalsa"
+   ],
+   "correct": 0,
+   "izoh": "Vasliy hamza faqat o'qish o'sha so'zdan boshlanganda o'qiladi.",
+   "teg": "D23"
+  },
+  {
+   "q": "O'qish shu so'zdan boshlansa, vasliy hamza qanday o'qiladi?\nاكْتُبْ",
+   "opts": [
+    "Kasra bilan",
+    "Sukun bilan",
+    "Fatha bilan",
+    "Damma bilan"
+   ],
+   "correct": 3,
+   "izoh": "Fe'lning uchinchi harfi (تُ) dammali, shuning uchun hamza ham damma bilan: uktub.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Alif-lomdagi (الـ) vasliy hamza boshlanishda qanday o'qiladi?",
+   "opts": [
+    "Fatha bilan",
+    "Kasra bilan",
+    "Sukun bilan",
+    "Damma bilan"
+   ],
+   "correct": 0,
+   "izoh": "Alif-lomda hamza doim fatha bilan boshlanadi: الْبَيْتُ — al-baytu.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Tamarbuta (ة) so'zning qayerida keladi?",
+   "opts": [
+    "Faqat boshida",
+    "Faqat oxirida",
+    "Istalgan joyida",
+    "Faqat o'rtasida"
+   ],
+   "correct": 1,
+   "izoh": "Tamarbuta faqat so'z oxirida keladi: مَدْرَسَةٌ.",
+   "teg": "D23"
+  },
+  {
+   "q": "Bu so'z ulab o'qilganda qanday o'qiladi?\nمَدْرَسَةٌ",
+   "opts": [
+    "madrasun",
+    "madrosahun",
+    "madrosaatun",
+    "madrosatun"
+   ],
+   "correct": 3,
+   "izoh": "Ulab o'qilganda tamarbuta «t»: madrosatun.",
+   "teg": "D23"
+  }
+ ]
+}

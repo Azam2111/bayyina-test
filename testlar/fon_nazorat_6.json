@@ -1,0 +1,247 @@
+{
+ "title": "Fonetika — 6-nazorat (24–28-darslar)",
+ "otish": 80,
+ "vaqt": 16,
+ "questions": [
+  {
+   "q": "Shamsiy harf oldida alif-lomdagi Lom qanday o'qiladi?",
+   "opts": [
+    "Sukunli «l» bo'lib o'qiladi",
+    "Cho'zib «laa» bo'lib o'qiladi",
+    "O'qilmaydi, keyingisi ikkilanadi",
+    "Fathali «la» bo'lib o'qiladi"
+   ],
+   "correct": 2,
+   "izoh": "Lom o'qilmaydi, shamsiy harfga tashdid qo'yilib, ikkilantirib o'qiladi: الشَّمْسُ — ash-shamsu.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Qamariy harf oldida alif-lomdagi Lom qanday o'qiladi?",
+   "opts": [
+    "Sukunli «l» bo'lib o'qiladi",
+    "Dammali «lu» bo'lib o'qiladi",
+    "Kasrali «li» bo'lib o'qiladi",
+    "O'qilmaydi, keyingisi ikkilanadi"
+   ],
+   "correct": 0,
+   "izoh": "Qamariy harf oldida Lom aniq o'qiladi: الْقَمَرُ — al-qomaru.",
+   "teg": "SAVOL"
+  },
+  {
+   "q": "Qaysi harf shamsiy?",
+   "opts": [
+    "م",
+    "ق",
+    "ش",
+    "ب"
+   ],
+   "correct": 2,
+   "izoh": "Shin — shamsiy. Qof, Ba, Mim — qamariy.",
+   "teg": "D24"
+  },
+  {
+   "q": "Qaysi harf qamariy?",
+   "opts": [
+    "ت",
+    "ر",
+    "ن",
+    "ك"
+   ],
+   "correct": 3,
+   "izoh": "Kaf — qamariy. Ta, Nun, Ro — shamsiy.",
+   "teg": "D24"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nالشَّمْسُ",
+   "opts": [
+    "al-shamsu",
+    "a-shamsu",
+    "al-shshamsu",
+    "ash-shamsu"
+   ],
+   "correct": 3,
+   "izoh": "Shin shamsiy: Lom o'qilmaydi, Shinda tashdid bor, ikkilantirib o'qiladi.",
+   "teg": "D24"
+  },
+  {
+   "q": "Bu so'z qanday o'qiladi?\nالْقَمَرُ",
+   "opts": [
+    "al-qomaru",
+    "aq-qomaru",
+    "a-qomaru",
+    "al-qqomaru"
+   ],
+   "correct": 0,
+   "izoh": "Qof qamariy: Lom aniq o'qiladi.",
+   "teg": "D24"
+  },
+  {
+   "q": "Qaysi so'zda Lom o'qilmaydi?",
+   "opts": [
+    "الْمَسْجِدُ",
+    "الْبِنْتُ",
+    "الْوَلَدُ",
+    "النُّورُ"
+   ],
+   "correct": 3,
+   "izoh": "Nun shamsiy: an-nuuru. Mim, Vov, Ba — qamariy.",
+   "teg": "MASHQ"
+  },
+  {
+   "q": "Qaysi so'zda Lom o'qiladi?",
+   "opts": [
+    "الثَّوْبُ",
+    "الطِّفْلُ",
+    "الصَّيْفُ",
+    "الْقَلَمُ"
+   ],
+   "correct": 3,
+   "izoh": "Qof qamariy: al-qolamu. To, Sa, Sod — shamsiy.",
+   "teg": "MASHQ"
+  },
+  {
+   "q": "Alif-lom qaysi variantda to'g'ri qo'shilgan?\nتُحْفَةٌ",
+   "opts": [
+    "الْتُحْفَةُ",
+    "الْتُّحْفَةُ",
+    "التُّحْفَةُ",
+    "التُّحْفَةٌ"
+   ],
+   "correct": 2,
+   "izoh": "Ta shamsiy: Lom sukunsiz, Ta tashdidli. Alif-lomli so'zda tanvin bo'lmaydi.",
+   "teg": "MASHQ"
+  },
+  {
+   "q": "Alif-lom qaysi variantda to'g'ri qo'shilgan?\nكُرَةٌ",
+   "opts": [
+    "الكُّرَةُ",
+    "الْكُّرَةُ",
+    "الْكُرَةُ",
+    "الْكُرَةٌ"
+   ],
+   "correct": 2,
+   "izoh": "Kaf qamariy: Lom sukunli, Kaf tashdidsiz. Alif-lomli so'zda tanvin bo'lmaydi.",
+   "teg": "MASHQ"
+  },
+  {
+   "q": "Vasl nima?",
+   "opts": [
+    "So'z boshini cho'zib o'qish",
+    "Harfni tebratib o'qish",
+    "So'z oxirida to'xtab o'qish",
+    "So'zni keyingisiga ulab o'qish"
+   ],
+   "correct": 3,
+   "izoh": "Vasl — ulash, vaqf — to'xtash.",
+   "teg": "D25"
+  },
+  {
+   "q": "Bu birikma ulab qanday o'qiladi?\nمِنَ الْبَيْتِ",
+   "opts": [
+    "minil-bayti",
+    "minal-bayti",
+    "min al-bayti",
+    "minul-bayti"
+   ],
+   "correct": 1,
+   "izoh": "Vasliy hamza tushadi, Nun fathasi Lomga ulanadi: minal-bayti.",
+   "teg": "D25"
+  },
+  {
+   "q": "Bu birikma ulab qanday o'qiladi? (ii — cho'ziq)\nفِي الْبَيْتِ",
+   "opts": [
+    "fil-bayti",
+    "fal-bayti",
+    "fii al-bayti",
+    "fiil-bayti"
+   ],
+   "correct": 0,
+   "izoh": "Sukunli Lomga ulanganda mad harfi qisqaradi: fil-bayti.",
+   "teg": "D26"
+  },
+  {
+   "q": "Mad harfidan keyin vasliy hamzali so'z kelsa, mad nima bo'ladi?",
+   "opts": [
+    "Uzunroq cho'ziladi",
+    "Damma bilan o'qiladi",
+    "Cho'zilmay o'qiladi",
+    "Ikkilantirib o'qiladi"
+   ],
+   "correct": 2,
+   "izoh": "Mad harfi talaffuzda tushadi, faqat qisqa unli qoladi: فِي الْبَيْتِ — fil-bayti.",
+   "teg": "D26"
+  },
+  {
+   "q": "Bu birikma ulab qanday o'qiladi?\nقُلِ الْحَقَّ",
+   "opts": [
+    "qulil-haqqo",
+    "qulal-haqqo",
+    "qul al-haqqo",
+    "qulul-haqqo"
+   ],
+   "correct": 0,
+   "izoh": "قُلْ sukuni vasliy hamzaga ulanganda kasraga aylanadi: qulil-haqqo.",
+   "teg": "D27"
+  },
+  {
+   "q": "Qaysi so'zda qalqala bor?",
+   "opts": [
+    "فِعْلٌ",
+    "شَمْسٌ",
+    "أَنْتَ",
+    "أَبْوَابٌ"
+   ],
+   "correct": 3,
+   "izoh": "Sukunli Ba (بْ) tebratib o'qiladi. Qalqala harflari: ق ط ب ج د.",
+   "teg": "D28"
+  },
+  {
+   "q": "Muqaddar harf nima?",
+   "opts": [
+    "Yoziladi, lekin o'qilmaydi",
+    "Yozilmaydi, lekin o'qiladi",
+    "Yoziladi va tebratiladi",
+    "Yoziladi va cho'ziladi"
+   ],
+   "correct": 1,
+   "izoh": "Muqaddar harf yozuvda ko'rinmaydi, talaffuzda bor: هَذَا — haazaa.",
+   "teg": "D28"
+  },
+  {
+   "q": "Qaysi so'zda yozilmagan Alif o'qiladi?",
+   "opts": [
+    "قَالَ",
+    "بَابٌ",
+    "كَتَبَ",
+    "هَذَا"
+   ],
+   "correct": 3,
+   "izoh": "هَذَا da Ha dan keyin Alif yozilmagan, lekin «haa» cho'ziladi. قَالَ va بَابٌ da Alif yozilgan.",
+   "teg": "D28"
+  },
+  {
+   "q": "Bu so'zda qaysi harf yoziladi, lekin o'qilmaydi?\nكَتَبُوا",
+   "opts": [
+    "Boshidagi Kaf",
+    "Oxirgi Vov",
+    "Oxiridagi Alif",
+    "O'rtadagi Ta"
+   ],
+   "correct": 2,
+   "izoh": "كَتَبُوا — katabuu. Vovdan keyingi Alif o'qilmaydi.",
+   "teg": "D28"
+  },
+  {
+   "q": "Qaysi so'z alif maqsura bilan tugaydi?",
+   "opts": [
+    "عَصَا",
+    "فِي",
+    "كُرْسِيٌّ",
+    "مُوسَى"
+   ],
+   "correct": 3,
+   "izoh": "ى — Ya shaklida, nuqtasiz yozilib, «aa» deb o'qiladi: muusaa. عَصَا da oddiy Alif.",
+   "teg": "D28"
+  }
+ ]
+}
