@@ -1,77 +1,130 @@
 {
-  "title": "Istima — A1 2-dars: Oila va qarindoshlar",
-  "audio": "a1_2_istima.mp3",
-  "otish": 80,
-  "vaqt": 10,
-  "questions": [
-    {
-      "q": "سَلْمَانُ مِنْ ...",
-      "opts": [
-        "الْكُوَيْت",
-        "الْمَغْرِب",
-        "تُونِس"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "يَعْمَلُ سَلْمَانُ ...",
-      "opts": [
-        "مُهَنْدِسًا",
-        "مُعَلِّمًا",
-        "سَائِقًا"
-      ],
-      "correct": 0
-    },
-    {
-      "q": "سَلْمَانُ عُمْرُهُ ... عَامًا",
-      "opts": [
-        "ثَلَاثُونَ",
-        "أَرْبَعُونَ",
-        "خَمْسُونَ"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "سَلْمَانُ لَدَيْهِ ...",
-      "opts": [
-        "وَلَدَانِ",
-        "بِنْتَانِ",
-        "وَلَدٌ وَبِنْتٌ"
-      ],
-      "correct": 2
-    },
-    {
-      "q": "هِنْدُ هِيَ ... سَلْمَانَ",
-      "opts": [
-        "بِنْتُ",
-        "أُخْتُ",
-        "زَوْجَةُ"
-      ],
-      "correct": 0
-    },
-    {
-      "q": "سَلْمَانُ لَدَيْهِ ثَلَاثَةُ إِخْوَةٍ.",
-      "opts": [
-        "To‘g‘ri",
-        "Noto‘g‘ri"
-      ],
-      "correct": 0
-    },
-    {
-      "q": "سَلْمَانُ لَدَيْهِ أُخْتٌ وَاحِدَةٌ.",
-      "opts": [
-        "To‘g‘ri",
-        "Noto‘g‘ri"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "يَزُورُ سَلْمَانُ عَائِلَتَهُ كُلَّ أُسْبُوعٍ.",
-      "opts": [
-        "To‘g‘ri",
-        "Noto‘g‘ri"
-      ],
-      "correct": 0
-    }
-  ]
+ "title": "Istimaʼ — A1 2-dars",
+ "otish": 80,
+ "vaqt": 12,
+ "audio": "https://azam2111.github.io/bayyina-test/audio/a1_2_istima.mp3",
+ "tinglash": 2,
+ "questions": [
+  {
+   "q": "1-qism. Anvar kecha daftarini qayerda qoldirgan?",
+   "opts": [
+    "فِي الْمَكْتَبَةِ",
+    "فِي الْحَافِلَةِ",
+    "فِي الْمَطْعَمِ",
+    "فِي غُرْفَتِهِ"
+   ],
+   "correct": 0,
+   "izoh": "«عَلَى الطَّاوِلَةِ، فِي الْمَكْتَبَةِ».",
+   "tur": "D",
+   "manba": "S3.1"
+  },
+  {
+   "q": "1-qism. Fotima kutubxonaga qachon borgan?",
+   "opts": [
+    "بَعْدَ الْعَشَاءِ",
+    "قَبْلَ الْفَجْرِ",
+    "بَعْدَ الظُّهْرِ",
+    "فِي اللَّيْلِ"
+   ],
+   "correct": 2,
+   "izoh": "«ذَهَبْتُ بَعْدَ الظُّهْرِ».",
+   "tur": "D",
+   "manba": "S3.2"
+  },
+  {
+   "q": "1-qism. Anvar restoranda nima yemagan?",
+   "opts": [
+    "أَرُزًّا وَلَحْمًا",
+    "خُبْزًا وَجُبْنًا",
+    "أَرُزًّا",
+    "لَحْمًا"
+   ],
+   "correct": 1,
+   "izoh": "Anvar guruch va goʻsht buyurtma qilgan; non va pishloqni Fotima uyda yegan.",
+   "tur": "I",
+   "manba": "S3.3"
+  },
+  {
+   "q": "1-qism. Fotima daftar akasiniki ekanini qanday bildi?",
+   "opts": [
+    "قَرَأَتِ اسْمَهُ فِيهِ",
+    "سَأَلَتِ الْأُسْتَاذَ",
+    "سَأَلَتْ أُمَّهَا",
+    "كَتَبَتْ عُنْوَانَهُ فِيهِ"
+   ],
+   "correct": 0,
+   "izoh": "Daftarni ochdi: ichida ismi va manzil bor edi.",
+   "tur": "I"
+  },
+  {
+   "q": "1-qism. Daftar hozir qayerda?",
+   "opts": [
+    "عَلَى الطَّاوِلَةِ",
+    "فِي الْخِزَانَةِ",
+    "جَانِبَ الْبَابِ",
+    "عَلَى الْكُرْسِيِّ"
+   ],
+   "correct": 3,
+   "izoh": "«فِي غُرْفَتِكَ عَلَى الْكُرْسِيِّ».",
+   "tur": "D",
+   "manba": "S3.4"
+  },
+  {
+   "q": "2-qism. Sotuvchining hikoyasi nima haqida?",
+   "opts": [
+    "سُؤَالٌ عَنِ الْعُنْوَانِ",
+    "حَافِلَةٌ مُزْدَحِمَةٌ",
+    "فَطُورٌ مِنِ امْرَأَةٍ وَطِفْلِهَا",
+    "عَشَاءٌ فِي بَيْتِ الْجَارِ"
+   ],
+   "correct": 2,
+   "izoh": "Och qolgan sotuvchiga ayol bolasidan nonushta berib yubordi.",
+   "tur": "G"
+  },
+  {
+   "q": "2-qism. Sotuvchi nega uyda nonushta qilmadi?",
+   "opts": [
+    "الْخُبْزُ فِي الْمَتْجَرِ",
+    "الْوَقْتُ مُتَأَخِّرٌ",
+    "الْبَيْتُ بَعِيدٌ",
+    "الْجَارُ فِي الْبَيْتِ"
+   ],
+   "correct": 1,
+   "izoh": "«اسْتَيْقَظْتُ مُتَأَخِّرًا» — kech uygʻongan.",
+   "tur": "I"
+  },
+  {
+   "q": "2-qism. رَكِبَ الْبَائِعُ سَيَّارَةَ جَارِهِ.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "لَمْ يُذْكَرْ"
+   ],
+   "correct": 0,
+   "izoh": "«رَكِبْتُ سَيَّارَةَ جَارِي إِلَى الْمَتْجَرِ».",
+   "tur": "T"
+  },
+  {
+   "q": "2-qism. أَخَذَتِ الْمَرْأَةُ لَحْمًا وَأَرُزًّا.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "غَيْرُ مُعْطًى"
+   ],
+   "correct": 1,
+   "izoh": "Ayol non va sut oldi.",
+   "tur": "T"
+  },
+  {
+   "q": "2-qism. الْمَرْأَةُ طَبِيبَةٌ.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "لَمْ يُذْكَرْ"
+   ],
+   "correct": 2,
+   "izoh": "Ayolning kasbi aytilmagan.",
+   "tur": "T"
+  }
+ ]
 }

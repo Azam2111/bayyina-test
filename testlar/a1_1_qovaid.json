@@ -4,664 +4,886 @@
  "vaqt": 60,
  "questions": [
   {
-   "q": "Ahmadga: «Bu sening sumkang» qaysi?",
+   "q": "«الْفُنْدُقُ قَرِيبٌ ___ الْمَحَطَّةِ»",
    "opts": [
-    "هَذِهِ حَقِيبَتِي",
-    "هَذِهِ حَقِيبَتُكِ",
-    "هَذِهِ حَقِيبَتُكَ",
-    "هَذَا حَقِيبَتُكَ"
-   ],
-   "correct": 2,
-   "izoh": "«حَقِيبَةٌ» muannas — «هَذِهِ»; erkakka — «ـكَ»."
-  },
-  {
-   "q": "«مِنْ أَيْنَ أَنْتِ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "هِيَ مِنَ الْأُرْدُنِّ",
-    "أَنْتِ مِنَ الْأُرْدُنِّ",
-    "أَنَا فِي الْأُرْدُنِّ",
-    "أَنَا مِنَ الْأُرْدُنِّ"
-   ],
-   "correct": 3,
-   "izoh": "«Qayerdan?» — «مِنْ»; javob o'zi haqida — «أَنَا»."
-  },
-  {
-   "q": "«___ الطُّلَّابُ؟ — الطُّلَّابُ فِي الصَّفِّ»",
-   "opts": [
-    "أَيْنَ",
-    "مَنْ",
-    "مَا",
-    "كَيْفَ"
-   ],
-   "correct": 0,
-   "izoh": "Joy so'raladi — «أَيْنَ»."
-  },
-  {
-   "q": "«مَنْ أَنْتَ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "هَذَا خَالِدٌ",
-    "أَنَا خَالِدٌ",
-    "هُوَ خَالِدٌ",
-    "أَنْتَ خَالِدٌ"
-   ],
-   "correct": 1,
-   "izoh": "«Sen kimsan?» — javob o'zi haqida: «أَنَا»."
-  },
-  {
-   "q": "Qaysi so'z fe'l?",
-   "opts": [
-    "يَسْكُنُ",
     "فِي",
-    "مَدِينَةٌ",
-    "نَشِيطٌ"
-   ],
-   "correct": 0,
-   "izoh": "Takror (A0-1): «يَسْكُنُ» — ish-harakat (yashaydi)."
-  },
-  {
-   "q": "Bu mening do'stim",
-   "opts": [
-    "هَذَا صَدِيقَتِي",
-    "هَذِهِ صَدِيقِي",
-    "هَذَا صَدِيقُكَ",
-    "هَذَا صَدِيقِي"
+    "عَلَى",
+    "عَنِ",
+    "مِنَ"
    ],
    "correct": 3,
-   "izoh": "«صَدِيقٌ» muzakkar — «هَذَا»; «ـِي» = mening."
+   "izoh": "«قَرِيبٌ» doim «مِنْ» bilan; «اَلْ» oldida «مِنَ» oʻqiladi.",
+   "manba": "T.7,M9.5",
+   "qoida": [
+    "a0_5_q1"
+   ]
   },
   {
-   "q": "«مَنْ هَذِهِ؟» savoliga to'g'ri javob qaysi?",
+   "q": "«خُوَارِزْمُ» — oʻsha yerlik ayol kishi qanday aytiladi?",
    "opts": [
-    "هَذَا عَلَمٌ",
-    "هَذِهِ مُمَرِّضَةٌ",
-    "هَذِهِ حَقِيبَةٌ",
-    "هَذَا لَاعِبٌ"
-   ],
-   "correct": 1,
-   "izoh": "«مَنْ» — odam haqida, «هَذِهِ» — ayol: «مُمَرِّضَةٌ»."
-  },
-  {
-   "q": "«___ هَذِهِ؟ — هَذِهِ أُمِّي»",
-   "opts": [
-    "أَيْنَ",
-    "مَا",
-    "مَنْ",
-    "كَيْفَ"
+    "خُوَارِزْمُ",
+    "خُوَارِزْمِيٌّ",
+    "خُوَارِزْمِيَّةٌ",
+    "خُوَارِزْمَةٌ"
    ],
    "correct": 2,
-   "izoh": "Javob odam haqida — «مَنْ»."
+   "izoh": "Joy nomi + «ـِيَّةٌ» = oʻsha yerlik ayol.",
+   "manba": "M8.1",
+   "qoida": [
+    "a1_1_q4"
+   ]
   },
   {
-   "q": "«أَيْنَ تَعْمَلُ؟» savoliga to'g'ri javob",
+   "q": "«katta shahar» (qandaydir) — arabchasi qaysi?",
    "opts": [
-    "مِنَ الْمَدْرَسَةِ",
-    "إِلَى الْمَدْرَسَةِ",
-    "عَلَى الْمَدْرَسَةِ",
-    "فِي الْمَدْرَسَةِ"
-   ],
-   "correct": 3,
-   "izoh": "Joyda ishlash «فِي» bilan: أَعْمَلُ فِي الْمَدْرَسَةِ."
-  },
-  {
-   "q": "Qaysi so'z harf?",
-   "opts": [
-    "مِنْ",
-    "هَذَا",
-    "بَيْتٌ",
-    "تَعْمَلُ"
-   ],
-   "correct": 0,
-   "izoh": "Takror (A0-1): «مِنْ» — harf. «هَذَا» — ism (ishora olmoshi)."
-  },
-  {
-   "q": "«هَذِهِ ___»",
-   "opts": [
-    "مُهَنْدِسٌ",
-    "مُهَنْدِسَةٌ",
-    "رَجُلٌ",
-    "لَاعِبٌ"
+    "الْمَدِينَةُ كَبِيرَةٌ",
+    "مَدِينَةٌ كَبِيرَةٌ",
+    "الْمَدِينَةُ الْكَبِيرَةُ",
+    "كَبِيرَةٌ مَدِينَةٌ"
    ],
    "correct": 1,
-   "izoh": "«هَذِهِ» dan keyin muannas ism keladi."
+   "izoh": "Qandaydir shahar — ikkala soʻz ham tanvinli; sifat ismdan keyin.",
+   "qoida": [
+    "a1_1_q2",
+    "a1_1_q1"
+   ]
   },
   {
-   "q": "U mohir oshpaz (muzakkar)",
+   "q": "«الْمَتْجَرُ الْكَبِيرُ» — bu nima?",
    "opts": [
-    "هِيَ طَبَّاخَةٌ مَاهِرَةٌ",
-    "هُوَ طَبَّاخٌ مَاهِرَةٌ",
-    "هُوَ طَبَّاخٌ مَاهِرٌ",
-    "هِيَ طَبَّاخٌ مَاهِرٌ"
+    "Birikma: ikkala soʻz aniq",
+    "Birikma: ikkala soʻz noaniq",
+    "Gap: birinchi soʻz noaniq, ikkinchisi aniq",
+    "Gap: birinchi soʻz aniq, ikkinchisi noaniq"
+   ],
+   "correct": 0,
+   "izoh": "Ikkala soʻzda ham «اَلْ» bor: «katta doʻkon» — birikma.",
+   "manba": "M6.3",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "Fotimaga: «Kvartirang yangimi?»",
+   "opts": [
+    "هَلْ شَقَّتُكَ جَدِيدَةٌ؟",
+    "هَلِ الشَّقَّتُكِ جَدِيدَةٌ؟",
+    "هَلْ شَقَّتُكِ جَدِيدَةٌ؟",
+    "هَلْ شَقَّتُكِ جَدِيدٌ؟"
    ],
    "correct": 2,
-   "izoh": "Erkak — «هُوَ», ism va sifat ham muzakkar: «طَبَّاخٌ مَاهِرٌ»."
+   "izoh": "Takror (A0-2): Ayol kishiga «ـكِ»; «شَقَّةٌ» muannas, sifat ham muannas.",
+   "qoida": [
+    "a0_2_q1",
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "«___ عَلَمٌ وَ___ سَبُّورَةٌ»",
+   "q": "«أَجْلِسُ فِي حَافِلَةٍ ___»",
    "opts": [
-    "هَذِهِ … هَذَا",
-    "هَذَا … هَذَا",
-    "هَذَا … هَذِهِ",
-    "هَذِهِ … هَذِهِ"
+    "مُزْدَحِمَةٍ",
+    "مُزْدَحِمٍ",
+    "الْمُزْدَحِمَةِ",
+    "مُزْدَحِمَةٌ"
    ],
-   "correct": 2,
-   "izoh": "«عَلَمٌ» muzakkar — «هَذَا»; «سَبُّورَةٌ» muannas — «هَذِهِ»."
+   "correct": 0,
+   "izoh": "«فِي» dan keyin ism kasrali, sifat ham kasrali va muannas.",
+   "manba": "M4.4",
+   "qoida": [
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "«Mening maktabim» qaysi?",
+   "q": "«جَارٌ جَدِيدٌ» birikmasini aniq qiling.",
    "opts": [
-    "مَدْرَسَةِي",
-    "مَدْرَسَتُكَ",
-    "الْمَدْرَسَتِي",
-    "مَدْرَسَتِي"
-   ],
-   "correct": 3,
-   "izoh": "Takror (A0-2): «ة» → «ت», «ـي»; «الْـ» qo'shilmaydi."
-  },
-  {
-   "q": "«مَنْ هِيَ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "أَنْتِ أُخْتِي",
-    "هِيَ أُخْتِي",
-    "هُوَ أَخِي",
-    "هِيَ أَخِي"
+    "جَارٌ الْجَدِيدُ",
+    "الْجَارُ الْجَدِيدُ",
+    "الْجَارُ جَدِيدٌ",
+    "الْجَارُ الْجَدِيدٌ"
    ],
    "correct": 1,
-   "izoh": "«هِيَ» — ayol haqida: «أُخْتِي»."
+   "izoh": "«اَلْ» ikkala soʻzga ham qoʻshiladi, tanvinlar tushadi.",
+   "qoida": [
+    "a1_1_q2",
+    "a1_1_q1"
+   ]
   },
   {
-   "q": "«مَا هَذَا؟» savoliga to'g'ri javob qaysi?",
+   "q": "«فِي الْحَدِيقَةِ طِفْلٌ. ___ ابْنُ جَارِي.»",
    "opts": [
-    "هَذَا مَعْهَدٌ",
-    "هَذِهِ سَبُّورَةٌ",
-    "هَذَا لَاعِبٌ",
-    "هَذِهِ مُمَرِّضَةٌ"
+    "طِفْلٍ",
+    "الطِّفْلٌ",
+    "طِفْلٌ",
+    "الطِّفْلُ"
    ],
-   "correct": 0,
-   "izoh": "«مَا» — narsa haqida, «هَذَا» — muzakkar: «مَعْهَدٌ». Odam haqida «مَنْ» so'raladi."
+   "correct": 3,
+   "izoh": "Tilga olingan bola endi maʼlum: «الطِّفْلُ».",
+   "qoida": [
+    "a1_1_q1"
+   ]
   },
   {
-   "q": "«___ تَدْرُسُ؟ — أَدْرُسُ اللُّغَةَ الْإِنْجِلِيزِيَّةَ»",
+   "q": "«الْمَرْأَةُ طَوِيلٌ» — gapning toʻgʻri shakli qaysi?",
    "opts": [
-    "مَاذَا",
-    "أَيْنَ",
-    "كَيْفَ",
-    "مَنْ"
-   ],
-   "correct": 0,
-   "izoh": "Fe'l oldidan «nima?» — «مَاذَا»: مَاذَا تَدْرُسُ؟"
-  },
-  {
-   "q": "Qaysi jumlada XATO bor?",
-   "opts": [
-    "هِيَ مُدِيرَةٌ",
-    "هُوَ مُعَلِّمٌ",
-    "أَنْتِ طَالِبٌ",
-    "أَنَا طَالِبٌ"
-   ],
-   "correct": 2,
-   "izoh": "«أَنْتِ» ayolga — «طَالِبَةٌ» bo'lishi kerak."
-  },
-  {
-   "q": "«Uning (Ahmadning) kitobi» qaysi?",
-   "opts": [
-    "كِتَابُكَ",
-    "كِتَابُهُ",
-    "الْكِتَابُهُ",
-    "كِتَابُهَا"
+    "الْمَرْأَةُ طَوِيلَةُ",
+    "الْمَرْأَةُ طَوِيلَةٌ",
+    "اِمْرَأَةٌ طَوِيلٌ",
+    "الْمَرْأَةُ الطَّوِيلُ"
    ],
    "correct": 1,
-   "izoh": "Takror (A0-2): erkakniki — «ـهُ»."
+   "izoh": "Ega muannas — sifat ham muannas.",
+   "manba": "X2.1",
+   "qoida": [
+    "a1_1_q2",
+    "a1_1_q3"
+   ]
   },
   {
-   "q": "«هَلْ أَنْتَ طَالِبٌ؟ — نَعَمْ، ___ طَالِبٌ»",
+   "q": "«بَيْنَ ___ وَالْمَتْجَرِ مَحَطَّةٌ»",
    "opts": [
-    "هِيَ",
-    "هُوَ",
-    "أَنْتَ",
-    "أَنَا"
+    "السُّوقُ",
+    "السُّوقٍ",
+    "السُّوقَ",
+    "السُّوقِ"
    ],
    "correct": 3,
-   "izoh": "«Sen»ga javob — «men»: «أَنَا»."
+   "izoh": "Takror (A0-5): Zarfdan keyin kasra, «اَلْ»li soʻzda tanvin yoʻq.",
+   "qoida": [
+    "a0_5_q1"
+   ]
   },
   {
-   "q": "Qaysi savol to'g'ri tuzilgan?",
+   "q": "«شَقَّةٌ ___» — boʻsh joyga mos sifat qaysi?",
    "opts": [
-    "هُوَ أَيْنَ مِنْ؟",
-    "هُوَ مِنْ أَيْنَ؟",
-    "مِنْ أَيْنَ هُوَ؟",
-    "أَيْنَ مِنْ هُوَ؟"
+    "الْجَدِيدَةُ",
+    "جَدِيدَةٍ",
+    "جَدِيدَةٌ",
+    "جَدِيدٌ"
    ],
    "correct": 2,
-   "izoh": "So'roq so'zi gap boshida keladi: «مِنْ أَيْنَ هُوَ؟»."
+   "izoh": "«شَقَّةٌ» muannas, noaniq va dammali: «جَدِيدَةٌ».",
+   "manba": "M4.3",
+   "qoida": [
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "Sen tirishqoq talabasan (muannas)",
+   "q": "«الطِّفْلُ صَغِيرٌ» — bu nima?",
    "opts": [
-    "أَنْتَ طَالِبٌ مُجْتَهِدٌ",
-    "أَنْتَ طَالِبَةٌ مُجْتَهِدَةٌ",
-    "أَنْتِ طَالِبٌ مُجْتَهِدَةٌ",
-    "أَنْتِ طَالِبَةٌ مُجْتَهِدَةٌ"
-   ],
-   "correct": 3,
-   "izoh": "Ayolga «أَنْتِ», so'zlar ham muannas: «طَالِبَةٌ مُجْتَهِدَةٌ»."
-  },
-  {
-   "q": "«أَيْنَ تَسْكُنُ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "أَسْكُنُ فِي دِمَشْقَ",
-    "أَسْكُنُ مِنْ دِمَشْقَ",
-    "تَسْكُنُ فِي دِمَشْقَ",
-    "يَسْكُنُ فِي دِمَشْقَ"
+    "Gap: birinchi soʻz aniq, ikkinchisi noaniq",
+    "Gap: birinchi soʻz noaniq, ikkinchisi aniq",
+    "Birikma: ikkala soʻz noaniq",
+    "Birikma: ikkala soʻz aniq"
    ],
    "correct": 0,
-   "izoh": "«Qayerda?» — «فِي»; javob «men» shaklida — «أَسْكُنُ»."
+   "izoh": "«اَلْ» faqat birinchi soʻzda: «Bola kichik» — gap.",
+   "manba": "M6.1",
+   "qoida": [
+    "a1_1_q3"
+   ]
   },
   {
-   "q": "«عِنْدِي ثَلَاثَةُ ___»",
+   "q": "«كَرِيمٌ مِنْ مِصْرَ» — bu gapni bitta soʻz bilan qisqartirsak?",
    "opts": [
-    "كِتَابٍ",
-    "كُتُبٍ",
-    "كِتَابَانِ",
-    "كِتَابًا"
+    "كَرِيمٌ مِصْرِيَّةٌ",
+    "كَرِيمٌ مِصْرِيٌّ",
+    "كَرِيمُ مِصْرِيٌّ",
+    "كَرِيمٌ مِصْرُ"
    ],
    "correct": 1,
-   "izoh": "Takror (A0-3): 3–10 dan keyin ko'plik, kasrali: «ثَلَاثَةُ كُتُبٍ»."
+   "izoh": "Misrdan = misrlik: «مِصْرِيٌّ».",
+   "qoida": [
+    "a1_1_q4"
+   ]
   },
   {
-   "q": "«U (Ahmad) — faol o'yinchi» qaysi?",
+   "q": "«فِي الشَّارِعِ ___» (Koʻchada mashina bor.)",
    "opts": [
-    "هِيَ لَاعِبٌ نَشِيطٌ",
-    "هُوَ لَاعِبٌ نَشِيطٌ",
-    "هُوَ لَاعِبٌ نَشِيطَةٌ",
-    "هِيَ لَاعِبَةٌ نَشِيطَةٌ"
-   ],
-   "correct": 1,
-   "izoh": "Erkak haqida: «هُوَ», ism ham, sifat ham muzakkar."
-  },
-  {
-   "q": "«خَالِدٌ لَاعِبٌ. ___ يَسْكُنُ فِي عَمَّانَ»",
-   "opts": [
-    "أَنَا",
-    "هِيَ",
-    "أَنْتَ",
-    "هُوَ"
-   ],
-   "correct": 3,
-   "izoh": "Bitta erkak haqida — «هُوَ»; fe'l ham «يَسْكُنُ» shaklida."
-  },
-  {
-   "q": "«هَلْ هَذَا فُنْدُقٌ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "نَعَمْ، هَذَا فُنْدُقٌ",
-    "نَعَمْ، هَذِهِ فُنْدُقٌ",
-    "نَعَمْ، هَذَا مَعْهَدٌ",
-    "لَا، هَذَا فُنْدُقٌ"
+    "سَيَّارَةٌ",
+    "السَّيَّارَةِ",
+    "سَيَّارَةٍ",
+    "سَيَّارَةً"
    ],
    "correct": 0,
-   "izoh": "«هَلْ» ga «نَعَمْ» yoki «لَا» bilan javob beriladi; «فُنْدُقٌ» muzakkar — «هَذَا»."
+   "izoh": "Takror (A0-5): Oldinga chiqqan joydan keyingi «bor» narsa dammali.",
+   "qoida": [
+    "a0_5_q2"
+   ]
   },
   {
-   "q": "«كَمْ ___ عِنْدَكَ؟»",
+   "q": "«دُكَّانٌ / الْمَتْجَرِ / صَغِيرٌ / جَانِبَ» — toʻgʻri gap qaysi?",
    "opts": [
-    "قَلَمٍ",
-    "أَقْلَامٌ",
-    "قَلَمًا",
-    "قَلَمٌ"
+    "جَانِبَ دُكَّانٌ الْمَتْجَرِ صَغِيرٌ",
+    "دُكَّانٌ جَانِبَ صَغِيرٌ الْمَتْجَرِ",
+    "جَانِبَ الْمَتْجَرِ دُكَّانٌ صَغِيرٌ",
+    "صَغِيرٌ جَانِبَ الْمَتْجَرِ دُكَّانٌ"
    ],
    "correct": 2,
-   "izoh": "Takror (A0-3): «كَمْ» dan keyin birlik, mansub: «قَلَمًا»."
+   "izoh": "Joy oldinda, «bor» narsa keyin: «Savdo doʻkoni yonida kichik doʻkon bor».",
+   "manba": "M7.3",
+   "qoida": [
+    "a0_5_q2",
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "Sening isming Muhammad",
+   "q": "Qaysi soʻz NOANIQ holatda?",
    "opts": [
-    "اِسْمِي مُحَمَّدٌ",
-    "اِسْمُكَ مَحْمُودٌ",
-    "اِسْمُكَ مُحَمَّدٌ",
-    "اِسْمُكِ مُحَمَّدٌ"
+    "جِسْرُنَا",
+    "جَارِي",
+    "الْجِسْرُ",
+    "جِسْرٌ"
+   ],
+   "correct": 3,
+   "izoh": "Tanvinli «جِسْرٌ» — qandaydir koʻprik.",
+   "manba": "M3.2",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«فِي شَقَّةٍ ___»",
+   "opts": [
+    "جَدِيدَةٌ",
+    "جَدِيدٍ",
+    "جَدِيدَةٍ",
+    "الْجَدِيدَةِ"
    ],
    "correct": 2,
-   "izoh": "Erkakka murojaat — «اِسْمُكَ» (kَ). «اِسْمِي» = mening ismim."
+   "izoh": "Uchta moslik: muannas, noaniq, kasrali.",
+   "manba": "T.5",
+   "qoida": [
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "«___ أَنْتَ؟ — أَنَا مِنْ مِصْرَ»",
+   "q": "«جَارِي / مَشْهُورَةٍ / فِي / يَعْمَلُ / شَرِكَةٍ» — toʻgʻri gap qaysi?",
    "opts": [
-    "كَمْ",
-    "مَنْ",
-    "أَيْنَ",
-    "مِنْ أَيْنَ"
-   ],
-   "correct": 3,
-   "izoh": "Javob «...dan» — savol «مِنْ أَيْنَ» (qayerdan)."
-  },
-  {
-   "q": "«___ تَعْمَلِينَ يَا مَرْيَمُ؟ — أَعْمَلُ فِي الْمُسْتَشْفَى»",
-   "opts": [
-    "أَيْنَ",
-    "كَمْ",
-    "مَنْ",
-    "مِنْ أَيْنَ"
-   ],
-   "correct": 0,
-   "izoh": "Javob ish joyini bildiradi — «أَيْنَ»."
-  },
-  {
-   "q": "«Bu nima? — Bu sumka.»",
-   "opts": [
-    "مَنْ هَذَا؟ — هَذَا حَقِيبَةٌ",
-    "مَا هَذِهِ؟ — هَذِهِ حَقِيبَةٌ",
-    "مَا هَذَا؟ — هَذَا حَقِيبَةٌ",
-    "مَنْ هَذِهِ؟ — هَذِهِ حَقِيبَةٌ"
+    "يَعْمَلُ فِي جَارِي مَشْهُورَةٍ شَرِكَةٍ",
+    "يَعْمَلُ جَارِي فِي شَرِكَةٍ مَشْهُورَةٍ",
+    "فِي جَارِي يَعْمَلُ شَرِكَةٍ مَشْهُورَةٍ",
+    "يَعْمَلُ جَارِي فِي مَشْهُورَةٍ شَرِكَةٍ"
    ],
    "correct": 1,
-   "izoh": "Narsa — «مَا»; «حَقِيبَةٌ» muannas — «هَذِهِ»."
+   "izoh": "Sifat ismdan keyin: «شَرِكَةٍ مَشْهُورَةٍ».",
+   "manba": "M7.1",
+   "qoida": [
+    "a1_1_q2"
+   ]
   },
   {
-   "q": "«أَنَا ___ فِي الْجَامِعَةِ»",
+   "q": "«___ شَقَّةٌ» — yaqindagi kvartirani koʻrsatib.",
    "opts": [
-    "يَدْرُسُ",
-    "تَدْرُسِينَ",
-    "تَدْرُسُ",
-    "أَدْرُسُ"
-   ],
-   "correct": 3,
-   "izoh": "Takror (A0-4): «أَنَا» — «أَ…»: «أَدْرُسُ»."
-  },
-  {
-   "q": "«هَذَا بَيْتُهَا» gapining tarjimasi qaysi?",
-   "opts": [
-    "Bu sening uying",
-    "Bu uning (ayolning) uyi",
-    "Bu mening uyim",
-    "Bu uning (erkakning) uyi"
-   ],
-   "correct": 1,
-   "izoh": "«ـهَا» — uning (ayol). Erkak uchun «ـهُ»."
-  },
-  {
-   "q": "«___ بَيْتًا فِي الشَّارِعِ؟ — خَمْسَةٌ»",
-   "opts": [
-    "كَمْ",
-    "كَيْفَ",
-    "مَنْ",
-    "أَيْنَ"
-   ],
-   "correct": 0,
-   "izoh": "Javob son — savol «كَمْ»."
-  },
-  {
-   "q": "«هَذَا ___»",
-   "opts": [
-    "حَقِيبَةٌ",
-    "جَامِعَةٌ",
-    "فُنْدُقٌ",
-    "مَدِينَةٌ"
-   ],
-   "correct": 2,
-   "izoh": "«هَذَا» — muzakkarga: «فُنْدُقٌ». Qolganlari «ة» bilan — muannas."
-  },
-  {
-   "q": "«أَنْتِ ___ إِلَى الْمَدْرَسَةِ كُلَّ يَوْمٍ»",
-   "opts": [
-    "تَذْهَبِينَ",
-    "يَذْهَبُ",
-    "أَذْهَبُ",
-    "تَذْهَبُ"
-   ],
-   "correct": 0,
-   "izoh": "Takror (A0-4): «أَنْتِ» — «تَـ … ـِينَ»."
-  },
-  {
-   "q": "Zaynabga: «Sen muhandissan» qaysi?",
-   "opts": [
-    "أَنْتَ مُهَنْدِسٌ",
-    "هِيَ مُهَنْدِسَةٌ",
-    "أَنْتِ مُهَنْدِسٌ",
-    "أَنْتِ مُهَنْدِسَةٌ"
-   ],
-   "correct": 3,
-   "izoh": "Ayolga murojaat — «أَنْتِ», xabar ham muannas."
-  },
-  {
-   "q": "Qaysi jumlada XATO bor?",
-   "opts": [
-    "هَذَا مَعْهَدٌ",
-    "هَذِهِ جَامِعَةٌ",
-    "هَذَا مُدِيرَةٌ",
-    "هَذِهِ بِنْتٌ"
-   ],
-   "correct": 2,
-   "izoh": "«مُدِيرَةٌ» muannas — «هَذِهِ مُدِيرَةٌ» bo'lishi kerak."
-  },
-  {
-   "q": "«هَذِهِ ___»",
-   "opts": [
-    "مُعَلِّمٌ",
-    "بِنْتٌ",
-    "وَلَدٌ",
-    "رَجُلٌ"
-   ],
-   "correct": 1,
-   "izoh": "«بِنْتٌ» da «ة» yo'q, lekin ma'nosi ayol jinsi — muannas: «هَذِهِ بِنْتٌ»."
-  },
-  {
-   "q": "«___ هِيَ؟ — هِيَ فِي الْمَدْرَسَةِ»",
-   "opts": [
-    "مِنْ أَيْنَ",
-    "مَنْ",
-    "مَا",
-    "أَيْنَ"
-   ],
-   "correct": 3,
-   "izoh": "Javob «...da» — savol «أَيْنَ» (qayerda)."
-  },
-  {
-   "q": "«الطَّالِبُ فِي ___»",
-   "opts": [
-    "الصَّفُّ",
-    "الصَّفَّ",
-    "الصَّفِّ",
-    "صَفٌّ"
-   ],
-   "correct": 2,
-   "izoh": "Takror (A0-5): harfi jardan keyin kasra: «فِي الصَّفِّ»."
-  },
-  {
-   "q": "«___؟ — هَذَا مُعَلِّمٌ»",
-   "opts": [
-    "مَنْ هَذَا؟",
-    "كَيْفَ هَذَا؟",
-    "مَا هَذَا؟",
-    "مَنْ هَذِهِ؟"
-   ],
-   "correct": 0,
-   "izoh": "Odam haqida «مَنْ», muallim muzakkar — «هَذَا»: مَنْ هَذَا؟"
-  },
-  {
-   "q": "«هَذَا رَجُلٌ وَهَذِهِ ___»",
-   "opts": [
-    "طَالِبٌ",
-    "اِمْرَأَةٌ",
-    "لَاعِبٌ",
-    "مُدِيرٌ"
-   ],
-   "correct": 1,
-   "izoh": "«هَذِهِ» — muannasga: «اِمْرَأَةٌ»."
-  },
-  {
-   "q": "«Bu — katta uy» qaysi?",
-   "opts": [
-    "هَذَا بَيْتٌ كَبِيرَةٌ",
-    "هَذَا بَيْتٌ كَبِيرٌ",
-    "هَذِهِ بَيْتٌ كَبِيرَةٌ",
-    "هَذِهِ بَيْتٌ كَبِيرٌ"
-   ],
-   "correct": 1,
-   "izoh": "«بَيْتٌ» muzakkar: «هَذَا … كَبِيرٌ»."
-  },
-  {
-   "q": "«___ حَالُكَ؟ — بِخَيْرٍ»",
-   "opts": [
-    "كَيْفَ",
-    "كَمْ",
-    "مَنْ",
-    "أَيْنَ"
-   ],
-   "correct": 0,
-   "izoh": "Holat haqida — «كَيْفَ»."
-  },
-  {
-   "q": "«Xonada stul bor» qaysi?",
-   "opts": [
-    "فِي الْغُرْفَةِ كُرْسِيٍّ",
-    "فِي الْغُرْفَةُ كُرْسِيٌّ",
-    "فِي غُرْفَةٌ كُرْسِيٌّ",
-    "فِي الْغُرْفَةِ كُرْسِيٌّ"
-   ],
-   "correct": 3,
-   "izoh": "Takror (A0-5): harfi jar oldinga chiqadi, keyingi so'z kasrali; «bor» narsa — zammali."
-  },
-  {
-   "q": "«هَلْ هِيَ مُمَرِّضَةٌ؟ — لَا، ___ مُهَنْدِسَةٌ»",
-   "opts": [
-    "أَنَا",
-    "هُوَ",
-    "هِيَ",
-    "أَنْتِ"
-   ],
-   "correct": 2,
-   "izoh": "Savol uchinchi shaxs (ayol) haqida — javobda ham «هِيَ»."
-  },
-  {
-   "q": "«كَمْ عُمْرُكِ؟» savoliga to'g'ri javob qaysi?",
-   "opts": [
-    "عُمْرُكِ ثَلَاثُونَ",
-    "اِسْمِي ثَلَاثُونَ",
-    "عُمْرُهَا ثَلَاثُونَ",
-    "عُمْرِي ثَلَاثُونَ"
-   ],
-   "correct": 3,
-   "izoh": "«Sening yoshing?» — javob «mening yoshim»: «عُمْرِي»."
-  },
-  {
-   "q": "«مَا اسْمُكِ؟» savoli kimga beriladi?",
-   "opts": [
-    "Bitta erkakka",
-    "O'zi haqida",
-    "Bitta ayolga",
-    "Yo'q ayol haqida"
-   ],
-   "correct": 2,
-   "izoh": "«ـكِ» — sening (ayolga murojaat)."
-  },
-  {
-   "q": "«هُمْ ___ فِي الْمَدِينَةِ»",
-   "opts": [
-    "يَسْكُنُ",
-    "يَسْكُنُونَ",
-    "يَسْكُنَانِ",
-    "تَسْكُنُونَ"
-   ],
-   "correct": 1,
-   "izoh": "Takror (A0-6): «هُمْ» — «يَـ … ـُونَ»."
-  },
-  {
-   "q": "«___ أَنْتَ طَبِيبٌ؟ — لَا، أَنَا مُهَنْدِسٌ»",
-   "opts": [
-    "هَلْ",
-    "مَنْ",
-    "مَا",
-    "أَيْنَ"
-   ],
-   "correct": 0,
-   "izoh": "Javob «ha/yo'q» — savol «هَلْ» bilan."
-  },
-  {
-   "q": "«مَاذَا تَعْمَلُ؟» savoliga to'g'ri javob",
-   "opts": [
-    "أَعْمَلُ فِي الْمُعَلِّمِ",
-    "أَعْمَلُ فِي الْمَدْرَسَةِ",
-    "أَعْمَلُ مُعَلِّمًا",
-    "تَعْمَلُ مُعَلِّمًا"
-   ],
-   "correct": 2,
-   "izoh": "Kasb so'raladi: أَعْمَلُ مُعَلِّمًا (men muallim bo'lib ishlayman)."
-  },
-  {
-   "q": "«___ عُمْرُكَ؟»",
-   "opts": [
-    "أَيْنَ",
-    "كَمْ",
-    "مَنْ",
-    "كَيْفَ"
-   ],
-   "correct": 1,
-   "izoh": "Yosh so'raladi — «كَمْ عُمْرُكَ؟»."
-  },
-  {
-   "q": "Xato jumlani toping",
-   "opts": [
-    "أَنَا زَيْنَبُ وَأَنَا طَبَّاخَةٌ",
-    "هُوَ مُحَمَّدٌ وَهَذَا قَلَمٌ",
-    "هِيَ فَاطِمَةُ وَهِيَ طَبِيبَةٌ",
-    "هَذَا كَرِيمٌ وَهِيَ مُعَلِّمٌ"
-   ],
-   "correct": 3,
-   "izoh": "Karim erkak — «وَهُوَ مُعَلِّمٌ» bo'lishi kerak, «وَهِيَ» xato."
-  },
-  {
-   "q": "«Ikkita qalam» qaysi?",
-   "opts": [
-    "قَلَمَانِ",
-    "قَلَمٌ",
-    "أَقْلَامٌ",
-    "اِثْنَانِ قَلَمٌ"
-   ],
-   "correct": 0,
-   "izoh": "Takror (A0-3): ikkilik — «ـَانِ»; oldiga son qo'yilmaydi."
-  },
-  {
-   "q": "«Bu — yangi maktab» qaysi?",
-   "opts": [
-    "هَذِهِ مَدْرَسَةٌ جَدِيدَةٌ",
-    "هَذَا مَدْرَسَةٌ جَدِيدَةٌ",
-    "هَذَا مَدْرَسَةٌ جَدِيدٌ",
-    "هَذِهِ مَدْرَسَةٌ جَدِيدٌ"
-   ],
-   "correct": 0,
-   "izoh": "«مَدْرَسَةٌ» muannas: ishora ham («هَذِهِ»), sifat ham («جَدِيدَةٌ») muannas."
-  },
-  {
-   "q": "«هَذَا ___ وَهَذِهِ ___»",
-   "opts": [
-    "طَبِيبَةٌ … طَبِيبٌ",
-    "طَبِيبَةٌ … طَبِيبَةٌ",
-    "طَبِيبٌ … طَبِيبٌ",
-    "طَبِيبٌ … طَبِيبَةٌ"
-   ],
-   "correct": 3,
-   "izoh": "«هَذَا» — muzakkarga, «هَذِهِ» — muannasga."
-  },
-  {
-   "q": "«يَا فَاطِمَةُ، ___ طَالِبَةٌ نَشِيطَةٌ» (sen)",
-   "opts": [
-    "أَنْتَ",
-    "هِيَ",
     "أَنْتِ",
-    "هُوَ"
+    "هُوَ",
+    "هَذَا",
+    "هَذِهِ"
    ],
-   "correct": 2,
-   "izoh": "Bitta ayolga murojaat — «أَنْتِ»."
+   "correct": 3,
+   "izoh": "Takror (A0-1): «شَقَّةٌ» — muannas: «هَذِهِ».",
+   "qoida": [
+    "a0_1_q4"
+   ]
   },
   {
-   "q": "«هَذِهِ مُعَلِّمَتِي. ___ نَشِيطَةٌ»",
+   "q": "«أَسْكُنُ فِي حَيٍّ ___»",
    "opts": [
-    "هُوَ",
-    "هِيَ",
-    "أَنْتَ",
-    "هَذَا"
+    "هَادِئٍ",
+    "الْهَادِئِ",
+    "هَادِئٌ",
+    "هَادِئَةٍ"
+   ],
+   "correct": 0,
+   "izoh": "Ism noaniq va kasrali: sifat ham «هَادِئٍ».",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«الْقَاهِرَةُ» soʻzidan nisba (erkak kishi) qanday yasaladi?",
+   "opts": [
+    "قَاهِرِيٌّ",
+    "الْقَاهِرَةِيٌّ",
+    "قَاهِرَةٌ",
+    "قَاهِرَتِيٌّ"
+   ],
+   "correct": 0,
+   "izoh": "«اَلْ» va «ـَةُ» tushadi, keyin «ـِيٌّ» qoʻshiladi.",
+   "manba": "M8.3",
+   "qoida": [
+    "a1_1_q4"
+   ]
+  },
+  {
+   "q": "«مَدِينَةٌ» soʻzining aniq shakli qaysi?",
+   "opts": [
+    "مَدِينَةُ الْ",
+    "الْمَدِينَةُ",
+    "الْمَدِينَةٍ",
+    "الْمَدِينَةٌ"
    ],
    "correct": 1,
-   "izoh": "Ustoz ayol haqida gap davom etyapti — «هِيَ»."
+   "izoh": "«اَلْ» va tanvin birga kelmaydi: «الْمَدِينَةُ».",
+   "manba": "M3.1",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«عُنْوَانٌ جَدِيدٌ» — bu nima?",
+   "opts": [
+    "Gap: birinchi soʻz noaniq, ikkinchisi aniq",
+    "Gap: birinchi soʻz aniq, ikkinchisi noaniq",
+    "Birikma: ikkala soʻz noaniq",
+    "Birikma: ikkala soʻz aniq"
+   ],
+   "correct": 2,
+   "izoh": "Ikkala soʻz ham tanvinli: «yangi manzil» — birikma.",
+   "manba": "M6.5",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«كَرِيمٌ وَأَنْوَرُ ___ فِي الْحَافِلَةِ»",
+   "opts": [
+    "تَجْلِسَانِ",
+    "يَجْلِسُونَ",
+    "يَجْلِسُ",
+    "يَجْلِسَانِ"
+   ],
+   "correct": 3,
+   "izoh": "Takror (A0-6): Ikki kishi (yigitlar): «ـَانِ».",
+   "qoida": [
+    "a0_6_q2"
+   ]
+  },
+  {
+   "q": "«أَمَامَ الْبَيْتِ رَجُلٌ. ___ جَارِي.» — endi oʻsha odam haqida gapiryapmiz.",
+   "opts": [
+    "الرَّجُلُ",
+    "رَجُلُ",
+    "رَجُلٌ",
+    "الرَّجُلٌ"
+   ],
+   "correct": 0,
+   "izoh": "Birinchi safar notanish — «رَجُلٌ», ikkinchi safar maʼlum odam — «الرَّجُلُ».",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«الْفُنْدُقُ الْجَدِيدُ» birikmasidan gap yasang.",
+   "opts": [
+    "الْفُنْدُقُ الْجَدِيدٌ",
+    "فُنْدُقُ الْجَدِيدُ",
+    "فُنْدُقٌ جَدِيدٌ",
+    "الْفُنْدُقُ جَدِيدٌ"
+   ],
+   "correct": 3,
+   "izoh": "Sifatdan «اَلْ» olinadi, tanvin qoʻyiladi: «Mehmonxona yangi».",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "Qaysi birikma TOʻGʻRI?",
+   "opts": [
+    "الْمَحَطَّةُ كَبِيرَةُ",
+    "الْمَحَطَّةُ الْكَبِيرَةُ",
+    "الْمَحَطَّةُ الْكَبِيرُ",
+    "مَحَطَّةٌ الْكَبِيرَةُ"
+   ],
+   "correct": 1,
+   "izoh": "Jinsi ham, «اَلْ»i ham mos: «الْمَحَطَّةُ الْكَبِيرَةُ».",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«Kvartirada uchta xona bor»",
+   "opts": [
+    "فِي الشَّقَّةِ ثَلَاثَةُ غُرْفَةٍ",
+    "فِي الشَّقَّةِ ثَلَاثَةُ غُرَفٍ",
+    "فِي الشَّقَّةِ ثَلَاثُ غُرَفٍ",
+    "فِي الشَّقَّةِ ثَلَاثُ غُرْفَةٍ"
+   ],
+   "correct": 2,
+   "izoh": "Takror (A0-3): «غُرْفَةٌ» muannas — son «ة»siz: «ثَلَاثُ»; keyin koʻplik: «غُرَفٍ».",
+   "qoida": [
+    "a0_3_q7"
+   ]
+  },
+  {
+   "q": "«مَدِينَةٌ (تَارِيخِيٌّ)» — toʻgʻri birikma qaysi?",
+   "opts": [
+    "مَدِينَةٌ تَارِيخِيَّةٌ",
+    "مَدِينَةٌ تَارِيخِيٌّ",
+    "الْمَدِينَةُ تَارِيخِيَّةُ",
+    "مَدِينَةٌ التَّارِيخِيَّةُ"
+   ],
+   "correct": 0,
+   "izoh": "Ism muannas va noaniq, sifat ham shunday: «تَارِيخِيَّةٌ».",
+   "manba": "M4.1",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«مُسْتَشْفًى» soʻzining aniq shakli qaysi?",
+   "opts": [
+    "الْمُسْتَشْفًى",
+    "الْمُسْتَشْفَيٌ",
+    "اَلْ مُسْتَشْفًا",
+    "الْمُسْتَشْفَى"
+   ],
+   "correct": 3,
+   "izoh": "«اَلْ» qoʻshilsa tanvin tushadi: «الْمُسْتَشْفَى».",
+   "manba": "M3.3",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«قَرْيَتِي بَعِيدَةٌ ___ الْمَدِينَةِ»",
+   "opts": [
+    "فِي",
+    "إِلَى",
+    "عَنِ",
+    "عَلَى"
+   ],
+   "correct": 2,
+   "izoh": "«بَعِيدٌ» «عَنْ» bilan keladi; «اَلْ» oldida «عَنِ» oʻqiladi.",
+   "qoida": [
+    "a0_5_q1"
+   ]
+  },
+  {
+   "q": "«أَنَا فِي ___» (ikkalamiz biladigan mehmonxona)",
+   "opts": [
+    "الْفُنْدُقٍ",
+    "الْفُنْدُقِ",
+    "الْفُنْدُقُ",
+    "فُنْدُقٍ"
+   ],
+   "correct": 1,
+   "izoh": "Maʼlum mehmonxona — «اَلْ» bilan; «فِي» dan keyin kasra.",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«عِنْدَ جَارِي ___» (ikkita mashina)",
+   "opts": [
+    "سَيَّارَتَانِ",
+    "سَيَّارَانِ",
+    "سَيَّارَةَانِ",
+    "اثْنَانِ سَيَّارَةٌ"
+   ],
+   "correct": 0,
+   "izoh": "Takror (A0-3): Ikkilikda «ة» → «ت»: «سَيَّارَتَانِ».",
+   "qoida": [
+    "a0_3_q3"
+   ]
+  },
+  {
+   "q": "«هَلِ الْمَدِينَةُ هَادِئَةٌ؟» — «Yoʻq, gavjum» javobi qaysi?",
+   "opts": [
+    "لَا، الْمَدِينَةُ مُزْدَحِمٌ",
+    "لَا، الْمَدِينَةُ مُزْدَحِمَةٌ",
+    "لَا، الْمَدِينَةُ الْمُزْدَحِمَةُ",
+    "لَا، مَدِينَةٌ مُزْدَحِمَةُ"
+   ],
+   "correct": 1,
+   "izoh": "Javob — toʻliq gap: ism aniq, sifat noaniq va muannas.",
+   "manba": "M11.1",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«أُحِبُّ ___» — «Eski koʻprikni yaxshi koʻraman.»",
+   "opts": [
+    "الْقَدِيمَ الْجِسْرَ",
+    "الْجِسْرُ الْقَدِيمُ",
+    "الْجِسْرَ قَدِيمٌ",
+    "الْجِسْرَ الْقَدِيمَ"
+   ],
+   "correct": 3,
+   "izoh": "Sifat ismdan keyin keladi va u bilan bir xil harakatda boʻladi.",
+   "manba": "M10.6",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "Qaysi gapda XATO bor?",
+   "opts": [
+    "الْبَيْتُ قَرِيبٌ مِنَ السُّوقِ",
+    "الْقَرْيَةُ بَعِيدَةٌ عَنِ الْمَدِينَةِ",
+    "الْحَيُّ قَرِيبٌ عَنِ الْجَامِعَةِ",
+    "الْجِسْرُ بَعِيدٌ عَنِ الْبَيْتِ"
+   ],
+   "correct": 2,
+   "izoh": "«قَرِيبٌ مِنَ …» boʻlishi kerak.",
+   "manba": "X2.4",
+   "qoida": [
+    "a0_5_q1"
+   ]
+  },
+  {
+   "q": "Zaynabdan: «Qayerda yashaysan?»",
+   "opts": [
+    "أَيْنَ تَسْكُنِينَ؟",
+    "أَيْنَ تَسْكُنُ؟",
+    "تَسْكُنِينَ أَيْنَ؟",
+    "مَا تَسْكُنِينَ؟"
+   ],
+   "correct": 0,
+   "izoh": "Takror (A0-4): Soʻroq soʻzi boshida; ayol kishiga «ـِينَ».",
+   "qoida": [
+    "a0_4_q3",
+    "a0_1_q5"
+   ]
+  },
+  {
+   "q": "«زَوْجَتُهُ مِصْرِيٌّ» — xatosi tuzatilgani qaysi?",
+   "opts": [
+    "زَوْجَتُهَا مِصْرِيٌّ",
+    "زَوْجَتُهُ مِصْرُ",
+    "زَوْجَتُهُ مِصْرِيَّةٌ",
+    "زَوْجَتُهُ الْمِصْرِيُّ"
+   ],
+   "correct": 2,
+   "izoh": "«زَوْجَةٌ» — muannas: «مِصْرِيَّةٌ».",
+   "manba": "X2.2",
+   "qoida": [
+    "a1_1_q4"
+   ]
+  },
+  {
+   "q": "«(aniq) katta shahar» — qaysi biri?",
+   "opts": [
+    "مَدِينَةُ الْكَبِيرَةِ",
+    "الْمَدِينَةُ الْكَبِيرَةُ",
+    "الْمَدِينَةُ كَبِيرَةٌ",
+    "مَدِينَةٌ كَبِيرَةٌ"
+   ],
+   "correct": 1,
+   "izoh": "Ikkala soʻzda ham «اَلْ» bor — aniq birikma.",
+   "manba": "T.3",
+   "qoida": [
+    "a1_1_q2",
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«الْحَيُّ (هَادِئٌ)» — toʻgʻri BIRIKMA qaysi?",
+   "opts": [
+    "الْحَيُّ الْهَادِئَةُ",
+    "حَيُّ الْهَادِئُ",
+    "الْحَيُّ هَادِئٌ",
+    "الْحَيُّ الْهَادِئُ"
+   ],
+   "correct": 3,
+   "izoh": "Birikmada ikkala soʻz ham «اَلْ»li. «الْحَيُّ هَادِئٌ» — bu gap.",
+   "manba": "M4.2",
+   "qoida": [
+    "a1_1_q2",
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«الْمَرْأَةُ ___» — BIRIKMA boʻlsin.",
+   "opts": [
+    "طَوِيلُ",
+    "طَوِيلَةٌ",
+    "الطَّوِيلُ",
+    "الطَّوِيلَةُ"
+   ],
+   "correct": 3,
+   "izoh": "Aniq ismga aniq va muannas sifat: «الْمَرْأَةُ الطَّوِيلَةُ».",
+   "manba": "M4.5",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«زَوْجَتُهُ» soʻzidagi «ـهُ» nimani bildiradi?",
+   "opts": [
+    "sening (erkakning)",
+    "uning (erkakning)",
+    "uning (ayolning)",
+    "ularning"
+   ],
+   "correct": 1,
+   "izoh": "Takror (A0-2): «ـهُ» — egasi erkak: uning xotini.",
+   "qoida": [
+    "a0_2_q2"
+   ]
+  },
+  {
+   "q": "Qaysi biri GAP?",
+   "opts": [
+    "شَارِعٌ قَصِيرٌ",
+    "شَرِكَةٌ مَشْهُورَةٌ",
+    "الشَّارِعُ قَصِيرٌ",
+    "الشَّارِعُ الْقَصِيرُ"
+   ],
+   "correct": 2,
+   "izoh": "«Koʻcha kalta» — birinchisi aniq, ikkinchisi noaniq.",
+   "manba": "M6.4,M6.2",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«يَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٌ» — nimasi xato?",
+   "opts": [
+    "Sifat kasrali boʻlishi kerak",
+    "Ism dammali boʻlishi kerak",
+    "Sifat muzakkar boʻlishi kerak",
+    "Sifat ismdan oldin turishi kerak"
+   ],
+   "correct": 0,
+   "izoh": "«فِي شَرِكَةٍ كَبِيرَةٍ»: sifat ism bilan bir xil harakatda.",
+   "manba": "X2.3",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "Qaysi qatorda juftlik toʻgʻri tuzilgan?",
+   "opts": [
+    "شَرِكَةٌ ← الشَّرِكَةُ",
+    "حَيٌّ ← الْحَيٌّ",
+    "عُنْوَانٌ ← الْعُنْوَانٌ",
+    "جِسْرُ ← الْجِسْرُ"
+   ],
+   "correct": 0,
+   "izoh": "Noaniqda tanvin bor, aniqda «اَلْ» bor, tanvin yoʻq.",
+   "manba": "M3.5",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "Qaysi soʻz XATO yozilgan?",
+   "opts": [
+    "شَارِعُنَا",
+    "الْفُنْدُقٌ",
+    "الْمَدِينَةُ",
+    "جِسْرٌ"
+   ],
+   "correct": 1,
+   "izoh": "«اَلْ» va tanvin birga kelmaydi: «الْفُنْدُقُ» yoki «فُنْدُقٌ».",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«الْجِيرَانُ ___ فِي الْحَدِيقَةِ» (erkaklar, koʻpchilik)",
+   "opts": [
+    "يَجْلِسَانِ",
+    "يَجْلِسْنَ",
+    "يَجْلِسُونَ",
+    "يَجْلِسُ"
+   ],
+   "correct": 2,
+   "izoh": "Takror (A0-6): Ega oldinda va koʻplikda (erkaklar): «ـُونَ».",
+   "qoida": [
+    "a0_6_q1"
+   ]
+  },
+  {
+   "q": "Ayol haqida: qaysi biri «Ayolning boʻyi uzun» degan toʻliq GAP?",
+   "opts": [
+    "الْمَرْأَةُ طَوِيلٌ",
+    "الْمَرْأَةُ الطَّوِيلَةُ",
+    "اِمْرَأَةٌ طَوِيلَةٌ",
+    "الْمَرْأَةُ طَوِيلَةٌ"
+   ],
+   "correct": 3,
+   "izoh": "Gap: ism aniq, sifat noaniq va muannas.",
+   "manba": "T.4",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«صَدِيقَتِي زَيْنَبُ مِنْ طَشْقَنْدَ» — demak, u kim?",
+   "opts": [
+    "مِصْرِيَّةٌ",
+    "طَشْقَنْدِيٌّ",
+    "أُوزْبَكِيٌّ",
+    "طَشْقَنْدِيَّةٌ"
+   ],
+   "correct": 3,
+   "izoh": "«صَدِيقَتِي» — dugonam, demak «ـِيَّةٌ».",
+   "qoida": [
+    "a1_1_q4"
+   ]
+  },
+  {
+   "q": "«بَغْدَادُ» — oʻsha yerlik erkak kishi qanday aytiladi?",
+   "opts": [
+    "بَغْدَادِي",
+    "بَغْدَادِيٌّ",
+    "بَغْدَادِيَّةٌ",
+    "بَغْدَادُنَا"
+   ],
+   "correct": 1,
+   "izoh": "Joy nomi + shaddali «ـِيٌّ». Shaddasiz «ـِي» — «mening» degani.",
+   "manba": "M8.2",
+   "qoida": [
+    "a1_1_q4"
+   ]
+  },
+  {
+   "q": "«جَانِبَ بَيْتِنَا مَسْجِدٌ» — «masjid qayerda?» degan savol qaysi?",
+   "opts": [
+    "أَيْنَ الْمَسْجِدُ؟",
+    "مَنِ الْمَسْجِدُ؟",
+    "هَلِ الْمَسْجِدُ؟",
+    "مَا الْمَسْجِدُ؟"
+   ],
+   "correct": 0,
+   "izoh": "Takror (A0-1): Joy «أَيْنَ» bilan soʻraladi.",
+   "qoida": [
+    "a0_1_q5"
+   ]
+  },
+  {
+   "q": "Fotima haqida: «U misrlik»",
+   "opts": [
+    "هِيَ مِصْرِيٌّ",
+    "هِيَ مِصْرُ",
+    "هِيَ مِصْرِيَّةٌ",
+    "هُوَ مِصْرِيَّةٌ"
+   ],
+   "correct": 2,
+   "izoh": "Ayol kishi: olmosh ham, nisba ham muannasda.",
+   "manba": "T.6",
+   "qoida": [
+    "a1_1_q4"
+   ]
+  },
+  {
+   "q": "«الْحَيُّ» soʻzining noaniq shakli qaysi?",
+   "opts": [
+    "حَيُّنَا",
+    "الْحَيٌّ",
+    "حَيُّ",
+    "حَيٌّ"
+   ],
+   "correct": 3,
+   "izoh": "«اَلْ» tushsa tanvin qaytadi: «حَيٌّ». «حَيُّنَا» — egalik qoʻshimchali, u ham aniq.",
+   "manba": "M3.4",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "«Koʻchamiz kalta» — qaysi biri?",
+   "opts": [
+    "الشَّارِعُنَا قَصِيرٌ",
+    "شَارِعُنَا الْقَصِيرُ",
+    "شَارِعُنَا قَصِيرٌ",
+    "شَارِعٌ قَصِيرٌ"
+   ],
+   "correct": 2,
+   "izoh": "«شَارِعُنَا» allaqachon aniq, sifat tanvinli qoladi. «اَلْ» bilan «ـنَا» birga kelmaydi.",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "«أُحِبُّ ___»",
+   "opts": [
+    "الْحَيَّ الْهَادِئُ",
+    "الْحَيَّ الْهَادِئَ",
+    "الْحَيِّ الْهَادِئِ",
+    "الْحَيُّ الْهَادِئُ"
+   ],
+   "correct": 1,
+   "izoh": "«أُحِبُّ» dan keyin ism fathali, sifat ham fathali.",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«Uning (yigitning) mashinasi uy oldida»",
+   "opts": [
+    "سَيَّارَتُهُ أَمَامَ الْبَيْتِ",
+    "سَيَّارَتُهَا أَمَامَ الْبَيْتِ",
+    "سَيَّارَتُهُ أَمَامَ الْبَيْتُ",
+    "سَيَّارَةُهُ أَمَامَ الْبَيْتِ"
+   ],
+   "correct": 0,
+   "izoh": "Takror (A0-2): «ة» ochiladi: «سَيَّارَتُهُ»; «أَمَامَ» dan keyin kasra.",
+   "qoida": [
+    "a0_2_q2",
+    "a0_5_q1"
+   ]
+  },
+  {
+   "q": "Qaysi biri gap EMAS?",
+   "opts": [
+    "الْحَيُّ هَادِئٌ",
+    "الْجِسْرُ طَوِيلٌ",
+    "الدَّرْسُ الْجَدِيدُ",
+    "الدَّرْسُ جَدِيدٌ"
+   ],
+   "correct": 2,
+   "izoh": "Ikkala soʻzda ham «اَلْ» bor — «yangi dars», birikma.",
+   "manba": "M6.6",
+   "qoida": [
+    "a1_1_q3"
+   ]
+  },
+  {
+   "q": "Qaysi soʻz ANIQ holatda?",
+   "opts": [
+    "جِسْرٌ",
+    "عُنْوَانُنَا",
+    "طِفْلٌ",
+    "عُنْوَانٌ"
+   ],
+   "correct": 1,
+   "izoh": "Egalik qoʻshimchasi ham ismni aniq qiladi: «عُنْوَانُنَا» — bizning manzilimiz.",
+   "manba": "M3.6",
+   "qoida": [
+    "a1_1_q1"
+   ]
+  },
+  {
+   "q": "Qaysi birikmada XATO bor?",
+   "opts": [
+    "شَرِكَةٌ مَشْهُورَةٌ",
+    "جِسْرٌ طَوِيلٌ",
+    "مَتْجَرٌ كَبِيرٌ",
+    "سَيَّارَةٌ جَدِيدٌ"
+   ],
+   "correct": 3,
+   "izoh": "«سَيَّارَةٌ» muannas: «سَيَّارَةٌ جَدِيدَةٌ».",
+   "qoida": [
+    "a1_1_q2"
+   ]
+  },
+  {
+   "q": "«Bizning koʻchada yangi savdo doʻkoni bor»",
+   "opts": [
+    "فِي شَارِعِنَا مَتْجَرٌ جَدِيدٌ",
+    "فِي شَارِعِنَا الْمَتْجَرُ الْجَدِيدُ",
+    "فِي شَارِعُنَا مَتْجَرٌ جَدِيدٌ",
+    "شَارِعُنَا فِي مَتْجَرٌ جَدِيدٌ"
+   ],
+   "correct": 0,
+   "izoh": "«bor» maʼnosida narsa noaniq keladi: «مَتْجَرٌ جَدِيدٌ».",
+   "qoida": [
+    "a0_5_q2",
+    "a1_1_q1"
+   ]
   }
  ]
 }

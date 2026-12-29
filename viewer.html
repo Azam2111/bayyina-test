@@ -443,6 +443,8 @@ body.has-dock{padding-bottom:96px}
     // Savollarni har yuklanishda (ya'ni har urinishda) tasodifiy tartibda aralashtiramiz.
     // Variantlar ensureOrder() ichida alohida aralashadi → savol ham, javob ham har safar har xil tartibda.
     if(!(SINGLE && READING_TEXT)) for(let i=QUESTIONS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=QUESTIONS[i];QUESTIONS[i]=QUESTIONS[j];QUESTIONS[j]=t;}
+    // Eshitish ikki qismli bo'lsa («1-qism. …», «2-qism. …»): avval 1-qism, keyin 2-qism; qism ichida tartib tasodifiy.
+    if(SINGLE){ var _qs=function(q){ var m=/^(\d+)-qism\b/.exec((q&&q.q)||''); return m?+m[1]:0; }; QUESTIONS=QUESTIONS.map(function(q,i){return [_qs(q),i,q];}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1];}).map(function(x){return x[2];}); }
     // 16.11.2026 (Azam): qiroatda savollar MATN CHEGARASIDA aralashadi — avval 1-matn savollari, keyin 2-matn.
     // Matn tartibi fayldagi asl tartib (_i) bo'yicha; guruh ichida yuqoridagi tasodifiy tartib saqlanadi.
     if(IS_QIROAT && !READING_TEXT){

@@ -1,601 +1,760 @@
 {
  "title": "Mufradot — A1 7-dars",
  "otish": 80,
- "vaqt": 24,
+ "vaqt": 34,
  "questions": [
   {
-   "q": "«مَطَارٌ» soʻzining oʻzbekcha ma'nosini toping",
+   "q": "«الْحَافِلَةُ مُتَأَخِّرَةٌ. أَنَا ___ الْحَافِلَةَ فِي الْمَحَطَّةِ»",
    "opts": [
-    "Aeroport",
-    "Mehmonxona",
-    "Bozor",
-    "Bekat"
+    "أَنْتَظِرُ",
+    "أَبِيعُ",
+    "أُنَظِّفُ",
+    "أُغْلِقُ"
    ],
    "correct": 0,
-   "izoh": "مَطَارٌ — aeroport degani."
+   "izoh": "Avtobus kechiksa, kutiladi: «أَنْتَظِرُ».",
+   "tur": "gapda",
+   "manba": "T.2"
+  },
+  {
+   "q": "طَشْقَنْدُ: غَائِمٌ\nسَمَرْقَنْدُ: دَافِئٌ\nبُخَارَى: حَارٌّ جِدًّا\nخِيوَةُ: بَارِدٌ وَمُمْطِرٌ\nQayerda yomgʻir yogʻadi?",
+   "opts": [
+    "خِيوَةُ",
+    "سَمَرْقَنْدُ",
+    "بُخَارَى",
+    "طَشْقَنْدُ"
+   ],
+   "correct": 0,
+   "izoh": "«بَارِدٌ وَمُمْطِرٌ» — Xiva.",
+   "tur": "gapda",
+   "manba": "X2,X3.1"
   },
   {
    "q": "«Samolyot» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "سَيَّارَةٌ",
+    "حَافِلَةٌ",
     "طَائِرَةٌ",
     "سَفِينَةٌ",
-    "قِطَارٌ"
+    "مَطَارٌ"
    ],
    "correct": 1,
-   "izoh": "طَائِرَةٌ — samolyot degani."
+   "izoh": "طَائِرَةٌ — samolyot degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«إِقْلَاعٌ» soʻzining oʻzbekcha ma'nosini toping",
+   "q": "«مُمْطِرٌ» soʻzining oʻzbekcha maʼnosini toping",
    "opts": [
-    "Uchish, parvozga ko'tarilish",
-    "Chipta",
-    "Jarayonlar, rasmiyatchilik",
-    "Qo'nish"
-   ],
-   "correct": 0,
-   "izoh": "إِقْلَاعٌ — uchish, parvozga ko'tarilish degani."
-  },
-  {
-   "q": "«Qo'nish» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "اِتِّجَاهٌ",
-    "هُبُوطٌ",
-    "عَوْدَةٌ",
-    "إِقْلَاعٌ"
-   ],
-   "correct": 1,
-   "izoh": "هُبُوطٌ — qo'nish degani."
-  },
-  {
-   "q": "«رِحْلَةٌ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Dam olish kuni, ta'til",
-    "Uchrashuv, suhbat",
-    "Belgilangan vaqt, uchrashuv",
-    "Reys, safar, sayohat"
-   ],
-   "correct": 3,
-   "izoh": "رِحْلَةٌ — reys, safar, sayohat degani."
-  },
-  {
-   "q": "«Chipta» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "تَذْكِرَةٌ",
-    "اَلْقِيَادَةُ",
-    "اِتِّجَاهٌ",
-    "إِجْرَاءَاتٌ"
-   ],
-   "correct": 0,
-   "izoh": "تَذْكِرَةٌ — chipta degani."
-  },
-  {
-   "q": "«جَوَازُ السَّفَرِ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Viza",
-    "Chipta",
-    "Pasport",
-    "Guvohnoma"
+    "Quyoshli",
+    "Qorli",
+    "Yomgʻirli",
+    "Bulutli"
    ],
    "correct": 2,
-   "izoh": "جَوَازُ السَّفَرِ — pasport degani."
+   "izoh": "مُمْطِرٌ — yomgʻirli degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«Yo'lovchi» soʻzining arabcha tarjimasini toping",
+   "q": "«بَارِدٌ» soʻzining oʻzbekcha maʼnosini toping",
    "opts": [
-    "رَاكِبٌ",
-    "صَدِيقٌ",
-    "مَرِيضٌ",
-    "لَاعِبٌ"
+    "Bulutli",
+    "Issiq",
+    "Iliq",
+    "Sovuq"
+   ],
+   "correct": 3,
+   "izoh": "بَارِدٌ — sovuq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«حَقِيبَةٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Sumka, jomadon",
+    "Shkaf, javon",
+    "Xalta, qop",
+    "Kiyim, libos"
    ],
    "correct": 0,
-   "izoh": "رَاكِبٌ — yo'lovchi degani."
+   "izoh": "Takror (A1-6): حَقِيبَةٌ — sumka, jomadon degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«صَالَةُ الِانْتِظَارِ» iborasining oʻzbekcha ma'nosini toping",
+   "q": "«Aeroport» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "Svetofor, yo'l belgilari",
-    "Kutish zali",
-    "O'tirish xonasi",
-    "Shahar markazi"
+    "مَحَطَّةٌ",
+    "طَائِرَةٌ",
+    "فُنْدُقٌ",
+    "مَطَارٌ"
+   ],
+   "correct": 3,
+   "izoh": "مَطَارٌ — aeroport degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Oy (osmondagi)» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "الشَّمْسُ",
+    "الْقَمَرُ",
+    "السَّحَابُ",
+    "الشَّهْرُ"
    ],
    "correct": 1,
-   "izoh": "صَالَةُ الِانْتِظَارِ — kutish zali degani."
+   "izoh": "الْقَمَرُ — oy (osmondagi) degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«Havo yo'llari» iborasining arabcha tarjimasini toping",
+   "q": "«تَذْكِرَةٌ» soʻzining oʻzbekcha maʼnosini toping",
    "opts": [
-    "سَيَّارَةُ أُجْرَةٍ",
+    "Jomadon",
+    "Kalit",
+    "Chipta",
+    "Pasport"
+   ],
+   "correct": 2,
+   "izoh": "تَذْكِرَةٌ — chipta degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Bulut» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "رِيحٌ",
+    "مَطَرٌ",
+    "ثَلْجٌ",
+    "سَحَابٌ"
+   ],
+   "correct": 3,
+   "izoh": "سَحَابٌ — bulut degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«سَيَّارَةُ أُجْرَةٍ» iborasining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Poyezd vagoni",
+    "Avtobus bekati",
+    "Taksi",
+    "Yengil mashina"
+   ],
+   "correct": 2,
+   "izoh": "سَيَّارَةُ أُجْرَةٍ — taksi degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«نَافِذَةٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Devor",
+    "Deraza",
+    "Balkon",
+    "Eshik"
+   ],
+   "correct": 1,
+   "izoh": "Takror (A1-6): نَافِذَةٌ — deraza degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Ob-havo, havo» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "الْجَوُّ",
+    "الْقَمَرُ",
+    "الشِّتَاءُ",
+    "الْمَطَارُ"
+   ],
+   "correct": 0,
+   "izoh": "الْجَوُّ — ob-havo, havo degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«قَادِمٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Yangi, zamonaviy",
+    "Oldingi, oʻtgan",
+    "Birinchi, bosh",
+    "Keyingi, kelgusi"
+   ],
+   "correct": 3,
+   "izoh": "قَادِمٌ — keyingi, kelgusi degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«مَارَسَ - يُمَارِسُ» iborasining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "(sport bilan) shugʻullanmoq",
+    "(sportni) tashlamoq",
+    "(sport bilan) qiziqmoq",
+    "(sportda) gʻolib boʻlmoq"
+   ],
+   "correct": 0,
+   "izoh": "مَارَسَ - يُمَارِسُ — (sport bilan) shugʻullanmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«قَالَ الْمُوَظَّفُ فِي الْمَطَارِ: التَّذْكِرَةُ وَ___ مِنْ فَضْلِكَ!»",
+   "opts": [
+    "كُرَةُ الْقَدَمِ",
+    "جَوَازُ السَّفَرِ",
     "غُرْفَةُ النَّوْمِ",
-    "اَلْخُطُوطُ الْجَوِّيَّةُ",
-    "شُقَّةٌ مَفْرُوشَةٌ"
+    "سَيَّارَةُ الْأُجْرَةِ"
    ],
-   "correct": 2,
-   "izoh": "اَلْخُطُوطُ الْجَوِّيَّةُ — havo yo'llari degani."
+   "correct": 1,
+   "izoh": "Aeroportda chipta va pasport soʻraladi: «جَوَازُ السَّفَرِ».",
+   "tur": "gapda",
+   "manba": ""
   },
   {
-   "q": "«جِهَازُ التَّفْتِيشِ» iborasining oʻzbekcha ma'nosini toping",
+   "q": "«Minmoq (transportga)» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "O'lchov asbobi",
-    "Tibbiy apparat",
-    "Tekshiruv apparati",
-    "Aloqa vositasi"
+    "وَقَفَ - يَقِفُ",
+    "نَزَلَ - يَنْزِلُ",
+    "رَكِبَ - يَرْكَبُ",
+    "حَمَلَ - يَحْمِلُ"
    ],
    "correct": 2,
-   "izoh": "جِهَازُ التَّفْتِيشِ — tekshiruv apparati degani."
+   "izoh": "Takror (A1-3): رَكِبَ - يَرْكَبُ — minmoq (transportga) degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«Kirish darvozasi» iborasining arabcha tarjimasini toping",
+   "q": "«مُشْمِسٌ» soʻzining oʻzbekcha maʼnosini toping",
    "opts": [
-    "بَوَّابَةُ الدُّخُولِ",
-    "مَوْقِفُ السَّيَّارَاتِ",
-    "مَعْهَدُ اللُّغَاتِ",
-    "اِزْدِحَامُ الطَّرِيقِ"
+    "Issiq",
+    "Yomgʻirli",
+    "Quyoshli",
+    "Shamolli"
+   ],
+   "correct": 2,
+   "izoh": "مُشْمِسٌ — quyoshli degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«أَنَا الْآنَ طَالِبٌ، وَفِي ___ سَأَعْمَلُ طَبِيبًا»",
+   "opts": [
+    "الْمُسْتَقْبَلِ",
+    "الثَّلْجِ",
+    "السَّحَابِ",
+    "الْقَمَرِ"
    ],
    "correct": 0,
-   "izoh": "بَوَّابَةُ الدُّخُولِ — kirish darvozasi degani."
+   "izoh": "Hali bajarilmagan reja — kelajakda: «الْمُسْتَقْبَلُ».",
+   "tur": "gapda",
+   "manba": ""
   },
   {
-   "q": "«إِجْرَاءَاتٌ» soʻzining oʻzbekcha ma'nosini toping",
+   "q": "Uchtasi transport. Qaysi biri transport EMAS?",
    "opts": [
-    "Chipta",
-    "Mashina haydash",
-    "Jarayonlar, rasmiyatchilik",
-    "Qaytish"
-   ],
-   "correct": 2,
-   "izoh": "إِجْرَاءَاتٌ — jarayonlar, rasmiyatchilik degani."
-  },
-  {
-   "q": "«Fuqarolik, millat» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "اَلْأَبَوَانِ",
-    "نَاسٌ",
-    "رَجُلٌ",
-    "جِنْسِيَّةٌ"
+    "سَفِينَةٌ",
+    "طَائِرَةٌ",
+    "قِطَارٌ",
+    "تَذْكِرَةٌ"
    ],
    "correct": 3,
-   "izoh": "جِنْسِيَّةٌ — fuqarolik, millat degani."
+   "izoh": "«تَذْكِرَةٌ» — chipta.",
+   "tur": "gapda",
+   "manba": "M9.2"
   },
   {
-   "q": "«قِطَارٌ» soʻzining oʻzbekcha ma'nosini toping",
+   "q": "«Urinmoq, harakat qilmoq» iborasining arabcha tarjimasini toping",
    "opts": [
-    "Poyezd",
-    "Samolyot",
-    "Avtobus",
-    "Avtomobil, mashina"
+    "سَاعَدَ - يُسَاعِدُ",
+    "حَاوَلَ - يُحَاوِلُ",
+    "نَجَحَ - يَنْجَحُ",
+    "مَارَسَ - يُمَارِسُ"
+   ],
+   "correct": 1,
+   "izoh": "حَاوَلَ - يُحَاوِلُ — urinmoq, harakat qilmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«شَمْسٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Quyosh",
+    "Yulduz",
+    "Osmon",
+    "Oy"
    ],
    "correct": 0,
-   "izoh": "قِطَارٌ — poyezd degani."
+   "izoh": "شَمْسٌ — quyosh degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Dehqon» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "طَيَّارٌ",
+    "فَلَّاحٌ",
+    "سَائِقٌ",
+    "شُرْطِيٌّ"
+   ],
+   "correct": 1,
+   "izoh": "Takror (A1-5): فَلَّاحٌ — dehqon degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Quyosh va oy» juftligi qaysi?",
+   "opts": [
+    "الْقَمَرُ وَالسَّحَابُ",
+    "السَّمَاءُ وَالْقَمَرُ",
+    "الشَّمْسُ وَالْقَمَرُ",
+    "الشَّمْسُ وَالسَّمَاءُ"
+   ],
+   "correct": 2,
+   "izoh": "«الشَّمْسُ» — quyosh, «الْقَمَرُ» — oy.",
+   "tur": "gapda",
+   "manba": ""
+  },
+  {
+   "q": "«___ الْمَدَارِسَ الْقَدِيمَةَ فِي سَمَرْقَنْدَ»",
+   "opts": [
+    "انْتَظَرْنَا",
+    "حَجَزْنَا",
+    "مَارَسْنَا",
+    "شَاهَدْنَا"
+   ],
+   "correct": 3,
+   "izoh": "Qadimiy madrasalar tomosha qilinadi.",
+   "tur": "gapda",
+   "manba": "M12.2"
+  },
+  {
+   "q": "«سَأُسَافِرُ بَعْدَ غَدٍ ___»",
+   "opts": [
+    "أَمْسِ مَسَاءً",
+    "كُلَّ أُسْبُوعٍ",
+    "إِنْ شَاءَ اللهُ",
+    "قَبْلَ سَنَةٍ"
+   ],
+   "correct": 2,
+   "izoh": "Kelajakdagi reja oldidan yoki keyin aytiladi: «إِنْ شَاءَ اللهُ».",
+   "tur": "gapda",
+   "manba": "M2.8"
+  },
+  {
+   "q": "«Issiq» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "غَائِمٌ",
+    "دَافِئٌ",
+    "بَارِدٌ",
+    "حَارٌّ"
+   ],
+   "correct": 3,
+   "izoh": "حَارٌّ — issiq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«نَظَّفَ - يُنَظِّفُ» iborasining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Taʼmirlamoq",
+    "Tozalamoq",
+    "Tartibga solmoq",
+    "Tayyorlamoq"
+   ],
+   "correct": 1,
+   "izoh": "Takror (A1-6): نَظَّفَ - يُنَظِّفُ — tozalamoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«مَطَرٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Yomgʻir",
+    "Shamol",
+    "Bulut",
+    "Qor"
+   ],
+   "correct": 0,
+   "izoh": "مَطَرٌ — yomgʻir degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "طَشْقَنْدُ: غَائِمٌ\nسَمَرْقَنْدُ: دَافِئٌ\nبُخَارَى: حَارٌّ جِدًّا\nخِيوَةُ: بَارِدٌ وَمُمْطِرٌ\nQayerda juda issiq?",
+   "opts": [
+    "طَشْقَنْدُ",
+    "خِيوَةُ",
+    "بُخَارَى",
+    "سَمَرْقَنْدُ"
+   ],
+   "correct": 2,
+   "izoh": "«حَارٌّ جِدًّا» — Buxoro.",
+   "tur": "gapda",
+   "manba": "X3.2"
+  },
+  {
+   "q": "«Qor» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "ثَلْجٌ",
+    "مَطَرٌ",
+    "رِيحٌ",
+    "سَحَابٌ"
+   ],
+   "correct": 0,
+   "izoh": "ثَلْجٌ — qor degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«رُبَّمَا ___ الرِّيَاضَةَ فِي الْجَبَلِ»",
+   "opts": [
+    "نَحْجِزُ",
+    "نَنْتَظِرُ",
+    "نَنْزِلُ",
+    "نُمَارِسُ"
+   ],
+   "correct": 3,
+   "izoh": "Sport bilan shugʻullaniladi: «نُمَارِسُ الرِّيَاضَةَ».",
+   "tur": "gapda",
+   "manba": "M12.4"
+  },
+  {
+   "q": "«Oʻrganmoq» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "مَارَسَ - يُمَارِسُ",
+    "تَعَلَّمَ - يَتَعَلَّمُ",
+    "عَرَفَ - يَعْرِفُ",
+    "حَاوَلَ - يُحَاوِلُ"
+   ],
+   "correct": 1,
+   "izoh": "تَعَلَّمَ - يَتَعَلَّمُ — oʻrganmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«تُحِبُّ أُخْتِي الصَّيْفَ، وَأَنَا ___ الشِّتَاءَ»",
+   "opts": [
+    "أَنْزِلُ",
+    "أُصْلِحُ",
+    "أَحْجِزُ",
+    "أُفَضِّلُ"
+   ],
+   "correct": 3,
+   "izoh": "Takror (A1-6): Menga qish maʼqulroq: «أُفَضِّلُ».",
+   "tur": "gapda",
+   "manba": ""
+  },
+  {
+   "q": "«Bulutli» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "بَارِدٌ",
+    "مُمْطِرٌ",
+    "غَائِمٌ",
+    "مُشْمِسٌ"
+   ],
+   "correct": 2,
+   "izoh": "غَائِمٌ — bulutli degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«قِطَارٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Avtobus",
+    "Poyezd",
+    "Taksi",
+    "Kema"
+   ],
+   "correct": 1,
+   "izoh": "قِطَارٌ — poyezd degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«(joy, chipta) band qilmoq» iborasining arabcha tarjimasini toping",
+   "opts": [
+    "حَجَزَ - يَحْجِزُ",
+    "نَزَلَ - يَنْزِلُ",
+    "حَمَلَ - يَحْمِلُ",
+    "دَفَعَ - يَدْفَعُ"
+   ],
+   "correct": 0,
+   "izoh": "حَجَزَ - يَحْجِزُ — (joy, chipta) band qilmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«الطَّائِرَةُ فِي ___، وَالسَّفِينَةُ فِي الْبَحْرِ»",
+   "opts": [
+    "النَّهْرِ",
+    "السَّمَاءِ",
+    "الشَّارِعِ",
+    "الْمَطْبَخِ"
+   ],
+   "correct": 1,
+   "izoh": "Samolyot osmonda uchadi: «السَّمَاءُ».",
+   "tur": "gapda",
+   "manba": "M2.3"
+  },
+  {
+   "q": "«جَاهِزٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Yopiq",
+    "Ochiq",
+    "Tayyor",
+    "Qulay"
+   ],
+   "correct": 2,
+   "izoh": "Takror (A1-6): جَاهِزٌ — tayyor degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«___ لَكَ رِحْلَةً جَمِيلَةً!»",
+   "opts": [
+    "أُمَارِسُ",
+    "أَنْتَظِرُ",
+    "أَتَعَلَّمُ",
+    "أَتَمَنَّى"
+   ],
+   "correct": 3,
+   "izoh": "Yaxshi safar tilanadi: «أَتَمَنَّى لَكَ …».",
+   "tur": "gapda",
+   "manba": ""
+  },
+  {
+   "q": "«Iliq» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "دَافِئٌ",
+    "مُمْطِرٌ",
+    "حَارٌّ",
+    "غَائِمٌ"
+   ],
+   "correct": 0,
+   "izoh": "دَافِئٌ — iliq degani.",
+   "tur": "lugʻat"
   },
   {
    "q": "«Kema» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "سَفِينَةٌ",
+    "سَيَّارَةٌ",
     "قِطَارٌ",
-    "طَائِرَةٌ",
-    "حَافِلَةٌ"
+    "سَفِينَةٌ",
+    "طَائِرَةٌ"
+   ],
+   "correct": 2,
+   "izoh": "سَفِينَةٌ — kema degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«الْخَرِيفُ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Kuz",
+    "Qish",
+    "Bahor",
+    "Yoz"
    ],
    "correct": 0,
-   "izoh": "سَفِينَةٌ — kema degani."
+   "izoh": "الْخَرِيفُ — kuz degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«مُتَّجِهٌ إِلَى» iborasining oʻzbekcha ma'nosini toping",
+   "q": "Uchtasi fasl. Qaysi biri fasl EMAS?",
    "opts": [
-    "...orqali",
-    "...da joylashgan",
-    "...ga yo'nalgan",
-    "...dan katta"
-   ],
-   "correct": 2,
-   "izoh": "مُتَّجِهٌ إِلَى — ...ga yo'nalgan degani."
-  },
-  {
-   "q": "«Tezroq, eng tez» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "أَطْوَلُ",
-    "اَلصُّغْرَى",
-    "أَسْرَعُ",
-    "اَلْعُظْمَى"
-   ],
-   "correct": 2,
-   "izoh": "أَسْرَعُ — tezroq, eng tez degani."
-  },
-  {
-   "q": "«ثَمَنٌ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Maosh, oylik",
-    "Pul",
-    "Sotib olish, xarid",
-    "Narx"
+    "الرَّبِيعُ",
+    "الْخَرِيفُ",
+    "الصَّيْفُ",
+    "الْقَمَرُ"
    ],
    "correct": 3,
-   "izoh": "ثَمَنٌ — narx degani."
+   "izoh": "«الْقَمَرُ» — oy (osmondagi).",
+   "tur": "gapda",
+   "manba": "M9.3"
   },
   {
-   "q": "«Qo'ymoq, joylashtirmoq» fe'lining arabcha tarjimasini toping",
+   "q": "«Qavat» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "وَضَعَ - يَضَعُ",
-    "أَعَادَ - يُعِيدُ",
-    "أَخَذَ - يَأْخُذُ",
-    "اِشْتَرَى - يَشْتَرِي"
+    "مِصْعَدٌ",
+    "طَابِقٌ",
+    "شُرْفَةٌ",
+    "غُرْفَةٌ"
+   ],
+   "correct": 1,
+   "izoh": "Takror (A1-6): طَابِقٌ — qavat degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«الْجَوُّ هُنَا ___ وَالشَّمْسُ جَمِيلَةٌ»",
+   "opts": [
+    "شَدِيدٌ",
+    "غَائِمٌ",
+    "دَافِئٌ",
+    "مُمْطِرٌ"
+   ],
+   "correct": 2,
+   "izoh": "Quyosh chiqqan — iliq.",
+   "tur": "gapda",
+   "manba": "M12.1"
+  },
+  {
+   "q": "«رِيحٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Osmon",
+    "Yomgʻir",
+    "Quyosh",
+    "Shamol"
+   ],
+   "correct": 3,
+   "izoh": "رِيحٌ — shamol degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«الرَّبِيعُ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Kuz",
+    "Bahor",
+    "Qish",
+    "Yoz"
+   ],
+   "correct": 1,
+   "izoh": "الرَّبِيعُ — bahor degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Indinga» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "بَعْدَ غَدٍ",
+    "غَدًا",
+    "أَمْسِ",
+    "بَعْدَ الظُّهْرِ"
    ],
    "correct": 0,
-   "izoh": "وَضَعَ - يَضَعُ — qo'ymoq, joylashtirmoq degani."
+   "izoh": "بَعْدَ غَدٍ — indinga degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«اِسْتَغْرَقَ - يَسْتَغْرِقُ» fe'lining oʻzbekcha ma'nosini toping",
+   "q": "«فِي ___ الصَّيْفِ لَا نَذْهَبُ إِلَى الْمَدْرَسَةِ»",
    "opts": [
-    "Vaqt olmoq, davom etmoq",
-    "Orzu qilmoq",
-    "Eshitmoq",
-    "Oson qilmoq, yengillatmoq"
+    "عُطْلَةِ",
+    "سَمَاءِ",
+    "رِيحِ",
+    "تَذْكِرَةِ"
    ],
    "correct": 0,
-   "izoh": "اِسْتَغْرَقَ - يَسْتَغْرِقُ — vaqt olmoq, davom etmoq degani."
+   "izoh": "Takror (A1-3): Maktabga borilmaydigan payt — yozgi taʼtil: «عُطْلَةٌ».",
+   "tur": "gapda",
+   "manba": ""
   },
   {
-   "q": "«Muhr bosmoq» fe'lining arabcha tarjimasini toping",
+   "q": "Uchtasi sifat. Qaysi biri sifat EMAS?",
    "opts": [
-    "عَرَفَ - يَعْرِفُ",
-    "خَتَمَ - يَخْتِمُ",
-    "اِلْتَمَسَ - يَلْتَمِسُ",
-    "رَأَى - يَرَى"
+    "دَافِئٌ",
+    "شَمْسٌ",
+    "حَارٌّ",
+    "بَارِدٌ"
    ],
    "correct": 1,
-   "izoh": "خَتَمَ - يَخْتِمُ — muhr bosmoq degani."
+   "izoh": "«شَمْسٌ» — quyosh.",
+   "tur": "gapda",
+   "manba": "M9.4"
   },
   {
-   "q": "«أَعْطَى - يُعْطِي» fe'lining oʻzbekcha ma'nosini toping",
+   "q": "طَشْقَنْدُ: الرِّيحُ شَدِيدَةٌ\nسَمَرْقَنْدُ: مُشْمِسٌ\nبُخَارَى: الرِّيحُ خَفِيفَةٌ\nخِيوَةُ: مُمْطِرٌ\nQayerda shamol kuchli?",
    "opts": [
-    "Sotmoq",
-    "Bermoq",
-    "Topmoq",
-    "Ishlatmoq, foydalanmoq"
+    "سَمَرْقَنْدُ",
+    "خِيوَةُ",
+    "بُخَارَى",
+    "طَشْقَنْدُ"
    ],
-   "correct": 1,
-   "izoh": "أَعْطَى - يُعْطِي — bermoq degani."
+   "correct": 3,
+   "izoh": "«الرِّيحُ شَدِيدَةٌ» — Toshkent.",
+   "tur": "gapda",
+   "manba": "X3.3"
   },
   {
-   "q": "«Qo'ng'iroq qilmoq, bog'lanmoq» fe'lining arabcha tarjimasini toping",
+   "q": "Uchtasi ob-havo hodisasi. Qaysi biri EMAS?",
    "opts": [
-    "أَحَبَّ - يُحِبُّ",
-    "اِتَّصَلَ - يَتَّصِلُ",
-    "نَسِيَ - يَنْسَى",
-    "تَحَدَّثَ - يَتَحَدَّثُ"
+    "مَطَرٌ",
+    "رِيحٌ",
+    "قِطَارٌ",
+    "ثَلْجٌ"
    ],
-   "correct": 1,
-   "izoh": "اِتَّصَلَ - يَتَّصِلُ — qo'ng'iroq qilmoq, bog'lanmoq degani."
+   "correct": 2,
+   "izoh": "«قِطَارٌ» — poyezd.",
+   "tur": "gapda",
+   "manba": "M9.1"
   },
   {
-   "q": "«تَجَوَّلَ - يَتَجَوَّلُ» fe'lining oʻzbekcha ma'nosini toping",
+   "q": "«Qish» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "Ketmoq, bormoq",
-    "Aylanmoq, sayr qilmoq",
-    "Yurmoq",
-    "Yo'l yurmoq, yo'l tutmoq"
+    "الصَّيْفُ",
+    "الثَّلْجُ",
+    "الْخَرِيفُ",
+    "الشِّتَاءُ"
    ],
-   "correct": 1,
-   "izoh": "تَجَوَّلَ - يَتَجَوَّلُ — aylanmoq, sayr qilmoq degani."
+   "correct": 3,
+   "izoh": "الشِّتَاءُ — qish degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«Sodir bo'lmoq» fe'lining arabcha tarjimasini toping",
+   "q": "«رُبَّمَا» soʻzining oʻzbekcha maʼnosini toping",
    "opts": [
-    "حَدَثَ - يَحْدُثُ",
-    "فَضَّلَ - يُفَضِّلُ",
-    "بَدَأَ - يَبْدَأُ",
-    "شَاهَدَ - يُشَاهِدُ"
+    "Balki, ehtimol",
+    "Albatta, aniq",
+    "Baʼzan, goho",
+    "Afsuski, attang"
    ],
    "correct": 0,
-   "izoh": "حَدَثَ - يَحْدُثُ — sodir bo'lmoq degani."
+   "izoh": "رُبَّمَا — balki, ehtimol degani.",
+   "tur": "lugʻat"
   },
   {
-   "q": "«نَظَرَ - يَنْظُرُ» fe'lining oʻzbekcha ma'nosini toping",
+   "q": "«Vaqtni oʻtkazmoq» soʻzining arabcha tarjimasini toping",
    "opts": [
-    "Qaramoq",
-    "O'z ichiga olmoq",
-    "Tugamoq, tamom bo'lmoq",
-    "Muvaffaqiyat qozonmoq, o'tmoq"
+    "مَشَى - يَمْشِي",
+    "بَقِيَ - يَبْقَى",
+    "قَضَى - يَقْضِي",
+    "نَسِيَ - يَنْسَى"
+   ],
+   "correct": 2,
+   "izoh": "Takror (A1-5): قَضَى - يَقْضِي — vaqtni oʻtkazmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«Yoz» soʻzining arabcha tarjimasini toping",
+   "opts": [
+    "الشَّمْسُ",
+    "الصَّيْفُ",
+    "الرَّبِيعُ",
+    "الْخَرِيفُ"
+   ],
+   "correct": 1,
+   "izoh": "الصَّيْفُ — yoz degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "«لَا نَسْبَحُ الْيَوْمَ: الرِّيحُ ___ جِدًّا»",
+   "opts": [
+    "جَاهِزَةٌ",
+    "خَفِيفَةٌ",
+    "شَدِيدَةٌ",
+    "لَذِيذَةٌ"
+   ],
+   "correct": 2,
+   "izoh": "Suzishga xalal beradigan shamol — kuchli: «شَدِيدَةٌ».",
+   "tur": "gapda",
+   "manba": ""
+  },
+  {
+   "q": "«نَزَلَ - يَنْزِلُ» iborasining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Kirmoq; joylashmoq",
+    "Chiqmoq; koʻtarilmoq",
+    "Uchmoq; joʻnamoq",
+    "Tushmoq; (yomgʻir) yogʻmoq"
+   ],
+   "correct": 3,
+   "izoh": "نَزَلَ - يَنْزِلُ — tushmoq; (yomgʻir) yogʻmoq degani.",
+   "tur": "lugʻat"
+  },
+  {
+   "q": "Bugun dushanba. Chorshanba — bugunga nisbatan qaysi kun?",
+   "opts": [
+    "غَدًا",
+    "بَعْدَ غَدٍ",
+    "الْأُسْبُوعَ الْقَادِمَ",
+    "أَمْسِ"
+   ],
+   "correct": 1,
+   "izoh": "Ertaga — seshanba, indinga — chorshanba.",
+   "tur": "gapda",
+   "manba": "M12.6"
+  },
+  {
+   "q": "«خَفِيفٌ» soʻzining oʻzbekcha maʼnosini toping",
+   "opts": [
+    "Yengil, sust",
+    "Sovuq, muzdek",
+    "Ogʻir, katta",
+    "Kuchli, qattiq"
    ],
    "correct": 0,
-   "izoh": "نَظَرَ - يَنْظُرُ — qaramoq degani."
-  },
-  {
-   "q": "«Qidirmoq» fe'lining arabcha tarjimasini toping",
-   "opts": [
-    "تَفَضَّلَ - يَتَفَضَّلُ",
-    "أَعْجَبَ - يُعْجِبُ",
-    "اِتَّصَلَ - يَتَّصِلُ",
-    "بَحَثَ - يَبْحَثُ"
-   ],
-   "correct": 3,
-   "izoh": "بَحَثَ - يَبْحَثُ — qidirmoq degani."
-  },
-  {
-   "q": "«اِبْتَعَدَ - يَبْتَعِدُ» fe'lining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Qaytmoq",
-    "Uzoqlashmoq",
-    "Kirmoq",
-    "Joylashmoq, tushmoq"
-   ],
-   "correct": 1,
-   "izoh": "اِبْتَعَدَ - يَبْتَعِدُ — uzoqlashmoq degani."
-  },
-  {
-   "q": "«Yaqinlashmoq» fe'lining arabcha tarjimasini toping",
-   "opts": [
-    "اِقْتَرَبَ - يَقْتَرِبُ",
-    "وَصَلَ - يَصِلُ",
-    "رَكِبَ - يَرْكَبُ",
-    "خَرَجَ - يَخْرُجُ"
-   ],
-   "correct": 0,
-   "izoh": "اِقْتَرَبَ - يَقْتَرِبُ — yaqinlashmoq degani."
-  },
-  {
-   "q": "«يَبْدُو أَنَّ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Kerak, lozim",
-    "Mumkin",
-    "Emas",
-    "Ko'rinishidan, shekilli"
-   ],
-   "correct": 3,
-   "izoh": "يَبْدُو أَنَّ — ko'rinishidan, shekilli degani."
-  },
-  {
-   "q": "«Yozgi» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "مُتَغَيِّرٌ",
-    "شَهْرِيٌّ",
-    "صَيْفِيٌّ",
-    "هَادِئٌ"
-   ],
-   "correct": 2,
-   "izoh": "صَيْفِيٌّ — yozgi degani."
-  },
-  {
-   "q": "«بَحْرِيٌّ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Baland, yuqori",
-    "Dengizga oid",
-    "Iliq",
-    "Charaqlagan, porloq"
-   ],
-   "correct": 1,
-   "izoh": "بَحْرِيٌّ — dengizga oid degani."
-  },
-  {
-   "q": "«Maqbul, qabul qilingan» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "مَقْبُولٌ",
-    "وَسِخٌ",
-    "صَعْبٌ",
-    "جَاهِزٌ"
-   ],
-   "correct": 0,
-   "izoh": "مَقْبُولٌ — maqbul, qabul qilingan degani."
-  },
-  {
-   "q": "«اَلْأَخِيرُ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Avvalgi",
-    "Keyingi",
-    "Dastlabki",
-    "Oxirgi"
-   ],
-   "correct": 3,
-   "izoh": "اَلْأَخِيرُ — oxirgi degani."
-  },
-  {
-   "q": "«Kechki ovqat» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "اَلْغَدَاءُ",
-    "اَلْعَشَاءُ",
-    "مَأْكُولَاتٌ",
-    "اَلْفُطُورُ"
-   ],
-   "correct": 1,
-   "izoh": "اَلْعَشَاءُ — kechki ovqat degani."
-  },
-  {
-   "q": "«مَكْتَبٌ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Fakultet, oliygoh",
-    "Institut",
-    "Ish stoli, idora",
-    "Aeroport"
-   ],
-   "correct": 2,
-   "izoh": "مَكْتَبٌ — ish stoli, idora degani."
-  },
-  {
-   "q": "«Yettinchi» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "اَلثَّانِي",
-    "اَلْأَوْسَطُ",
-    "اَلسَّابِعُ",
-    "اَلْعَاشِرُ"
-   ],
-   "correct": 2,
-   "izoh": "اَلسَّابِعُ — yettinchi degani."
-  },
-  {
-   "q": "«اَلثَّامِنُ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "To'rtinchi",
-    "Beshinchi",
-    "Sakkizinchi",
-    "Yettinchi"
-   ],
-   "correct": 2,
-   "izoh": "اَلثَّامِنُ — sakkizinchi degani."
-  },
-  {
-   "q": "«O'ninchi» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "اَلثَّالِثُ",
-    "اَلْعَاشِرُ",
-    "اَلْأَوْسَطُ",
-    "اَلسَّابِعُ"
-   ],
-   "correct": 1,
-   "izoh": "اَلْعَاشِرُ — o'ninchi degani."
-  },
-  {
-   "q": "«غَيْرُ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "...bilan birga, hamroh",
-    "...ga o'xshash, o'xshagan",
-    "...ning o'zi, aynan",
-    "...emas, boshqa"
-   ],
-   "correct": 3,
-   "izoh": "غَيْرُ — ...emas, boshqa degani."
-  },
-  {
-   "q": "«Oldida, huzurida, ...da» soʻzining arabcha tarjimasini toping",
-   "opts": [
-    "هُنَا",
-    "فَوْقَ",
-    "عِنْدَ",
-    "فِي"
-   ],
-   "correct": 2,
-   "izoh": "عِنْدَ — oldida, huzurida, ...da degani."
-  },
-  {
-   "q": "«عِنْدَمَا» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "...gandan keyin, so'ng",
-    "...gandan oldin, avval",
-    "...gacha, davomida",
-    "...gan paytda"
-   ],
-   "correct": 3,
-   "izoh": "عِنْدَمَا — ...gan paytda degani."
-  },
-  {
-   "q": "«طَبْعًا» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Ehtimol, balki",
-    "Albatta, tabiiyki",
-    "Afsuski, attang",
-    "Hech qachon, aslo"
-   ],
-   "correct": 1,
-   "izoh": "طَبْعًا — albatta, tabiiyki degani."
-  },
-  {
-   "q": "«بِالتَّأْكِيدِ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Ehtimol, balki",
-    "Shubhasiz, aniq",
-    "Noma'lum, aniq emas",
-    "Tasodifan, kutilmaganda"
-   ],
-   "correct": 1,
-   "izoh": "بِالتَّأْكِيدِ — shubhasiz, aniq degani."
-  },
-  {
-   "q": "«مَعْهَدُ اللُّغَاتِ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Tillar fakulteti",
-    "Musiqa instituti",
-    "Til o'qituvchisi",
-    "Tillar instituti"
-   ],
-   "correct": 3,
-   "izoh": "مَعْهَدُ اللُّغَاتِ — tillar instituti degani."
-  },
-  {
-   "q": "«Boshlang'ich maktab» iborasining arabcha tarjimasini toping",
-   "opts": [
-    "بَوَّابَةُ الدُّخُولِ",
-    "اَلْخُطُوطُ الْجَوِّيَّةُ",
-    "رَوْضَةُ الْأَطْفَالِ",
-    "اَلْمَدْرَسَةُ الْاِبْتِدَائِيَّةُ"
-   ],
-   "correct": 3,
-   "izoh": "اَلْمَدْرَسَةُ الْاِبْتِدَائِيَّةُ — boshlang'ich maktab degani."
-  },
-  {
-   "q": "«اَلْمَدْرَسَةُ الْمُتَوَسِّطَةُ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Boshlang'ich maktab",
-    "Oliy maktab",
-    "O'rta maktab",
-    "Hunar maktabi"
-   ],
-   "correct": 2,
-   "izoh": "اَلْمَدْرَسَةُ الْمُتَوَسِّطَةُ — o'rta maktab degani."
-  },
-  {
-   "q": "«Bolalar bog'chasi» iborasining arabcha tarjimasini toping",
-   "opts": [
-    "وَسَطُ الْبَلَدِ",
-    "مَوْقِفُ السَّيَّارَاتِ",
-    "شُقَّةٌ مَفْرُوشَةٌ",
-    "رَوْضَةُ الْأَطْفَالِ"
-   ],
-   "correct": 3,
-   "izoh": "رَوْضَةُ الْأَطْفَالِ — bolalar bog'chasi degani."
-  },
-  {
-   "q": "«اَلْمَدْرَسَةُ الثَّانَوِيَّةُ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Boshlang'ich maktab",
-    "Hunar maktabi",
-    "Sport maktabi",
-    "Yuqori maktab"
-   ],
-   "correct": 3,
-   "izoh": "اَلْمَدْرَسَةُ الثَّانَوِيَّةُ — yuqori maktab degani."
-  },
-  {
-   "q": "«اِزْدِحَامُ الطَّرِيقِ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Yo'l harakati qoidasi",
-    "Yo'l ta'miri",
-    "Yo'l tirbandligi",
-    "Yo'l bekati"
-   ],
-   "correct": 2,
-   "izoh": "اِزْدِحَامُ الطَّرِيقِ — yo'l tirbandligi degani."
-  },
-  {
-   "q": "«مُتَوَسِّطُ الْحَالِ» soʻzining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "O'rtahol",
-    "Boy",
-    "Kambag'al",
-    "Farovon"
-   ],
-   "correct": 0,
-   "izoh": "مُتَوَسِّطُ الْحَالِ — o'rtahol degani."
-  },
-  {
-   "q": "«مَعَ السَّلَامَةِ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Xush kelibsiz",
-    "Xayrli tong",
-    "Rahmat",
-    "Salomat bo'ling"
-   ],
-   "correct": 3,
-   "izoh": "مَعَ السَّلَامَةِ — salomat bo'ling degani."
-  },
-  {
-   "q": "«صَبَاحُ الْخَيْرِ» iborasining oʻzbekcha ma'nosini toping",
-   "opts": [
-    "Xayrli kech",
-    "Xayrli tong",
-    "Xayrli kun",
-    "Xayrli tun"
-   ],
-   "correct": 1,
-   "izoh": "صَبَاحُ الْخَيْرِ — xayrli tong degani."
+   "izoh": "خَفِيفٌ — yengil, sust degani.",
+   "tur": "lugʻat"
   }
  ]
 }

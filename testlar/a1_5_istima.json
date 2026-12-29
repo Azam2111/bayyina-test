@@ -1,69 +1,130 @@
 {
-  "title": "Istima — A1 5-dars: Turar joy",
-  "audio": "a1_5_istima.mp3",
-  "otish": 80,
-  "vaqt": 10,
-  "questions": [
-    {
-      "q": "أَيْنَ يَسْكُنُ حَازِمٌ؟",
-      "opts": [
-        "فِي بَيْتٍ كَبِيرٍ",
-        "فِي شَقَّةٍ مَفْرُوشَةٍ",
-        "فِي فُنْدُقٍ"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "فِي أَيِّ طَابِقٍ الشَّقَّةُ؟",
-      "opts": [
-        "الثَّالِثِ",
-        "الْخَامِسِ",
-        "الْعَاشِرِ"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "أَيْنَ تَقَعُ الشَّقَّةُ؟",
-      "opts": [
-        "فِي حَيِّ السَّعَادَةِ",
-        "فِي وَسَطِ السُّوقِ",
-        "قُرْبَ الْبَحْرِ"
-      ],
-      "correct": 0
-    },
-    {
-      "q": "كَمْ غُرْفَةً فِي الشَّقَّةِ؟",
-      "opts": [
-        "غُرْفَةٌ وَاحِدَةٌ",
-        "غُرْفَتَانِ",
-        "ثَلَاثُ غُرَفٍ"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "عَلَامَ تُطِلُّ الشُّرْفَةُ؟",
-      "opts": [
-        "عَلَى الشَّارِعِ",
-        "عَلَى الْحَدِيقَةِ",
-        "عَلَى الْبَحْرِ"
-      ],
-      "correct": 1
-    },
-    {
-      "q": "هُنَاكَ مِصْعَدٌ فِي الْبِنَايَةِ.",
-      "opts": [
-        "To‘g‘ri",
-        "Noto‘g‘ri"
-      ],
-      "correct": 0
-    },
-    {
-      "q": "سَيَزُورُ هَيْثَمُ حَازِمًا يَوْمَ الْعُطْلَةِ.",
-      "opts": [
-        "To‘g‘ri",
-        "Noto‘g‘ri"
-      ],
-      "correct": 0
-    }
-  ]
+ "title": "Istimaʼ — A1 5-dars",
+ "otish": 80,
+ "vaqt": 12,
+ "audio": "https://azam2111.github.io/bayyina-test/audio/a1_5_istima.mp3",
+ "tinglash": 2,
+ "questions": [
+  {
+   "q": "1-qism. Anvarning uchuvchi akasi qayerda yashaydi?",
+   "opts": [
+    "فِي الْقَرْيَةِ",
+    "فِي سَمَرْقَنْدَ",
+    "فِي بُخَارَى",
+    "فِي طَشْقَنْدَ"
+   ],
+   "correct": 1,
+   "izoh": "«طَيَّارٌ مُتَزَوِّجٌ وَيَعِيشُ فِي سَمَرْقَنْدَ».",
+   "tur": "D",
+   "manba": "S3.1"
+  },
+  {
+   "q": "1-qism. Suratdagi qizning kasbi nima?",
+   "opts": [
+    "مُتَرْجِمَةٌ",
+    "رَبَّةُ بَيْتٍ",
+    "مُمَرِّضَةٌ",
+    "مُعَلِّمَةٌ"
+   ],
+   "correct": 2,
+   "izoh": "«هِيَ مُمَرِّضَةٌ».",
+   "tur": "D",
+   "manba": "S3.2"
+  },
+  {
+   "q": "1-qism. Suratdagi kuchli erkakning kasbi nima?",
+   "opts": [
+    "فَلَّاحٌ",
+    "لَاعِبٌ",
+    "شُرْطِيٌّ",
+    "طَيَّارٌ"
+   ],
+   "correct": 0,
+   "izoh": "Salim politsiyachi deb oʻyladi, u esa Anvarning otasi — dehqon.",
+   "tur": "D",
+   "manba": "S3.3"
+  },
+  {
+   "q": "1-qism. Suratdagi bola nega xafa?",
+   "opts": [
+    "مَا وَجَدَ أُمَّهُ",
+    "مَا لَعِبَ كَثِيرًا",
+    "مَا أَكَلَ الْحَلْوَى",
+    "مَا نَامَ كَثِيرًا"
+   ],
+   "correct": 2,
+   "izoh": "Onasi shirinlikni uyda unutgan.",
+   "tur": "I",
+   "manba": "S3.4"
+  },
+  {
+   "q": "2-qism. Zaynab nima haqida gapiryapti?",
+   "opts": [
+    "عَشَاءٌ فِي الْمُسْتَشْفَى",
+    "مُمَرِّضَةٌ وَأُخْتُهَا",
+    "رِحْلَةُ الْمُمَرِّضَاتِ",
+    "طِفْلٌ وَأَبٌ شُرْطِيٌّ"
+   ],
+   "correct": 3,
+   "izoh": "Otasini soʻragan bola va kelgan politsiyachi ota haqida.",
+   "tur": "G"
+  },
+  {
+   "q": "2-qism. Politsiyachi stolga nima qoʻydi?",
+   "opts": [
+    "فَاكِهَةً",
+    "نُقُودًا",
+    "حَلْوَى",
+    "عَصِيرًا"
+   ],
+   "correct": 0,
+   "izoh": "Olma va banan — meva.",
+   "tur": "I"
+  },
+  {
+   "q": "2-qism. Hamshiralar nega xavotir oldi?",
+   "opts": [
+    "نَامَ الطِّفْلُ",
+    "دَخَلَ شُرْطِيٌّ",
+    "أَكَلَ الطِّفْلُ الْمَوْزَ",
+    "جَاءَ الْمُدِيرُ"
+   ],
+   "correct": 1,
+   "izoh": "Politsiyachini koʻrib, «biz nima qildik?» deb oʻylashdi.",
+   "tur": "I"
+  },
+  {
+   "q": "2-qism. بَقِيَ الشُّرْطِيُّ مَعَ ابْنِهِ إِلَى الْفَجْرِ.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "لَمْ يُذْكَرْ"
+   ],
+   "correct": 1,
+   "izoh": "Bir soat qoldi.",
+   "tur": "T"
+  },
+  {
+   "q": "2-qism. نَسِيَ الشُّرْطِيُّ الْمِفْتَاحَ.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "غَيْرُ مُعْطًى"
+   ],
+   "correct": 0,
+   "izoh": "«نَسِيَ الشُّرْطِيُّ مِفْتَاحَهُ عَلَى الطَّاوِلَةِ».",
+   "tur": "T"
+  },
+  {
+   "q": "2-qism. أُمُّ الطِّفْلِ طَبِيبَةٌ.",
+   "opts": [
+    "صَحِيحٌ",
+    "خَطَأٌ",
+    "لَمْ يُذْكَرْ"
+   ],
+   "correct": 2,
+   "izoh": "Bolaning onasi haqida gap yoʻq.",
+   "tur": "T"
+  }
+ ]
 }
